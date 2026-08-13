@@ -1,25 +1,27 @@
-Classification: invoice
+Classification: clasificatoin_experiment
 
 Extraction:
 ```json
 {
-  "company": "TATA MOTORS",
+  "brand": "TATA MOTORS",
   "product": "D.E.F. (Diesel Exhaust Fluid)",
   "transaction_details": {
     "total_amount": 3199.76,
     "currency": "Rs.",
-    "volume": 43.24,
-    "volume_unit": "Litres",
+    "quantity": 43.24,
+    "unit_of_quantity": "Litres",
     "unit_price": 74.00,
     "unit_price_currency": "Rs./Litre",
     "urea_concentration_percentage": 32.50
   },
-  "branding": [
-    "TATA MOTORS Connecting Aspirations",
+  "additional_branding": [
+    "Connecting Aspirations",
     "TATA Genuine Parts"
   ],
   "metadata": {
-    "image_overlay_text": "Shot on OnePlus Amit Singh Rathore 13 July 2026 at 12:12"
+    "photo_credit": "Amit Singh Rathore",
+    "device": "OnePlus",
+    "timestamp": "13 July 2026 at 12:12"
   }
 }
 ```

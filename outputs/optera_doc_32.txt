@@ -1,11 +1,12 @@
-Classification: invoice
+Classification: clasificatoin_experiment
 
 Extraction:
 ```json
 {
   "document_type": "BILL OF SUPPLY CREDIT MEMO",
-  "vendor": {
+  "company_details": {
     "name": "PURAN CAR SEAT",
+    "description": "High Class Car Seat Cover of all kinds of Indian & Imported Cars also Dealers in : All type of Accessories etc.",
     "address": "Shop No. 6, IPCL Road, Ranoli Crossing, Opp. BPCL Petrol Pump, RANOLI, Vadodara-391 350",
     "contact_numbers": [
       "98246 50125",
@@ -14,35 +15,33 @@ Extraction:
     "gst_tin_no": "24BOMPM8191K1ZA",
     "bank_details": {
       "account_name": "UMA-CO-OPERATIVE LTD.",
-      "account_no": "323004101001053",
+      "account_number": "323004101001053",
       "ifsc": "YESBOUMA004"
     },
     "payment_methods": {
       "g_pay_no": "8980284066"
     }
   },
-  "customer": {
-    "name": "G.S.R.T.C. D.T.C.",
-    "location": "Vadodara",
-    "gst_no": "24"
-  },
   "invoice_details": {
     "invoice_no": "691",
     "date": "4/6/26",
+    "customer_name": "G.S.R.T.C. D.T.C.",
+    "customer_location": "Vadodara",
+    "customer_gst_no": "24",
     "vehicle_no": "GJ 16 AU 6545"
   },
   "line_items": [
     {
       "sr_no": 1,
       "description": "Driver Seat Driver Back",
-      "qty": "2pc",
+      "qty": "2 Pc",
       "rate": null,
       "amount": 700
     },
     {
       "sr_no": 2,
       "description": "Conductor Seat Conductor Back",
-      "qty": "2pc",
+      "qty": "2 Pc",
       "rate": null,
       "amount": 700
     }
@@ -50,6 +49,6 @@ Extraction:
   "totals": {
     "total_amount": 1400
   },
-  "footer_notes": "Subject to Vadodara jurisdiction only."
+  "additional_notes": "Subject to Vadodara jurisdiction only."
 }
 ```

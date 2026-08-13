@@ -1,72 +1,73 @@
-Classification: invoice
+Classification: clasificatoin_experiment
 
 Extraction:
 ```json
 {
-  "document_type": "Work Report",
+  "document_type": "WORK REPORT",
   "location": "Paldi",
   "date": "12-06-2026",
-  "entries": [
+  "work_entries": [
     {
-      "sr_no": 1,
+      "sr": 1,
       "mech": null,
       "bus_no": "MAC31",
       "work_done": "AC blower motor fit"
     },
     {
-      "sr_no": 2,
+      "sr": 2,
       "mech": null,
       "bus_no": "TAM25",
       "work_done": "01 pcs battery was faulty"
     },
     {
-      "sr_no": 3,
+      "sr": 3,
       "mech": null,
       "bus_no": "TCM48",
-      "work_done": "02 pcs New spark plugs, 02 pcs New belt fit"
+      "work_done": "02 pcs New spark plug, 02 pcs New heat fit"
     },
     {
-      "sr_no": 4,
+      "sr": 4,
       "mech": null,
       "bus_no": "TAM23",
       "work_done": "All spark plugs and ignition coils are checked"
     },
     {
-      "sr_no": 5,
+      "sr": 5,
       "mech": null,
       "bus_no": "MAP42",
       "work_done": "head light bulb cap"
     },
     {
-      "sr_no": 6,
+      "sr": 6,
       "mech": null,
       "bus_no": "TCM52",
-      "work_done": "01 ignition coil change, 01 pcs belt and 01 pcs spark plug change"
+      "work_done": "01 ignition coil change, 01 pcs heat and 01 pcs spark plug change"
     },
     {
-      "sr_no": 7,
+      "sr": 7,
       "mech": null,
       "bus_no": "MPM16",
       "work_done": "01 pcs battery was faulty"
     },
     {
-      "sr_no": 8,
+      "sr": 8,
       "mech": null,
       "bus_no": "TCM47",
-      "work_done": "clutch ciling, Gear ciling, kit pup ciling"
+      "work_done": "clutch ciling, Gear ciling, kin pup ciling"
     },
     {
-      "sr_no": 9,
+      "sr": 9,
       "mech": null,
       "bus_no": "TPM23",
       "work_done": "08 no hose clip 01 pcs"
     },
     {
-      "sr_no": 10,
+      "sr": 10,
       "mech": null,
       "bus_no": "TCM48",
-      "work_done": "Turbo coolant hose change. Radiator clean, all coolant hose liner are clean"
+      "work_done": "Turbo coolant hose change, Rediator clean, all coolant hose liner are clean"
     }
-  ]
+  ],
+  "page_number": 1
 }
 ```

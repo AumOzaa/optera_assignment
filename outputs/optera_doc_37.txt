@@ -1,1 +1,25 @@
-Classification: notUseful
+Classification: clasificatoin_experiment
+
+Extraction:
+```json
+{
+  "instrument_panel": {
+    "fuel_efficiency": {
+      "value": 0.0,
+      "unit": "km/L"
+    },
+    "odometer": {
+      "value": 188973,
+      "unit": "km"
+    },
+    "fuel_gauge": {
+      "status": "low",
+      "level_indicator": "near E"
+    },
+    "adblue_gauge": {
+      "status": "low",
+      "level_indicator": "near E"
+    }
+  }
+}
+```

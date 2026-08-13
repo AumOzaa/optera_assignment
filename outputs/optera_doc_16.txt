@@ -1,1 +1,368 @@
-Classification: notUseful
+Classification: clasificatoin_experiment
+
+Extraction:
+```json
+{
+  "document_metadata": {
+    "title": "TAR / TCM",
+    "depots": [
+      "DEPOT-ACHLU",
+      "DEPOT-ACHER"
+    ]
+  },
+  "tables": [
+    {
+      "table_name": "DEPOT-ACHLU",
+      "columns": [
+        "Item",
+        "Qty",
+        "Price/Unit",
+        "Total",
+        "VSLV",
+        "VSLV.6.4"
+      ],
+      "rows": [
+        {
+          "Item": "1",
+          "Qty": "5",
+          "Price/Unit": "54.46",
+          "Total": "272.3",
+          "VSLV": "38.17",
+          "VSLV.6.4": "050.34"
+        },
+        {
+          "Item": "2",
+          "Qty": "8",
+          "Price/Unit": "38.19",
+          "Total": "305.52",
+          "VSLV": "44.56",
+          "VSLV.6.4": "058.34"
+        },
+        {
+          "Item": "3",
+          "Qty": "14",
+          "Price/Unit": "29.23",
+          "Total": "409.22",
+          "VSLV": "41.08",
+          "VSLV.6.4": "059.84"
+        },
+        {
+          "Item": "4",
+          "Qty": "15",
+          "Price/Unit": "27.33",
+          "Total": "409.95",
+          "VSLV": "44.56",
+          "VSLV.6.4": "042.11.4"
+        },
+        {
+          "Item": "5",
+          "Qty": "11",
+          "Price/Unit": "23.03",
+          "Total": "253.33",
+          "VSLV": "59.89",
+          "VSLV.6.4": "036.81"
+        },
+        {
+          "Item": "6",
+          "Qty": "25",
+          "Price/Unit": "22.11",
+          "Total": "552.75",
+          "VSLV": "42.56",
+          "VSLV.6.4": "485.53"
+        },
+        {
+          "Item": "7",
+          "Qty": "13",
+          "Price/Unit": "21.04",
+          "Total": "273.52",
+          "VSLV": "36.94",
+          "VSLV.6.4": "130.34"
+        },
+        {
+          "Item": "8",
+          "Qty": "15",
+          "Price/Unit": "19.44",
+          "Total": "291.6",
+          "VSLV": "28.94",
+          "VSLV.6.4": "403.44"
+        },
+        {
+          "Item": "9",
+          "Qty": "11",
+          "Price/Unit": "18.4",
+          "Total": "202.4",
+          "VSLV": "39.44",
+          "VSLV.6.4": "395.50"
+        },
+        {
+          "Item": "10",
+          "Qty": "16",
+          "Price/Unit": "17.3",
+          "Total": "276.8",
+          "VSLV": "41.44",
+          "VSLV.6.4": "395.50"
+        },
+        {
+          "Item": "11",
+          "Qty": "41",
+          "Price/Unit": "16.49",
+          "Total": "676.09",
+          "VSLV": "44.44",
+          "VSLV.6.4": "455.08"
+        },
+        {
+          "Item": "12",
+          "Qty": "45",
+          "Price/Unit": "16.01",
+          "Total": "720.45",
+          "VSLV": "45.61",
+          "VSLV.6.4": "465.50"
+        },
+        {
+          "Item": "13",
+          "Qty": "51",
+          "Price/Unit": "15.64",
+          "Total": "797.64",
+          "VSLV": "V3.86",
+          "VSLV.6.4": "539.38"
+        },
+        {
+          "Item": "14",
+          "Qty": "47",
+          "Price/Unit": "15.4",
+          "Total": "723.8",
+          "VSLV": "V3.66",
+          "VSLV.6.4": "526.63"
+        },
+        {
+          "Item": "15",
+          "Qty": "35",
+          "Price/Unit": "14.75",
+          "Total": "516.25",
+          "VSLV": "V3.44",
+          "VSLV.6.4": "510.85"
+        },
+        {
+          "Item": "16",
+          "Qty": "34",
+          "Price/Unit": "14.38",
+          "Total": "488.92",
+          "VSLV": "V3.26",
+          "VSLV.6.4": "467.58"
+        },
+        {
+          "Item": "17",
+          "Qty": "39",
+          "Price/Unit": "13.94",
+          "Total": "543.66",
+          "VSLV": "V3.13",
+          "VSLV.6.4": "460.81"
+        },
+        {
+          "Item": "18",
+          "Qty": "41",
+          "Price/Unit": "13.6",
+          "Total": "557.6",
+          "VSLV": "V2.99",
+          "VSLV.6.4": "460.81"
+        },
+        {
+          "Item": "19",
+          "Qty": "44",
+          "Price/Unit": "13.29",
+          "Total": "584.76",
+          "VSLV": "V2.86",
+          "VSLV.6.4": "609.10"
+        },
+        {
+          "Item": "20",
+          "Qty": "56",
+          "Price/Unit": "12.49",
+          "Total": "699.44",
+          "VSLV": "V2.73",
+          "VSLV.6.4": "593.62"
+        }
+      ]
+    },
+    {
+      "table_name": "DEPOT-ACHER",
+      "columns": [
+        "Item",
+        "Qty",
+        "Price/Unit",
+        "Total",
+        "VSLV",
+        "VSLV.6.4"
+      ],
+      "rows": [
+        {
+          "Item": "1",
+          "Qty": "5",
+          "Price/Unit": "56.99",
+          "Total": "284.95",
+          "VSLV": "50.51",
+          "VSLV.6.4": "565.69"
+        },
+        {
+          "Item": "2",
+          "Qty": "10",
+          "Price/Unit": "45.18",
+          "Total": "451.8",
+          "VSLV": "50.51",
+          "VSLV.6.4": "506.54"
+        },
+        {
+          "Item": "3",
+          "Qty": "14",
+          "Price/Unit": "43.59",
+          "Total": "610.26",
+          "VSLV": "40.59",
+          "VSLV.6.4": "549.23"
+        },
+        {
+          "Item": "4",
+          "Qty": "15",
+          "Price/Unit": "39.29",
+          "Total": "589.35",
+          "VSLV": "35.29",
+          "VSLV.6.4": "549.23"
+        },
+        {
+          "Item": "5",
+          "Qty": "12",
+          "Price/Unit": "38.14",
+          "Total": "457.68",
+          "VSLV": "30.99",
+          "VSLV.6.4": "535.32"
+        },
+        {
+          "Item": "6",
+          "Qty": "18",
+          "Price/Unit": "38.14",
+          "Total": "686.52",
+          "VSLV": "28.14",
+          "VSLV.6.4": "530.98"
+        },
+        {
+          "Item": "7",
+          "Qty": "14",
+          "Price/Unit": "36.45",
+          "Total": "510.3",
+          "VSLV": "25.14",
+          "VSLV.6.4": "535.10"
+        },
+        {
+          "Item": "8",
+          "Qty": "15",
+          "Price/Unit": "34.45",
+          "Total": "516.75",
+          "VSLV": "22.84",
+          "VSLV.6.4": "500.2"
+        },
+        {
+          "Item": "9",
+          "Qty": "17",
+          "Price/Unit": "32.38",
+          "Total": "550.46",
+          "VSLV": "19.38",
+          "VSLV.6.4": "525.17"
+        },
+        {
+          "Item": "10",
+          "Qty": "28",
+          "Price/Unit": "30.14",
+          "Total": "843.92",
+          "VSLV": "16.44",
+          "VSLV.6.4": "508.23"
+        },
+        {
+          "Item": "11",
+          "Qty": "30",
+          "Price/Unit": "28.14",
+          "Total": "844.2",
+          "VSLV": "13.44",
+          "VSLV.6.4": "505.53"
+        },
+        {
+          "Item": "12",
+          "Qty": "31",
+          "Price/Unit": "28.14",
+          "Total": "872.34",
+          "VSLV": "10.44",
+          "VSLV.6.4": "489.63"
+        },
+        {
+          "Item": "13",
+          "Qty": "33",
+          "Price/Unit": "26.45",
+          "Total": "872.85",
+          "VSLV": "7.44",
+          "VSLV.6.4": "510.85"
+        },
+        {
+          "Item": "14",
+          "Qty": "35",
+          "Price/Unit": "25.19",
+          "Total": "881.65",
+          "VSLV": "4.44",
+          "VSLV.6.4": "516.83"
+        },
+        {
+          "Item": "15",
+          "Qty": "39",
+          "Price/Unit": "23.59",
+          "Total": "920.01",
+          "VSLV": "1.44",
+          "VSLV.6.4": "469.63"
+        },
+        {
+          "Item": "16",
+          "Qty": "41",
+          "Price/Unit": "21.75",
+          "Total": "891.75",
+          "VSLV": "null",
+          "VSLV.6.4": "463.63"
+        },
+        {
+          "Item": "17",
+          "Qty": "42",
+          "Price/Unit": "21.13",
+          "Total": "887.46",
+          "VSLV": "null",
+          "VSLV.6.4": "469.63"
+        },
+        {
+          "Item": "18",
+          "Qty": "43",
+          "Price/Unit": "20.45",
+          "Total": "879.35",
+          "VSLV": "null",
+          "VSLV.6.4": "469.63"
+        },
+        {
+          "Item": "19",
+          "Qty": "44",
+          "Price/Unit": "19.75",
+          "Total": "869.0",
+          "VSLV": "null",
+          "VSLV.6.4": "569.63"
+        },
+        {
+          "Item": "20",
+          "Qty": "47",
+          "Price/Unit": "18.75",
+          "Total": "881.25",
+          "VSLV": "null",
+          "VSLV.6.4": "669.63"
+        }
+      ]
+    }
+  ],
+  "summary_calculations": {
+    "depot_acher_totals": {
+      "Total_Amount": "526179.02",
+      "Grand_Total": "687400.02"
+    }
+  }
+}
+```

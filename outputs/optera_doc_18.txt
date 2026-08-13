@@ -1,67 +1,67 @@
-Classification: invoice
+Classification: clasificatoin_experiment
 
 Extraction:
 ```json
 {
   "document_type": "WORK REPORT",
   "date": "15-06-2023",
-  "report_id": "(01)",
-  "work_entries": [
+  "report_id": "01",
+  "work_logs": [
     {
-      "br": "(01)",
+      "br": "01",
       "mech": null,
       "bus_no": "MPM43",
-      "work_done": "ADC5128Z7117229 01 pc battery change"
+      "work_done": "ADC5128Z711229 01 pc battery change."
     },
     {
-      "br": "(02)",
+      "br": "02",
       "mech": "L",
       "bus_no": "MPM38",
       "work_done": "02 pc battery change. ADC5121A119579 - Powerzone AEA6217A11962 - Powerzone"
     },
     {
-      "br": "(03)",
-      "mech": "✳️",
+      "br": "03",
+      "mech": "star_symbol",
       "bus_no": "MPM45",
-      "work_done": "02 pc battery change. ADC5121A119572 - Powerzone AEA6217A11960 - Powerzone"
+      "work_done": "02 pc battery change. ADC5121A119579 - Powerzone AEA6217A11960 - Powerzone"
     },
     {
-      "br": "(04)",
+      "br": "04",
       "mech": "G",
       "bus_no": "TAM26",
-      "work_done": "Driver Cabin fan plot Anail"
+      "work_done": "Driver Cabin fan plot Anail."
     },
     {
-      "br": "(05)",
+      "br": "05",
       "mech": null,
       "bus_no": "MPM39",
-      "work_done": "front oxygen temp. sensor shocket fitted"
+      "work_done": "front oxygen temp. sensor shocket fitted."
     },
     {
-      "br": "(06)",
-      "mech": "✳️",
+      "br": "06",
+      "mech": "star_symbol",
       "bus_no": "MPM42",
-      "work_done": "Rear left brake light bulb change 01 pc"
+      "work_done": "Rear left brake light bulb change 01 pc."
     },
     {
-      "br": "(07)",
-      "mech": "Z",
+      "br": "07",
+      "mech": "Z_symbol",
       "bus_no": "TAM13",
-      "work_done": "front door switch change 01 pc"
+      "work_done": "front door switch change 01 pc."
     },
     {
-      "br": "(08)",
-      "mech": "Z",
+      "br": "08",
+      "mech": "V_symbol",
       "bus_no": "TAM26",
-      "work_done": "Cell, alternator battery check"
+      "work_done": "Cell, alternator battery check."
     },
     {
-      "br": "(09)",
+      "br": "09",
       "mech": null,
       "bus_no": "MPM22",
-      "work_done": "temperature sensor changed"
+      "work_done": "temperature Sensor changed."
     }
   ],
-  "page_number": 1
+  "page": 1
 }
 ```

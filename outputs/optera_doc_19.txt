@@ -1,207 +1,198 @@
-Classification: invoice
+Classification: clasificatoin_experiment
 
 Extraction:
 ```json
 {
-  "document_type": "SARANGPUR WORK REPORT",
-  "date": "17/6/26",
-  "report_details": [
+  "document_info": {
+    "report_title": "SARANGPUR WORK REPORT",
+    "date": "17/6/26",
+    "location": "Sarangpur"
+  },
+  "work_entries": [
     {
       "sr_no": "1",
-      "work_description": "फिनिशिंग, ग्लास बफिंग (C.P.P. प्लांट)",
+      "work_description": "कलाईजा, जाम बलिया (C.P.P. प्लांट) क्लच ओवरहॉलिंग किया और मॉडिफाइड ऑयल पंप लॉक चेंज किया",
       "mech": null,
       "material": null
     },
     {
       "sr_no": "TCM 9",
-      "work_description": "क्लच ओवरहॉलिंग किया पुराना पार्ट बदलकर नया चेंज किया",
+      "work_description": "सक्शम के लॉक टारगेट किया",
       "mech": null,
       "material": null
     },
     {
       "sr_no": "TCM 14",
-      "work_description": "सक्शन के लीक वेल्ड टारगेट किया",
+      "work_description": "वेल्डिंग किया",
       "mech": null,
       "material": null
     },
     {
-      "sr_no": "TCM 54",
-      "work_description": "वेलन किया",
+      "sr_no": "TCM 59",
+      "work_description": "सक्शम ओवरहॉलिंग किया",
       "mech": null,
       "material": null
     },
     {
       "sr_no": "TCM 15",
-      "work_description": "सक्शन ओवरहॉलिंग किया",
+      "work_description": "वेल्डिंग किया",
       "mech": null,
       "material": null
     },
     {
       "sr_no": "TCM 20",
-      "work_description": "लीक वेल्ड किया, नया ढाल",
-      "mech": null,
-      "material": null
-    },
-    {
-      "sr_no": null,
-      "work_description": "ओवरहॉलिंग किया और पार्ट डाले",
-      "mech": null,
-      "material": null
-    },
-    {
-      "sr_no": null,
-      "work_description": "राम कैलाश, जगत बारे",
+      "work_description": "ओवरहॉलिंग किया और ऑयल पंप डाला",
       "mech": null,
       "material": null
     },
     {
       "sr_no": "TCM 28",
-      "work_description": "व्हील का ढक्कन का हेड्सल फिट किया",
+      "work_description": "व्हील का डैम्पलर का हाइड्रोलिक फिट किया",
       "mech": null,
       "material": null
     },
     {
       "sr_no": "TCM 34",
-      "work_description": "व्हील का ढक्कन का वेल्डिंग किया",
+      "work_description": "व्हील का डैम्पलर का गियर बॉक्स फिट किया",
       "mech": null,
       "material": null
     },
     {
       "sr_no": "TCM 15",
-      "work_description": "व्हील का ढक्कन का और मोटर बेयरिंग फिट किया",
+      "work_description": "व्हील का डैम्पलर का गियर बॉक्स फिट किया",
       "mech": null,
       "material": null
     },
     {
       "sr_no": "TCM 18",
-      "work_description": "व्हील का ढक्कन फिट किया",
+      "work_description": "डैम्पलर फिट किया",
       "mech": null,
       "material": null
     },
     {
-      "sr_no": "TCM 23",
-      "work_description": "व्हील का ढक्कन फिट किया",
+      "sr_no": "TCM 22",
+      "work_description": "डैम्पलर फिट किया",
       "mech": null,
       "material": null
     },
     {
       "sr_no": "TCM 58",
-      "work_description": "व्हील का ढक्कन का और टाली चेंज किया",
+      "work_description": "व्हील का डैम्पलर का वाली सोलिंग बदला",
       "mech": null,
       "material": null
     },
     {
       "sr_no": "TCM 10",
-      "work_description": "व्हील का ढक्कन का बीच सेट किया",
+      "work_description": "व्हील का डैम्पलर का बीच सेट किया",
       "mech": null,
       "material": null
     },
     {
       "sr_no": "TCM 14",
-      "work_description": "व्हील का ढक्कन फिट किया",
+      "work_description": "व्हील साइड डैम्पलर फिट किया",
       "mech": null,
       "material": null
     },
     {
       "sr_no": "TCM 32",
-      "work_description": "व्हील का ढक्कन फिट किया",
+      "work_description": "व्हील का डैम्पलर फिट किया",
       "mech": null,
       "material": null
     },
     {
       "sr_no": "TCM 34",
-      "work_description": "व्हील का ढक्कन फिट किया और बेयरिंग कवर फिट किया",
+      "work_description": "व्हील का डैम्पलर फिट किया और व्हील कवर फिट किया",
       "mech": null,
       "material": null
     },
     {
       "sr_no": "TCM 42",
-      "work_description": "Tire Rod बदलवा दिया दोनों सातों Engine oil 2 Ltr डाला",
-      "mech": "Arif Khan",
+      "work_description": "Tire Rod बदला गया और चारों Engine Oil 2 लीटर डाला",
+      "mech": "Arifhu",
       "material": null
     },
     {
       "sr_no": "TCM 39",
-      "work_description": "Steering oil 500gm / डीजल 250gm / Engine oil 1 Ltr",
-      "mech": "Arif Khan",
+      "work_description": "Steering Oil 500 gram और 250 gram नया Oil डाला",
+      "mech": "Arifhu",
       "material": null
     },
     {
       "sr_no": "TCM 50",
-      "work_description": "Engine oil 2 Ltr डाला Steering oil 500gm",
-      "mech": "Arif Khan",
+      "work_description": "Oil 2 liter डाला और Steering Oil 500 gram नया Oil डाला",
+      "mech": "Arifhu",
       "material": null
     },
     {
       "sr_no": "TCM 51",
-      "work_description": "Engine oil 2 Ltr डाला",
-      "mech": "Arif Khan",
+      "work_description": "Engine Oil 2 liter डाला",
+      "mech": "Arifhu",
       "material": null
     },
     {
       "sr_no": "TCM 41",
-      "work_description": "Steering oil 1 Ltr / Engine oil 2 Ltr डाला",
-      "mech": "Arif Khan",
+      "work_description": "Tire Rod बदला और Engine Oil 2 liter डाला",
+      "mech": "Arifhu",
       "material": null
     },
     {
       "sr_no": "TCM 58",
-      "work_description": "Engine oil डाला",
-      "mech": "Jagdish",
+      "work_description": "Engine Oil नया डाला",
+      "mech": "Abdulrahman",
       "material": null
     },
     {
       "sr_no": "TCM 10",
-      "work_description": "उपकरण फिटिंग किया",
-      "mech": "Jagdish",
+      "work_description": "डैम्पलर फिट किया",
+      "mech": "Abdulrahman",
       "material": null
     },
     {
       "sr_no": "TCM 8",
-      "work_description": "उपकरण फिटिंग किया",
-      "mech": "Jagdish",
+      "work_description": "डैम्पलर फिट किया",
+      "mech": "Abdulrahman",
       "material": null
     },
     {
-      "sr_no": "TCM 23",
-      "work_description": "Wheel pickup checks oil / जाने मोडन",
-      "mech": "Jagdish",
+      "sr_no": "TCM 21",
+      "work_description": "Pickup check किया और जांनने मोटर बदला",
+      "mech": "Abdulrahman",
       "material": null
     },
     {
       "sr_no": "TCM 2",
-      "work_description": "Engine oil डाला",
-      "mech": "Jagdish",
+      "work_description": "Oil 2 liter डाला",
+      "mech": "Abdulrahman",
       "material": null
     },
     {
       "sr_no": "TCM 24",
-      "work_description": "उपकरण फिटिंग किया",
-      "mech": "Jagdish",
+      "work_description": "Tire Rod बदला",
+      "mech": "Abdulrahman",
       "material": null
     },
     {
       "sr_no": "TCM 34",
-      "work_description": "Wheel alignment किया",
-      "mech": "Jagdish",
+      "work_description": "डैम्पलर फिट किया और नया डाला",
+      "mech": "Abdulrahman",
       "material": null
     },
     {
       "sr_no": "TCM 50",
-      "work_description": "Wheel alignment किया",
-      "mech": "Jagdish",
+      "work_description": "व्हील का डैम्पलर फिट किया",
+      "mech": "Abdulrahman",
       "material": null
     },
     {
       "sr_no": "TCM 7",
-      "work_description": "Engine oil डाला",
-      "mech": "Jagdish",
+      "work_description": "Engine Oil नया डाला",
+      "mech": "Abdulrahman",
       "material": null
     },
     {
-      "sr_no": "MAC 8",
-      "work_description": "उपकरण फिटिंग किया",
-      "mech": "Jagdish",
+      "sr_no": "MAC 5",
+      "work_description": "Tire Rod नया डाला",
+      "mech": "Abdulrahman",
       "material": null
     }
   ]

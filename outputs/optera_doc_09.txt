@@ -1,4 +1,4 @@
-Classification: invoice
+Classification: clasificatoin_experiment
 
 Extraction:
 ```json
@@ -9,44 +9,31 @@ Extraction:
       "items": [
         {
           "description": "Engine oil top up",
-          "quantity": "4.1 ltr"
+          "quantity": "4.1 Ltr"
         },
         {
           "description": "Coolant top up",
-          "quantity": "5.1 ltr"
+          "quantity": "5.1 Ltr"
         }
       ],
       "general_checks": {
         "scope": "all General check Buses",
-        "details": [
-          "all Buses Brake Setting",
+        "checks_performed": [
+          "all Buses Brake setting",
           "Clutch Release Bearing oiling",
           "Radiator & Air Filter Air clean"
         ]
       }
     },
     {
-      "date": null,
-      "vehicle_id": "Tcn 10",
-      "items": [
-        {
-          "description": "Battery change",
-          "note": "Remove for Tcn 44"
-        }
-      ],
-      "technician": "Arslan"
+      "entry_id": "Tcy 10",
+      "description": "Battery change",
+      "notes": "Remove for Tcy 44",
+      "assigned_to": "Asslen"
     },
     {
-      "date": null,
-      "vehicle_id": "Tcn 19",
-      "items": [
-        {
-          "description": "Battery water check"
-        },
-        {
-          "description": "Battery water Service"
-        }
-      ]
+      "entry_id": "Tcy 19",
+      "description": "Battery Water check, Battery Water Service"
     },
     {
       "date": "may 30",
@@ -62,13 +49,8 @@ Extraction:
       ]
     },
     {
-      "date": null,
-      "vehicle_id": "Tcn 55",
-      "items": [
-        {
-          "description": "door speed setting done"
-        }
-      ]
+      "entry_id": "Tcy 55",
+      "description": "door speed setting done"
     },
     {
       "date": "may 48",
@@ -84,8 +66,7 @@ Extraction:
       ]
     },
     {
-      "date": null,
-      "vehicle_id": "Tcn 10",
+      "entry_id": "Tcy 10",
       "items": [
         {
           "description": "Stator motor change",
@@ -105,20 +86,13 @@ Extraction:
       ]
     },
     {
-      "date": null,
-      "vehicle_id": "MAC-34",
-      "items": [
-        {
-          "description": "Front Shock Repairing",
-          "status": "work in progress"
-        }
-      ]
+      "entry_id": "MAC-34",
+      "description": "Front Shock Repairing work in progress"
     },
     {
-      "date": null,
-      "scope": "all Buses",
-      "items": [
+      "general_updates": [
         {
+          "scope": "all Buses",
           "description": "Coolant check & top up done"
         }
       ]

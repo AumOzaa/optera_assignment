@@ -1,12 +1,12 @@
-Classification: invoice
+Classification: clasificatoin_experiment
 
 Extraction:
 ```json
 {
   "document_type": "WORK REPORT",
-  "location": "Paldi",
   "date": "12-06-2026",
-  "work_logs": [
+  "location": "Paldi",
+  "entries": [
     {
       "sr": "01",
       "mech": null,
@@ -22,50 +22,50 @@ Extraction:
     {
       "sr": "03",
       "mech": null,
-      "bus_no": "TCM48",
-      "work_done": "02 pcs New spark plug, 02 pcs New beat fit"
+      "bus_no": "Tcm48",
+      "work_done": "01 pcs New spark plug, 01 pcs New belt fit"
     },
     {
       "sr": "04",
       "mech": null,
       "bus_no": "TAM23",
-      "work_done": "All spark plug and ignition coils are check"
+      "work_done": "All spark plugs and ignition coils are checked"
     },
     {
       "sr": "05",
       "mech": null,
-      "bus_no": "MAP42",
+      "bus_no": "MAM42",
       "work_done": "head light bulb cap"
     },
     {
       "sr": "06",
       "mech": null,
-      "bus_no": "TCM52",
-      "work_done": "01 ignition Coil change, 01 pcs beat and 01 pcs spark plug change"
+      "bus_no": "Tcm52",
+      "work_done": "01 ignition coil change, 01 pcs belt and 01 pcs spark plug change"
     },
     {
       "sr": "07",
       "mech": null,
-      "bus_no": "MPM16",
+      "bus_no": "mpm16",
       "work_done": "01 pcs battery was faulty"
     },
     {
       "sr": "08",
       "mech": null,
-      "bus_no": "TCM47",
-      "work_done": "clutch ciling, Gear siling, kin pump ciling"
+      "bus_no": "Tcm47",
+      "work_done": "clutch ciling, Gear ciling, kin pump ciling"
     },
     {
       "sr": "09",
       "mech": null,
-      "bus_no": "TCM23",
+      "bus_no": "Tpm23",
       "work_done": "08 no hose clip 01 pcs"
     },
     {
       "sr": "10",
       "mech": null,
-      "bus_no": "TCM48",
-      "work_done": "Turbo Coolant hose change. Radiator clean, all Coolant hose liner are clean"
+      "bus_no": "Tcm48",
+      "work_done": "Turbo coolant hose change. Rediator clean, all coolant hose liner are clean"
     }
   ],
   "page_number": 1

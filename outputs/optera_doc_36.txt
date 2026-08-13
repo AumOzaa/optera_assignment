@@ -1,1 +1,34 @@
-Classification: notUseful
+Classification: clasificatoin_experiment
+
+Extraction:
+```json
+{
+  "extracted_text": {
+    "product_codes": [
+      "DMD-2429-8",
+      "WY15 B",
+      "00080"
+    ],
+    "serial_number": "V002945 1624"
+  },
+  "object_description": "Industrial wheel rim or tire component",
+  "visible_markings": [
+    {
+      "label": "model_or_part_number",
+      "value": "DMD-2429-8"
+    },
+    {
+      "label": "specification",
+      "value": "WY15 B"
+    },
+    {
+      "label": "numeric_code",
+      "value": "00080"
+    },
+    {
+      "label": "serial_identification",
+      "value": "V002945 1624"
+    }
+  ]
+}
+```

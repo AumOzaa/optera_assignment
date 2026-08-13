@@ -1,17 +1,18 @@
-Classification: invoice
+Classification: clasificatoin_experiment
 
 Extraction:
 ```json
 {
   "document_type": "WORK REPORT",
   "company": "Mexco",
-  "date": "7/6/2024",
+  "date": "7/6/2023",
+  "page": 1,
   "work_entries": [
     {
       "sr": 1,
       "bus_no": "44",
       "mech": "Dayanand",
-      "work_done": "Ange Peche Tyre change Kija"
+      "work_done": "Age peche Tyre change Kija"
     },
     {
       "sr": null,
@@ -35,13 +36,13 @@ Extraction:
       "sr": null,
       "bus_no": "3",
       "mech": null,
-      "work_done": "50, 51, 20, 13, 23, 14, 17, Horn checking"
+      "work_done": "50, 51, 20, 13, 23, 14, 17 Horn checking"
     },
     {
-      "sr": null,
+      "sr": 2,
       "bus_no": "26",
-      "mech": "Santosh",
-      "work_done": "Four lined ka liner dala, 2 liter engine oil"
+      "mech": "Sandeep",
+      "work_done": "Four lined Ka liner dala. 2 liter engine oil"
     },
     {
       "sr": null,
@@ -59,7 +60,7 @@ Extraction:
       "sr": null,
       "bus_no": "11",
       "mech": null,
-      "work_done": "200y shaving oil top up"
+      "work_done": "200y shiming oil top up"
     },
     {
       "sr": null,
@@ -71,7 +72,7 @@ Extraction:
       "sr": null,
       "bus_no": "3",
       "mech": null,
-      "work_done": "Four lined ka Brak Setting"
+      "work_done": "four lined Ka Brak setting"
     },
     {
       "sr": null,
@@ -83,19 +84,19 @@ Extraction:
       "sr": null,
       "bus_no": "42",
       "mech": null,
-      "work_done": "Soni ke chal gat transfer"
+      "work_done": "Soni ke chal gab trasfar"
     },
     {
       "sr": null,
       "bus_no": "49",
       "mech": null,
-      "work_done": "Htra chau gat transfer"
+      "work_done": "Htra chari gab trasfar"
     },
     {
       "sr": null,
       "bus_no": "35",
       "mech": null,
-      "work_done": "Depo gat transfer"
+      "work_done": "Depo gab trasfar"
     },
     {
       "sr": null,
@@ -104,13 +105,13 @@ Extraction:
       "work_done": "(Oil filter, 4 Plug, 11 Silver Oil) x 2 Service"
     },
     {
-      "sr": 5,
+      "sr": 3,
       "bus_no": "51",
       "mech": "Girdhari",
-      "work_done": "Battery change Kija MAC-15 ka 1 Horn setting"
+      "work_done": "Battery change Kija MAC-15 Ka 1 Horn setting"
     },
     {
-      "sr": 6,
+      "sr": null,
       "bus_no": "19",
       "mech": "Joginder",
       "work_done": "Two Radiator new fitting"
@@ -119,16 +120,16 @@ Extraction:
       "sr": null,
       "bus_no": "11",
       "mech": null,
-      "work_done": "Air leakage check kiya"
+      "work_done": "Air lekage check kiya"
     },
     {
       "sr": null,
       "bus_no": "3",
       "mech": null,
-      "work_done": "Rear door Air leakage check"
+      "work_done": "Rear door Air lekage check"
     },
     {
-      "sr": 7,
+      "sr": 4,
       "bus_no": "17",
       "mech": "KALAM",
       "work_done": "Ac check Blower motor fail Pending"
@@ -151,7 +152,6 @@ Extraction:
       "mech": null,
       "work_done": "Ac check Condenser fan Problem Pending"
     }
-  ],
-  "page_number": 1
+  ]
 }
 ```

@@ -1,4 +1,4 @@
-Classification: invoice
+Classification: clasificatoin_experiment
 
 Extraction:
 ```json
@@ -10,40 +10,39 @@ Extraction:
       "8511952874",
       "7567838303"
     ],
+    "address": "Shop No.18 Radha Krushna Transport Nagar, Nr. Radha Krishna Hotel, N/H. No.8, Motali, Ta. Ankleshwar, Dist. Bharuch.",
     "bank_details": {
       "ifsc": "PUNB0390100",
       "account_no": "3901000400036330"
     },
-    "address": "Shop No.18 Radha Krishna Transport Nagar, Nr. Radha Krishna Hotel, N/H. No.8, Motali, Ta. Ankleshwar, Dist. Bharuch.",
-    "invoice_no": "1380",
+    "invoice_no": null,
     "date": "15/06/2026",
-    "customer_details": {
-      "name": "D.T.C",
-      "address": "Ankleshwar",
-      "gstin": null,
-      "mobile": null
-    },
-    "vehicle_no": "GJ 16 AV 6155",
-    "line_items": [
-      {
-        "sr_no": 1,
-        "particular": "Laptop Diagnostic",
-        "rate": null,
-        "qty": null,
-        "amount": 500,
-        "ps": null
-      }
-    ],
-    "totals": {
-      "rupees_in_word": null,
-      "advance": null,
-      "balance": null,
-      "total": 500
-    },
-    "signatures": {
-      "customer_sign": null,
-      "authorised_signature": "Present"
+    "customer_name": "D T C",
+    "customer_address": "Ankleshwar",
+    "customer_gstin": null,
+    "customer_mobile": null,
+    "vehicle_no": "GJ16 AV6155"
+  },
+  "line_items": [
+    {
+      "sr_no": 1,
+      "particular": "Laptop Diagnostic",
+      "rate": null,
+      "qty": null,
+      "amount": 500,
+      "ps": null
     }
+  ],
+  "totals": {
+    "advance": null,
+    "balance": null,
+    "total_amount": 500,
+    "rupees_in_word": null
+  },
+  "document_metadata": {
+    "document_type": "Invoice/Bill",
+    "copy_type": "ORIGINAL FOR RECIPIENT",
+    "internal_reference_number": "1380"
   }
 }
 ```

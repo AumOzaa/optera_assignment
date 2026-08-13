@@ -1,183 +1,138 @@
-Classification: invoice
+Classification: clasificatoin_experiment
 
 Extraction:
 ```json
 {
   "document_type": "VADAJ WORK REPORT",
   "date": "7/6/26",
-  "work_entries": [
+  "entries": [
     {
-      "personnel": "Kamlesh / Pathak",
-      "tasks": [
+      "staff_name": "Kamlesh / Pathak",
+      "work_details": [
         {
           "id": "TCM 28, 35, 39, 90",
-          "description": "सम्पूरन चेक करके ओके करके वापस भेज दिया गया है",
-          "mech": null,
-          "material": null
+          "description": "साधारण चेक किया औरका कुमार काम किया गया"
         },
         {
           "id": "TCM 28",
-          "description": "ऑयल पंप सिलो-आए ठीक किया गया",
-          "mech": null,
-          "material": null
+          "description": "अंदर गंदा साफ किया, आगे बीयर ब्लॉक और"
         },
         {
           "id": "TCM 30",
-          "description": "तेल पंप सिलो-आए ठीक किया गया",
-          "mech": null,
-          "material": null
+          "description": "चेक अंदर गंदा साफ किया"
         },
         {
           "id": "TCM 35",
-          "description": "ऑयल पंप सिलो-आए ठीक किया गया",
-          "mech": null,
-          "material": null
+          "description": "अंदर गंदा साफ किया, आगे बीयर ब्लॉक और"
         },
         {
           "id": "TCM 39",
-          "description": "सील ठीक करके आये आये और पाइप फिटिंग चेक की गयी",
-          "mech": null,
-          "material": null
+          "description": "अंदर गंदा साफ किया, आगे बीयर ब्लॉक और गियर पागि रि लीनज अन्य"
         },
         {
           "id": "R. TOM 22",
-          "description": "इलेक्ट्रिक मोटर की फिटिंग का ओके करके फिट किया",
-          "mech": null,
-          "material": null
+          "description": "इन्टरनल प्रसेरली पिन निकाला औरका किया फिर"
         },
         {
           "id": "TOM 2",
-          "description": "पम्प फिट करके आये",
-          "mech": null,
-          "material": null
+          "description": "अंदर गंदा साफ किया"
         },
         {
           "id": "TOM 12",
-          "description": "चेक करके आये",
-          "mech": null,
-          "material": null
+          "description": "अंदर गंदा साफ किया"
         },
         {
           "id": "MAC 1",
-          "description": "बकेट मोटर का काम करके आये TOM 17 में",
-          "mech": null,
-          "material": null
+          "description": "अंदर गंदा साफ किया औरका लाया गया TOM 17 से"
+        }
+      ],
+      "sections": [
+        {
+          "section_name": "Body 0 - साइडलाइन / लबराहट",
+          "items": [
+            {
+              "id": "TOM 21",
+              "description": "नया न स नया गियर हम्मेर रिपेयर किया"
+            },
+            {
+              "id": "TOM 36",
+              "description": "पार्कर लाइना 81 दाना डाला"
+            },
+            {
+              "id": "TOM 65",
+              "description": "पार्कर लाइना 81 दाना डाला"
+            },
+            {
+              "id": "TOM 3",
+              "description": "नयार भागो S/2 डाला"
+            },
+            {
+              "id": "TOM 34",
+              "description": "नया न सो नातो S/2 डाला"
+            },
+            {
+              "id": "TOM 4",
+              "description": "नया न दा भा दा S/2 डाला"
+            },
+            {
+              "id": "TOM 35",
+              "description": "पिंडडा हऊपाउ हपड़ा डस्ट S/2 डाला"
+            }
+          ]
         }
       ]
     },
     {
-      "category": "Body",
-      "personnel": "श्रीमंतसाळ / लक्ष्मणभाई",
-      "tasks": [
-        {
-          "id": "TOM 21",
-          "description": "शाफ्ट के साथ पाइप फिटिंग रिपेयर किया",
-          "mech": null,
-          "material": null
-        },
-        {
-          "id": "TOM 36",
-          "description": "पार्कर पाइप का डाला डाला",
-          "mech": null,
-          "material": null
-        },
-        {
-          "id": "TOM 65",
-          "description": "पार्कर पाइप का डाला डाला",
-          "mech": null,
-          "material": null
-        },
-        {
-          "id": "TOM 3",
-          "description": "डंपर बॉडी 5/2 डाला",
-          "mech": null,
-          "material": null
-        },
-        {
-          "id": "TOM 34",
-          "description": "डंपर बॉडी 5/2 डाला",
-          "mech": null,
-          "material": null
-        },
+      "staff_name": "Hitesh / Nilesh",
+      "work_details": [
         {
           "id": "TOM 4",
-          "description": "डंपर बॉडी 5/2 डाला",
-          "mech": null,
-          "material": null
-        },
-        {
-          "id": "TOM 35",
-          "description": "विंडो ग्लास फिटिंग 5/2 डाला",
-          "mech": null,
-          "material": null
-        }
-      ]
-    },
-    {
-      "personnel": "Hitesh / Nilesh",
-      "tasks": [
-        {
-          "id": "TOM 4",
-          "description": "बकेट केन के TOM 10 में डाला",
-          "mech": null,
-          "material": null
+          "description": "कि बेटी रेल के TOM 10 में डाला"
         },
         {
           "id": "TOM 6",
-          "description": "कन लगन चालू किया",
-          "mech": null,
-          "material": null
+          "description": "कम लाइट चालू किया"
         },
         {
           "id": "TOM 4",
-          "description": "ECP पाइप को TOM 6 में डाला",
-          "mech": null,
-          "material": null
+          "description": "का ECU बॉक्स के TOM 6 में डाला"
         },
         {
           "id": "TOM 20",
-          "description": "बकेट बॉडी डाला",
-          "mech": null,
-          "material": null
+          "description": "चेक का बादो डाला"
         },
         {
           "id": "TOM 52",
-          "description": "चाट का रिंग स्ट्रक्चर फिट डाला",
-          "mech": null,
-          "material": null
+          "description": "बात का रिली स्ट्रक्चर रिली डाला"
         },
         {
           "id": "TOM 11, 10, 16",
-          "description": "चारों टीएम बैक बॉडी डाला बाहर चालू किया",
-          "mech": null,
-          "material": null
+          "description": "चेक कर लीन बाद दाना डाला बाहर चालू किया"
         },
         {
           "id": "TOM 8",
-          "description": "ROM बैक नया डाला टायर चालू किया",
-          "mech": null,
-          "material": null
+          "description": "ROM, ब्लॉक नया दाना डाला टाइपर चालू किया"
         },
         {
           "id": "TOM 27",
-          "description": "ROM बैक ब्लाक नया डाला",
-          "mech": null,
-          "material": null
+          "description": "ROM व ब्लॉक नया दाना डाला"
         },
         {
           "id": "TOM 6",
-          "description": "हॉर्न नया डाला",
-          "mech": null,
-          "material": null
+          "description": "हिन दाना डाला"
         },
         {
           "id": "TOM 10",
-          "description": "हॉर्न नया डाला",
-          "mech": null,
-          "material": null
+          "description": "हिन नया डाला"
         }
       ]
     }
-  ]
+  ],
+  "columns_header": {
+    "SR": null,
+    "WORK": "present",
+    "MECH": null,
+    "MATERIAL": null
+  }
 }
 ```

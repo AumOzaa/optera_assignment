@@ -1,4 +1,4 @@
-Classification: invoice
+Classification: clasificatoin_experiment
 
 Extraction:
 ```json
@@ -6,23 +6,23 @@ Extraction:
   "document_type": "WORK REPORT",
   "date": "11-06-2020",
   "page": 1,
-  "report_number": "01",
-  "entries": [
+  "report_id": "01",
+  "work_logs": [
     {
       "sr": "01",
       "mech": null,
       "bus_no": "TAM13",
-      "work_done": "clutch plate set change"
+      "work_done": "Clutch plate set change"
     },
     {
       "sr": "02",
       "mech": "L",
       "bus_no": "Tcm52",
-      "work_done": "cooling plate Assy change, anabond tube 01 pc, benzo Visor 02 pc, breather pipe broken"
+      "work_done": "Cooling plate Assy change, anabond tube 01 pc, benzo Visor 02 pc, breather pipe broken"
     },
     {
       "sr": "03",
-      "mech": "sun-symbol",
+      "mech": "symbol_star",
       "bus_no": "TAM17",
       "work_done": "HPR Coolant hose change"
     },
@@ -40,7 +40,7 @@ Extraction:
     },
     {
       "sr": "06",
-      "mech": "sun-symbol",
+      "mech": "symbol_star",
       "bus_no": "Tcm47",
       "work_done": "250 ml. brake oil topup, 500 ml. stg oil topup, clutch oiling"
     },
@@ -48,7 +48,7 @@ Extraction:
       "sr": "07",
       "mech": null,
       "bus_no": "TAM17",
-      "work_done": "horn Setting, 01pc fuse"
+      "work_done": "horn Setting, 01 pc fuse"
     },
     {
       "sr": "08",

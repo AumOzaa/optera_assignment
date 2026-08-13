@@ -1,133 +1,109 @@
-Classification: invoice
+Classification: clasificatoin_experiment
 
 Extraction:
 ```json
 {
-  "merchant_details": {
-    "name": "Sajid Tyre Service",
-    "services_offered": "ALL TYPES OF TYRE PUNCTURE, LANGOT, FILTER & SERVICES",
-    "address": "U.P.Dhaba, Nr. Nayara Petrolpump, Bhensali, Ta: Vaga, Dist .: Bharuch."
-  },
-  "invoice_details": {
-    "document_type": "Cash Memo",
-    "invoice_number": "196",
-    "date": "07/07/2023",
-    "vehicle_number": "GJ 06 AV 2305",
-    "customer_name": null
-  },
+  "document_type": "Cash Memo",
+  "business_name": "Sajid Tyre Service",
+  "business_description": "ALL TYPES OF TYRE PUNCTURE, LANGOT, FILTER & SERVICES",
+  "address": "U.P.Dhaba, Nr. Nayara Petrolpump, Bhensali, Ta: Vaga, Dist .: Bharuch.",
+  "memo_number": "196",
+  "date": "07/07/2026",
+  "vehicle_no": "GJ06 AV 2305",
+  "customer_name": null,
   "line_items": [
     {
       "item_no": 1,
-      "description": "Puncture Fitting",
-      "quantity": 1,
-      "unit_price": 150,
-      "total_amount": 150
+      "particulars": "Puncture Fitting",
+      "quantity": "1",
+      "amount": 150
     },
     {
       "item_no": 2,
-      "description": "Extra Puncture",
+      "particulars": "Extra Puncture",
       "quantity": null,
-      "unit_price": null,
-      "total_amount": null
+      "amount": null
     },
     {
       "item_no": 3,
-      "description": "Machine Fitting",
-      "quantity": 1,
-      "unit_price": 50,
-      "total_amount": 50
+      "particulars": "Machine Fitting",
+      "quantity": "1",
+      "amount": 50
     },
     {
       "item_no": 4,
-      "description": "Langot",
+      "particulars": "Langot",
       "quantity": null,
-      "unit_price": null,
-      "total_amount": null
+      "amount": null
     },
     {
       "item_no": 5,
-      "description": "Geater",
+      "particulars": "Geater",
       "quantity": null,
-      "unit_price": null,
-      "total_amount": null
+      "amount": null
     },
     {
       "item_no": 6,
-      "description": "Omni Patch 7-6 No-2",
+      "particulars": "Omni Patch 7-6 No-2",
       "quantity": null,
-      "unit_price": 1400,
-      "total_amount": 1400
+      "amount": 1400
     },
     {
       "item_no": 7,
-      "description": "Tube",
+      "particulars": "Tube",
       "quantity": null,
-      "unit_price": null,
-      "total_amount": null
+      "amount": null
     },
     {
       "item_no": 8,
-      "description": "Tyre",
+      "particulars": "Tyre",
       "quantity": null,
-      "unit_price": null,
-      "total_amount": null
+      "amount": null
     },
     {
       "item_no": 9,
-      "description": "Valve Body",
+      "particulars": "Valve Body",
       "quantity": null,
-      "unit_price": null,
-      "total_amount": null
+      "amount": null
     },
     {
       "item_no": 10,
-      "description": "Valve Pin",
+      "particulars": "Valve Pin",
       "quantity": null,
-      "unit_price": null,
-      "total_amount": null
+      "amount": null
     },
     {
       "item_no": 11,
-      "description": "Tyre Opening Fitting",
+      "particulars": "Tyre Opening Fitting",
       "quantity": null,
-      "unit_price": null,
-      "total_amount": null
+      "amount": null
     },
     {
       "item_no": 12,
-      "description": "Simple Patch",
+      "particulars": "Simple Patch",
       "quantity": null,
-      "unit_price": null,
-      "total_amount": null
+      "amount": null
     },
     {
       "item_no": 13,
-      "description": "Air Check",
+      "particulars": "Air Check",
       "quantity": null,
-      "unit_price": null,
-      "total_amount": null
+      "amount": null
     },
     {
       "item_no": 14,
-      "description": "Redial Patch",
+      "particulars": "Redial Patch",
       "quantity": null,
-      "unit_price": null,
-      "total_amount": null
+      "amount": null
     },
     {
       "item_no": 15,
-      "description": "Filter",
+      "particulars": "Filter",
       "quantity": null,
-      "unit_price": null,
-      "total_amount": null
+      "amount": null
     }
   ],
-  "totals": {
-    "grand_total": 1600,
-    "currency": "Rs."
-  },
-  "footer": {
-    "signature_present": true
-  }
+  "total_amount": 1600,
+  "signature_present": true
 }
 ```

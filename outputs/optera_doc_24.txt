@@ -1,115 +1,123 @@
-Classification: invoice
+Classification: clasificatoin_experiment
 
 Extraction:
 ```json
 {
-  "document_date": "26/6/26",
-  "location": "Lala-kubul, Bijapur",
+  "document_details": {
+    "date": "20/6/26",
+    "location": "Lala kukul, Bijapur",
+    "notes": "Handwritten records"
+  },
   "entries": [
     {
-      "item_id": "TMM-7",
-      "description": "घाटे में घटकर पलट, ओलाएं",
-      "details": null
+      "id": "TNM-7",
+      "description": "छाते के अंदर पलत पलटना",
+      "value": null
     },
     {
-      "item_id": "TMM-8",
-      "description": "बड़ी गिरत नरम",
-      "details": null
+      "id": "TNM-8.9",
+      "description": "बड़ी गिरते रहे",
+      "value": null
     },
     {
-      "item_id": "TMM-9",
-      "description": "बेंक सटैया किया",
-      "details": null
+      "id": "TNM-9.1",
+      "description": "बोर संडेना किया",
+      "value": null
     },
     {
-      "item_id": "TMM-44",
-      "description": "सेटिंग का कापर डाला 7509m",
-      "details": null
+      "id": "TNM-44",
+      "description": "सेंटीन के कागज डाला",
+      "value": "7500m"
     },
     {
-      "item_id": "TMM-16",
-      "description": "मेब कांड रा जे संडे डाट",
-      "details": null
+      "id": "TNM-16",
+      "description": "मेम्बरा का रे संडे डाटा",
+      "value": null
     },
     {
-      "item_id": "TMM-14",
-      "description": "होद / Issoo / Gopal",
-      "details": null
+      "id": "Body_Island_Gopal",
+      "description": "TNM-18 जो बाद और ऊपर गया",
+      "value": null
     },
     {
-      "item_id": "TMM-18",
-      "description": "जोन और निगाज",
-      "details": null
+      "id": "TNM-81",
+      "description": "दोन संडे संडे कागज डाला",
+      "value": null
     },
     {
-      "item_id": "TMM-81",
-      "description": "होद सापा सटाय सापा डाला",
-      "details": null
+      "id": "TNM-34",
+      "description": "पिट सा बारन फिनिश किया",
+      "value": null
     },
     {
-      "item_id": "TMM-34",
-      "description": "पिं जो बरन पिपरिया किया",
-      "details": null
+      "id": "TNM-13",
+      "description": "पिट संडे संडे कागज फोड़ा हुआ था",
+      "value": null
     },
     {
-      "item_id": "TMM-13",
-      "description": "प्रस संगा सापा सटाय पीला इकट्ठा किया",
-      "details": null
+      "id": "TNM-16",
+      "description": "का तसली संडे कागज द्वारा",
+      "value": null
     },
     {
-      "item_id": "TMM-16",
-      "description": "की तसली सापा सटाय पियरु डाला",
-      "details": "हो गया है डगाते नही पय पापुनजर पादप का"
+      "id": "TNM-18",
+      "description": "का उजला का सही कागजात पादता था",
+      "value": null
     },
     {
-      "item_id": "TMM-7",
-      "description": "दाग सापान वर पाना",
-      "details": "नग सापान वर पाना पा सापान वर पानसा सापान वर पान सापान वर पान सापान वर पान सापान वर पान सापान वर पान सापान वर पान सापान वर पान सापान वर पान सापान वर पान सापान वर पान सापान वर पान सापान वर पान"
+      "id": "TNM-7",
+      "description": "दाल संदेर वह पादता वह पादना",
+      "value": null
     },
     {
-      "item_id": "TMM-2",
-      "description": "नग सापान वर पानसा सापान वर पान सापान वर पान सापान वर पान सापान वर पान सापान वर पान सापान वर पान सापान वर पान सापान वर पान सापान वर पान सापान वर पान सापान वर पान सापान वर पान सापान वर पान सापान वर पान",
-      "details": null
+      "id": "TNM-7",
+      "description": "लगा होकर बाद पाद का भावना दिया",
+      "value": null
     },
     {
-      "item_id": "TMM-61",
-      "description": "सोत हो वापरीय पर कुछ बहुत",
-      "details": null
+      "id": "TNM-7",
+      "description": "दाल होकर बाद पाद का भावना दिया",
+      "value": null
     },
     {
-      "item_id": "TMM-38",
-      "description": "प्रसाधनी का पाबन",
-      "details": null
+      "id": "TNM-61",
+      "description": "सेंत ही वापिस पर कुछ बात बताता",
+      "value": null
     },
     {
-      "item_id": "TMM-45",
-      "description": "वही का एक प्रसाध",
-      "details": "की कुछ बहुत"
+      "id": "TNM-38",
+      "description": "प्रवाहित का भावना तो फिर बाद",
+      "value": null
     },
     {
-      "item_id": "TMM-10",
-      "description": "हो लाट दाट",
-      "details": "नब दाट नब दाट नब दाट नब दाट नब दाट नब दाट नब दाट नब दाट नब दाट नब दाट नब दाट नब दाट नब दाट नब दाट नब दाट नब दाट नब दाट नब दाट नब दाट नब दाट नब दाट नब दाट नब दाट नब दाट नब दाट"
+      "id": "TNM-45",
+      "description": "वादी का एक पादने में फिर बात बताता",
+      "value": null
     },
     {
-      "item_id": "TMM-YA",
-      "description": "पन लाट दाट",
-      "details": null
+      "id": "TNM-10",
+      "description": "हा लागत टोर वह बाद डाटा",
+      "value": null
     },
     {
-      "item_id": "TMM-VECU",
-      "description": "मराठस है यह जलत",
-      "details": null
+      "id": "TNM-ya",
+      "description": "नपा लागत सही पाद दिया",
+      "value": null
     },
     {
-      "item_id": "TMM-3",
-      "description": "मिश्र",
-      "details": "पिं का प्रसाध का बा वापरीय पेक"
+      "id": "TNM-VECU",
+      "description": "प्रवाहित है वह डाटा पादना",
+      "value": null
     },
     {
-      "item_id": "TMM-18",
-      "description": "सापाने व प्रसाधनी पेक",
-      "details": "हो गया पीपु"
+      "id": "TNM-3",
+      "description": "पिट का प्रवालन का वह वापिस दो",
+      "value": null
+    },
+    {
+      "id": "TNM-18",
+      "description": "लागतन का प्रवालन दिया और पादना",
+      "value": null
     }
   ]
 }

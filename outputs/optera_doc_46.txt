@@ -1,1 +1,46 @@
-Classification: notUseful
+Classification: clasificatoin_experiment
+
+Extraction:
+```json
+{
+  "items": [
+    {
+      "object": "battery",
+      "brand": "EXIDE",
+      "color": "red",
+      "status": "used/discarded",
+      "serial_number": "200440 00000",
+      "position": "top"
+    },
+    {
+      "object": "battery",
+      "brand": "EXIDE",
+      "color": "red",
+      "status": "used/discarded",
+      "serial_number": "200440 00000",
+      "position": "bottom"
+    },
+    {
+      "object": "tire",
+      "brand": "TYRE...",
+      "status": "discarded",
+      "position": "left"
+    },
+    {
+      "object": "cardboard",
+      "status": "discarded",
+      "position": "left"
+    },
+    {
+      "object": "metal_frame",
+      "shape": "rectangular",
+      "status": "discarded",
+      "position": "right"
+    }
+  ],
+  "environment": {
+    "setting": "outdoor/dirt ground",
+    "condition": "waste/scrap area"
+  }
+}
+```

@@ -1,152 +1,166 @@
-Classification: invoice
+Classification: clasificatoin_experiment
 
 Extraction:
 ```json
 {
-  "document_title": "SARANGPUR WORK REPORT",
-  "date": "19/6/",
-  "department": "MECH",
-  "work_log": [
-    {
-      "sr_no": "TAM 34",
-      "work_description": "आगद का लोहे का काम किया"
-    },
-    {
-      "sr_no": "TAM 55",
-      "work_description": "आगद का लोहे का ड्रेनर किया"
-    },
-    {
-      "sr_no": "TAM 46",
-      "work_description": "पाइप का लेवलिंग किया"
-    },
-    {
-      "sr_no": "TAM 6",
-      "work_description": "लोहे का काम किया"
-    },
-    {
-      "sr_no": "TAM 8",
-      "work_description": "लोहे का काम किया"
-    },
-    {
-      "sr_no": "TCM 21",
-      "work_description": "आगद का लेवलिंग काम किया और फिटिंग किया"
-    },
-    {
-      "sr_no": "TAM 38",
-      "work_description": "वि.डी.एस.आर. का काम किया"
-    },
-    {
-      "sr_no": "TOM 20",
-      "work_description": "पाइप का लेवलिंग काम किया"
-    },
-    {
-      "sr_no": "TOM 28",
-      "work_description": "आगद का लेवलिंग और फिटिंग काम किया"
-    },
-    {
-      "sr_no": "Tom 50",
-      "work_description": "इंडोर का लोहे का काम किया और फिटिंग काम किया"
-    },
-    {
-      "sr_no": "TAM 15",
-      "work_description": "लोहे का काम किया"
-    },
-    {
-      "sr_no": "TOM 12",
-      "work_description": "लोहे का काम किया"
-    },
-    {
-      "sr_no": "TAM 35",
-      "work_description": "लोहे का काम किया"
-    },
-    {
-      "sr_no": "TOM 51",
-      "work_description": "लोहे का काम किया"
-    },
-    {
-      "sr_no": "TOM 25, 29",
-      "work_description": "लोहे का काम किया"
-    },
-    {
-      "sr_no": "MAN 1",
-      "work_description": "लोहे का काम किया"
-    }
-  ],
-  "additional_notes": {
-    "general_remarks": "TAM 14, 15, 16, 22, 34 का लेवलिंग काम किया",
-    "specific_items": [
-      {
-        "id": "TAM 22",
-        "description": "लोहे का काम किया"
-      },
-      {
-        "id": "TAM 34",
-        "description": "इंडोर का लोहे का काम किया"
-      },
-      {
-        "id": "TAM 14",
-        "description": "लोहे का काम किया"
-      },
-      {
-        "id": "TAM 16",
-        "description": "आगद का काम किया"
-      }
-    ],
-    "inspection_note": "सभी मशीनों की फिटिंग चेक की गई"
+  "document_header": {
+    "title": "SARANGPUR WORK REPORT",
+    "date": "19/6/",
+    "department": "MECH"
   },
-  "station_status_table": [
+  "work_report_table": [
     {
-      "id": "TAM 15",
-      "status_1": "Check ok",
-      "status_2": "Check ok"
+      "sr": "TAM 34",
+      "work": "आगों काल लीकाव TAM काम किया"
     },
     {
-      "id": "TAM 2",
-      "status_1": "Check ok",
-      "status_2": "Check ok"
+      "sr": "TAM 15",
+      "work": "आगों काल लीकाव ड्रेनेर किया"
     },
     {
-      "id": "TOM 2",
-      "status_1": "Check ok",
-      "status_2": "Check ok"
+      "sr": "TAM 16",
+      "work": "पैक कार ड्रेनवाप लीकाव"
     },
     {
-      "id": "TAM 61",
-      "status_1": "Check ok",
-      "status_2": "Check ok"
+      "sr": "TAM 22",
+      "work": "लीकाव TAM काम किया"
     },
     {
-      "id": "TOM 13",
-      "status_1": "Check ok",
-      "status_2": "Check ok"
+      "sr": "TAM 23",
+      "work": "पैक कार लीकाव लीकाव किया"
     },
     {
-      "id": "MAN 10",
-      "status_1": "Not pickup",
-      "status_2": "Check ok"
+      "sr": "TCM 21",
+      "work": "आगों कार वाशपर लीकाव काम किया और फिट किया"
     },
     {
-      "id": "MAN 30",
-      "status_1": "Check ok",
-      "status_2": "Check ok"
+      "sr": "TCM 33",
+      "work": "वि.ओ. TAM 2 जगह लीकाव"
     },
     {
-      "id": "TOM 2",
-      "status_1": "Check ok",
-      "status_2": "Check ok"
+      "sr": "TCM 20",
+      "work": "पैक कार लीकाव काम किया"
     },
     {
-      "id": "TAM 46",
-      "status_1": "Check ok",
-      "status_2": "Check ok"
+      "sr": "TCM 28",
+      "work": "आगों कार वाशपर सैंडपंप फिट किया गया"
     },
     {
-      "id": "TAM 55",
-      "status_1": "Check ok",
-      "status_2": "Check ok"
+      "sr": "TCM 30",
+      "work": "ओईलायजर का उसकी लीकाव साफ किया और मोटर फैन पंप साफ़ किया और फिट किया"
+    },
+    {
+      "sr": "TAM 15",
+      "work": "ओईलायजर मोटर फैन साफ़ किया"
+    },
+    {
+      "sr": "TAM 12",
+      "work": "बोनस ओईलायजर 2000 साफ़ किया"
+    },
+    {
+      "sr": "TAM 35",
+      "work": "पैक कार के और साफ़ किया"
+    },
+    {
+      "sr": "TAM 51",
+      "work": "sr 88 20 5 C"
+    },
+    {
+      "sr": "TAM 25, 29",
+      "work": "ड्राइन ओईलायजर काम"
+    },
+    {
+      "sr": "MAN 1",
+      "work": "कम्प्रेसर फिट"
     }
   ],
-  "signature_present": true,
-  "signature_name": "H. Bhav. Undava"
+  "signature": "H.K. Bhow. Ustad",
+  "general_notes": [
+    {
+      "item": "TAM 14, 15, 16, 22, 34",
+      "status": "कमांडर जनरल चेकिंग किया गया"
+    },
+    {
+      "item": "TAM 22",
+      "status": "ड्राइन ओईलायजर साफ़ किया"
+    },
+    {
+      "item": "TAM 34",
+      "status": "आइडलायजर ओईलायजर साफ़ किया"
+    },
+    {
+      "item": "TAM 14",
+      "status": "गार्ड ड्रेनवाप 1 बार साफ़ किया"
+    },
+    {
+      "item": "TAM 16",
+      "status": "आगों कार ड्रेनवाप नया पाइप डाला"
+    },
+    {
+      "general_comment": "साफो गाड़ी में और सारी लीकाव ब्लॉक ऑयल चेक किया गया"
+    }
+  ],
+  "station_report_table": [
+    {
+      "sr": "TAM 15",
+      "item_1": "तेल 132 L",
+      "item_2": "Check ok",
+      "item_3": "साफु Check ok"
+    },
+    {
+      "sr": "TAM 21",
+      "item_1": "तेल 132 L",
+      "item_2": "गाडी Check ok",
+      "item_3": null
+    },
+    {
+      "sr": "TCM 2",
+      "item_1": "तेल 132 L",
+      "item_2": "चार-चाली भी ok",
+      "item_3": null
+    },
+    {
+      "sr": "TCM 61",
+      "item_1": "तेल 132 L",
+      "item_2": "वाशपर भी ok",
+      "item_3": null
+    },
+    {
+      "sr": "TCM 73",
+      "item_1": "तेल 132 L",
+      "item_2": "सैंडपंप नया लगाया",
+      "item_3": null
+    },
+    {
+      "sr": "MAN 10",
+      "item_1": "Not Pickup",
+      "item_2": "Check ok",
+      "item_3": null
+    },
+    {
+      "sr": "TCM 30",
+      "item_1": "तेल 132 L",
+      "item_2": "साफ किया",
+      "item_3": "साफ किया"
+    },
+    {
+      "sr": "TCM 2",
+      "item_1": "तेल 132 L",
+      "item_2": "साफ किया",
+      "item_3": null
+    },
+    {
+      "sr": "TCM 16",
+      "item_1": "तेल 132 L",
+      "item_2": "साफ किया",
+      "item_3": null
+    },
+    {
+      "sr": "TCM 85",
+      "item_1": "तेल 132 L",
+      "item_2": "साफ किया",
+      "item_3": null
+    }
+  ]
 }
 ```

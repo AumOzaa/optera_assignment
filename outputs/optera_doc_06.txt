@@ -1,51 +1,59 @@
-Classification: invoice
+Classification: clasificatoin_experiment
 
 Extraction:
 ```json
 {
-  "document_title": "KARANGPUR WORK REPORT",
-  "date": "10/6/22",
-  "table_data": [
+  "document_info": {
+    "title": "KARANGPUR WORK REPORT",
+    "date": "10/6/22",
+    "columns": [
+      "SR",
+      "WORK",
+      "MECH",
+      "MATERIAL"
+    ]
+  },
+  "work_report_entries": [
     {
       "sr": "TKN-2",
-      "work": "102-110-124-148. 4 p.b. 2. အာဇာနီ 85-92 အာဇာနီ",
+      "work": "147 मील के पास 4 नम्बर 3 ओवरलोन 95 एलिमेंट",
       "mech": null,
       "material": null
     },
     {
       "sr": "TKN 87",
-      "work": "11 work 8-အာဇာနီ အာဇာနီ-2",
-      "mech": "ဒီဇီယက် ချောင် 15यर",
+      "work": "14 मील के पास लाइन-2",
+      "mech": "डी.डी.गेट के पास स्पेयर",
       "material": null
     },
     {
-      "sr": "TKN- 91",
-      "work": "10 အာဇာနီ အာဇာနီ 14 အာဇာနီ 500 x 2. အာဇာနီ",
+      "sr": "TKN P1",
+      "work": "10 मील के पास अधिक 14 मील के पास 500 फिट अधिक",
       "mech": null,
       "material": null
     },
     {
-      "sr": "TKN 94",
-      "work": "ဒီဇီယက် ချောင် 14 ပတ် အာဇာနီ",
+      "sr": "TKN P4",
+      "work": "डी.डी.गेट के पास लाइन नम्बर 2",
       "mech": null,
       "material": null
     },
     {
-      "sr": "TKN 91",
-      "work": "ဒီဇီယက် အာဇာနီ 8 အာဇာနီ 10 ပတ် ပျူ ပျူ ပျူ",
+      "sr": "TKN 31",
+      "work": "डी.डी. गेट के पास काम किया पाडी व",
       "mech": null,
       "material": null
     },
     {
       "sr": "TKN 13",
-      "work": "အာဇာနီ အာဇာနီ",
+      "work": "बोरिंग का काम",
       "mech": null,
       "material": null
     },
     {
       "sr": "TKN 81",
-      "work": "89 အာဇာနီ 600. အာဇာနီ အာဇာနီ အာဇာနီ အာဇာနီ",
-      "mech": null,
+      "work": "88 मील के पास 605 नंबर नाला",
+      "mech": "नन्दी ड. अधिक",
       "material": null
     }
   ]

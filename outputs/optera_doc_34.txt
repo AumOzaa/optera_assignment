@@ -1,1 +1,27 @@
-Classification: notUseful
+Classification: clasificatoin_experiment
+
+Extraction:
+```json
+{
+  "document_type": "image",
+  "content": {
+    "object": "damaged tire",
+    "condition": "severely torn/split",
+    "visible_markings": [
+      {
+        "type": "symbol",
+        "description": "triangle containing the letter 'B' and 'CK'"
+      }
+    ],
+    "visual_elements": [
+      "human hand holding the tire",
+      "person's legs and feet wearing red sandals",
+      "tiled ground surface"
+    ]
+  },
+  "metadata": {
+    "text_extracted": null,
+    "tables_extracted": null
+  }
+}
+```

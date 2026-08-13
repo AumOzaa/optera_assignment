@@ -112,7 +112,6 @@ def extract_information(image_path: Path) -> str:
                 "role": "user",
                 "content": """
 Extract all useful information from this document.
-Only if it is an invoice, do not move forward if it is an image of tyres,meter readings, or any other useless parts.
 
 Return ONLY valid JSON.
 
@@ -173,25 +172,26 @@ def process_image(
 
     print(f"\nProcessing: {image_path.name}")
 
-    classification = classify_image(normalized_path)
+    # classification = classify_image(normalized_path)
+    classification = "clasificatoin_experiment"
+    #
+    # print(f"Classification: {classification}")
+    #
+    # extraction = None
+    #
+    # if classification.lower() == "invoice":
 
-    print(f"Classification: {classification}")
+    print("Sending to 30B model for extraction...")
 
-    extraction = None
+    extraction = extract_information(normalized_path)
 
-    if classification.lower() == "invoice":
+    print("Extracted JSON:")
+    print(extraction)
 
-        print("Sending to 30B model for extraction...")
-
-        extraction = extract_information(normalized_path)
-
-        print("Extracted JSON:")
-        print(extraction)
-
-    else:
-
-        print("Skipping extraction because image is not useful.")
-
+    # else:
+    #
+    #     print("Skipping extraction because image is not useful.")
+    #
     if save_response:
 
         save_result(

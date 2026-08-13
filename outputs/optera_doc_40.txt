@@ -1,1 +1,22 @@
-Classification: notUseful
+Classification: clasificatoin_experiment
+
+Extraction:
+```json
+{
+  "equipment_details": {
+    "brand": "Cummins",
+    "component": "Fuel filler neck/tank",
+    "labels": [
+      "DEF ONLY"
+    ],
+    "features": {
+      "cap_tether": true,
+      "cap_color": "blue"
+    },
+    "condition": {
+      "surface": "wet/moist",
+      "residue": "visible liquid around the filler neck"
+    }
+  }
+}
+```

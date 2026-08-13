@@ -1,27 +1,27 @@
-Classification: invoice
+Classification: clasificatoin_experiment
 
 Extraction:
 ```json
 {
   "document_info": {
     "title": "WORK REPORT",
-    "date": "19-06-2024",
+    "date": "19-06-2026",
     "location": "Paldi",
     "page": 1,
     "report_id": "(01)"
   },
-  "work_entries": [
+  "work_logs": [
     {
       "sr_no": "01",
       "mech": null,
       "bus_no": "TAM17",
-      "work_done": "Rear Left Side axle packing change, oil pck and bond tube"
+      "work_done": "Rear Left Side axle packing change, oil pck anabend tube"
     },
     {
       "sr_no": "02",
       "mech": null,
       "bus_no": "MAM44",
-      "work_done": "Water pump change, fan belt change, and bond oil pcs."
+      "work_done": "Water pump change, fan belt change, anabend oil pcr"
     },
     {
       "sr_no": "03",
@@ -33,13 +33,13 @@ Extraction:
       "sr_no": "04",
       "mech": "5",
       "bus_no": "MAM21",
-      "work_done": "benzo liner space, Relay Valve change with MPM48"
+      "work_done": "benzo liner orpce, Relay Valve change with MPM48"
     },
     {
       "sr_no": "05",
       "mech": null,
       "bus_no": "TAM24",
-      "work_done": "All wheel brake Set."
+      "work_done": "All Wheel brake Set"
     },
     {
       "sr_no": "06",
@@ -51,13 +51,13 @@ Extraction:
       "sr_no": "07",
       "mech": null,
       "bus_no": "TAM27",
-      "work_done": "Rear Left Side wheel Service, old bearing Fit 322102"
+      "work_done": "Rear Left Side wheel Service, old bearing fit 322102"
     },
     {
       "sr_no": "08",
       "mech": null,
       "bus_no": "MAM42",
-      "work_done": "Air Compressor open and Ring change, steering oil topup 500 ml"
+      "work_done": "air Compressor open and Ring change, steering oil topup 500 ml"
     },
     {
       "sr_no": "09",

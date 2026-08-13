@@ -1,1 +1,46 @@
-Classification: notUseful
+Classification: clasificatoin_experiment
+
+Extraction:
+```json
+{
+  "instrument_cluster": {
+    "odometer": {
+      "value": 32065.4,
+      "unit": "km"
+    },
+    "trip_meter": {
+      "label": "TRIP A",
+      "value": 1458.1,
+      "unit": "km"
+    },
+    "fuel_efficiency": {
+      "label": "AFE",
+      "value": 3.4,
+      "unit": "km/l"
+    },
+    "gauges": {
+      "voltage": {
+        "value": 26,
+        "unit": "V"
+      },
+      "def_fluid_level": {
+        "status": "partial",
+        "scale": [
+          "F",
+          "E"
+        ]
+      },
+      "transmission": {
+        "current_gear": "N"
+      }
+    },
+    "time": {
+      "value": "08:21",
+      "period": "AM"
+    },
+    "indicators": {
+      "light_indicator": true
+    }
+  }
+}
+```

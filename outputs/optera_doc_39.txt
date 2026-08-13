@@ -1,1 +1,59 @@
-Classification: notUseful
+Classification: clasificatoin_experiment
+
+Extraction:
+```json
+{
+  "instrument_cluster": {
+    "serial_label": {
+      "id": "002754162620020E1604200725007755",
+      "description": "ERGO PACK INSTRUMENT CLUSTER"
+    },
+    "gauges": {
+      "tachometer": {
+        "unit": "rpm x 100",
+        "value": 0
+      },
+      "speedometer": {
+        "unit": "km/h",
+        "value": 0
+      },
+      "temperature": {
+        "label": "TEMP",
+        "value": "C"
+      },
+      "fuel": {
+        "label": "FUEL",
+        "value": "approximately 1/4"
+      }
+    },
+    "digital_display": {
+      "odometer": {
+        "value": 31617.6,
+        "unit": "km"
+      },
+      "trip_a": {
+        "value": 130.8,
+        "unit": "km"
+      },
+      "average_fuel_economy": {
+        "label": "AFE",
+        "value": 4.7,
+        "unit": "km/l"
+      },
+      "voltage": {
+        "value": 26,
+        "unit": "V"
+      },
+      "time": "07:38 PM",
+      "transmission_gear": "N",
+      "def_level": "Full"
+    },
+    "indicators": {
+      "warning_lights": [
+        "oil_pressure_warning",
+        "battery_charging_warning"
+      ]
+    }
+  }
+}
+```

@@ -1,44 +1,42 @@
-Classification: invoice
+Classification: clasificatoin_experiment
 
 Extraction:
 ```json
 {
-  "document_type": "CASH MEMO / Tax Invoice",
-  "vendor": {
-    "name": "SHIV SHAKTI MOTORS",
-    "address": "OPP. RELIANCE GATE NO. 1 NR. T.K. PATEL SERVICE STATION HAZIRA ROAD MORA SURAT - 394516",
+  "invoice_details": {
+    "document_type": "CASH MEMO / Tax Invoice",
+    "company_name": "SHIV SHAKTI MOTORS",
+    "address": "OPP. RELIANCE GATE NO. 1 NR. T.K.PATEL PETROLE SERVICE STATION HAZIRA ROAD MORA SURAT - 394516",
     "contact": {
       "mobile": [
         "9427808435",
-        "8867862978"
+        "8867862709"
       ],
       "email": "shivshaktimotors395@gmail.com"
     },
-    "tax_details": {
+    "tax_identifiers": {
       "gstin": "24AKWPS P9470L1Z1",
       "state": "Gujarat - 24",
-      "msme_no": "UDYAM-GJ-22-0243315"
-    }
-  },
-  "customer": {
-    "name": "DASHMESH TRANSPORT COMPANY (D.T.C)",
-    "address": "OPP GIDC RANDLO NEAR CARGO MOTOR DAKHOR VADODARA",
-    "state": "Gujarat - 24",
-    "gstin": "24BNRPS80BP21Z2",
-    "mobile_no": null
-  },
-  "invoice_details": {
-    "invoice_no": "GSTT/3402",
+      "msme": "UDYAM-GJ-22-0243315"
+    },
+    "invoice_number": "GSTT/3402",
     "invoice_date": "20/07/2026",
     "challan_no": null,
     "e_way_bill_no": null,
     "lr_no": null,
     "vehicle_no": "GJ05ALH4001"
   },
+  "billing_details": {
+    "customer_name": "DASHMESH TRANSPORT COMPANY (D.T.C)",
+    "address": "OPP GIDC RANDOLI NEAR CARGO MOTOR DORAHATRO VADODARA",
+    "state": "Gujarat - 24",
+    "gstin": "24BNRPS80BPZ112",
+    "mobile_no": null
+  },
   "line_items": [
     {
       "sr_no": 1,
-      "description": "885418052515 SET OF 2 FILTER",
+      "description": "885418025259 SET OF 2 FILTER",
       "hsn_sac_code": null,
       "qty": 1.00,
       "unit": "SET",
@@ -50,7 +48,7 @@ Extraction:
     },
     {
       "sr_no": 2,
-      "description": "LST101, FUEL STRAINER GLASS(L)",
+      "description": "LST101, FUEL STAINER GLASS(L)",
       "hsn_sac_code": "84219000",
       "qty": 1.00,
       "unit": "Pcs",
@@ -62,7 +60,7 @@ Extraction:
     },
     {
       "sr_no": 3,
-      "description": "HODE CLIP STEEL HD",
+      "description": "HODX CLIP STEEL HD",
       "hsn_sac_code": "84219000",
       "qty": 1.00,
       "unit": "Pcs",
@@ -74,7 +72,7 @@ Extraction:
     },
     {
       "sr_no": 4,
-      "description": "COTTER PIN 3.0X1.5 LOTH",
+      "description": "COTTON WASTE 1 KG LOTH",
       "hsn_sac_code": "7300",
       "qty": 2.00,
       "unit": "Pcs",
@@ -86,8 +84,8 @@ Extraction:
     },
     {
       "sr_no": 5,
-      "description": "SIDE MIRROR RIGHT HO NDC TC",
-      "hsn_sac_code": "63101020",
+      "description": "SIDE MIRROR LEFT NO TC",
+      "hsn_sac_code": "83101020",
       "qty": 1.00,
       "unit": "Pcs",
       "rate": 20.00,
@@ -99,7 +97,7 @@ Extraction:
     {
       "sr_no": 6,
       "description": "SIDE MIRROR TURBO BIG RET071",
-      "hsn_sac_code": "7000",
+      "hsn_sac_code": "7009",
       "qty": 1.00,
       "unit": "Pcs",
       "rate": 165.26,
@@ -111,7 +109,7 @@ Extraction:
     {
       "sr_no": 7,
       "description": "REVERSE HORN 24V TUK TUK IOTA",
-      "hsn_sac_code": "7000",
+      "hsn_sac_code": "7009",
       "qty": 1.00,
       "unit": "Pcs",
       "rate": 144.07,
@@ -154,34 +152,33 @@ Extraction:
       "taxable_value": 75.28,
       "gst_rate": "18%",
       "gst_amount": 13.74,
-      "total_amount": 90.02
+      "total_amount": 89.02
     }
   ],
   "totals": {
     "sub_total": 1697.16,
-    "total_taxable_amount": 1697.16,
     "cgst_amount": 302.90,
     "sgst_amount": 302.90,
-    "igst_amount": 0,
-    "round_off": -0.08,
-    "total_invoice_value": 2000.00,
-    "amount_in_words": "Two Thousands Rupees Only"
+    "grand_total": 2000.06,
+    "round_off": -0.06,
+    "total_inr": 2000.00,
+    "total_in_words": "Two Thousand Rupees Only"
   },
-  "tax_breakdown": [
+  "tax_summary": [
     {
-      "gst_pct": "18.00",
+      "gst_percentage": "18.00",
       "taxable_amt": 1677.16,
       "cgst_amt": 150.95,
       "sgst_amt": 150.95,
-      "igst_amt": 0,
+      "igst_amt": null,
       "total_amt": 1979.06
     },
     {
-      "gst_pct": "5.00",
+      "gst_percentage": "5.00",
       "taxable_amt": 20.00,
       "cgst_amt": 0.50,
       "sgst_amt": 0.50,
-      "igst_amt": 0,
+      "igst_amt": null,
       "total_amt": 21.00
     }
   ],
