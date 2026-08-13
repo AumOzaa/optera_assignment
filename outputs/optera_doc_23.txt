@@ -1,1 +1,170 @@
-Classification: notUseful
+Classification: invoice
+
+Extraction:
+```json
+{
+  "document_type": "maintenance_log",
+  "entries": [
+    {
+      "id": "Toy 33",
+      "details": "Gear processor Sensor-Switch check along",
+      "status": null
+    },
+    {
+      "id": "Toy 38",
+      "details": "Norm setting",
+      "status": null
+    },
+    {
+      "id": "Toy 40",
+      "details": "month: 4 month, unit: sensor unit, Repair & Reset switch along",
+      "status": null
+    },
+    {
+      "id": "Toy 42",
+      "details": "upper setting along",
+      "status": null
+    },
+    {
+      "id": "Toy 43",
+      "details": "Norm Setting along",
+      "status": null
+    },
+    {
+      "id": "Toy 48",
+      "details": "upper setting along",
+      "status": null
+    },
+    {
+      "id": "Toy 49",
+      "details": "upper side-lock Nut fitting",
+      "status": null
+    },
+    {
+      "id": "Toy 51",
+      "details": "Both Battery Sensor i & u installation along",
+      "status": null
+    },
+    {
+      "id": "Toy 52",
+      "details": "Right Switch Sensor Nut fitting",
+      "status": null
+    },
+    {
+      "id": "Toy 53",
+      "details": "separate plug change along (hour)",
+      "status": null
+    },
+    {
+      "id": "Toy 54",
+      "details": "tube Roller cleaning",
+      "status": null
+    },
+    {
+      "id": "Toy 55",
+      "details": "Spread plate check & clean along",
+      "status": null
+    },
+    {
+      "id": "Toy 56",
+      "details": "Brush processor Sensor directional repair",
+      "status": null
+    },
+    {
+      "id": "Toy 57",
+      "details": "entire correction check out",
+      "status": null
+    },
+    {
+      "id": "Toy 58",
+      "details": "total check out",
+      "status": null
+    },
+    {
+      "id": "Toy 59",
+      "details": "throat Body cleaning Repair & Switch check along",
+      "status": null
+    },
+    {
+      "id": "Toy 60",
+      "details": "throat ceremony Repair & Refit",
+      "status": null
+    },
+    {
+      "id": "Toy 61",
+      "details": "month: 4 month, unit: upper setting along, Repair & happiness upper setting along",
+      "status": null
+    },
+    {
+      "id": "Toy 62",
+      "details": "Engine Bench Cover Repair & Refit",
+      "status": null
+    },
+    {
+      "id": "Toy 63",
+      "details": "Engine Cover Change Hour",
+      "status": null
+    },
+    {
+      "id": "Toy 64",
+      "details": "Engine Cover Change Hour",
+      "status": null
+    },
+    {
+      "id": "Toy 65",
+      "details": "sit along Sensor Setting along dome",
+      "status": null
+    },
+    {
+      "id": "Toy 66",
+      "details": "door- cleaning, check like",
+      "status": null
+    },
+    {
+      "id": "Toy 67",
+      "details": "Rear Side Passenger pipe Refit",
+      "status": null
+    },
+    {
+      "id": "Toy 68",
+      "details": "Grip- handle fitted",
+      "status": null
+    },
+    {
+      "id": "Toy 69",
+      "details": "change the bell Repa",
+      "status": null
+    },
+    {
+      "id": "Toy 70",
+      "details": "Engine Bench Repair & Refit",
+      "status": null
+    },
+    {
+      "id": "Toy 71",
+      "details": "Rear left Side Support pipe change",
+      "status": null
+    },
+    {
+      "id": "Toy 72",
+      "details": "left Side Side Glass change",
+      "status": null
+    },
+    {
+      "id": "Toy 73",
+      "details": "Right Side Side Glass change",
+      "status": null
+    },
+    {
+      "id": "Toy 74",
+      "details": "Front Shore Repair & Refit",
+      "status": null
+    },
+    {
+      "id": "Toy 75",
+      "details": "all Side Body Lubricating unlock",
+      "status": null
+    }
+  ]
+}
+```

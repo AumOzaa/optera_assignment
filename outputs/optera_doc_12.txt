@@ -6,7 +6,8 @@ Extraction:
   "document_type": "maintenance_log",
   "entries": [
     {
-      "entry_id": "T89",
+      "row_id": 1,
+      "label": "T89",
       "details": [
         {
           "item": "clutch oil",
@@ -16,141 +17,162 @@ Extraction:
       ]
     },
     {
-      "entry_id": "T82",
+      "row_id": 2,
+      "label": "T89",
       "details": [
         {
           "item": "engine oil",
           "action": "top up",
-          "quantity": "3.142"
+          "quantity": "3 l 40",
+          "date_reference": "5.140"
         },
         {
           "item": "coolant",
           "action": "top up",
-          "quantity": "5.140"
-        },
-        {
-          "item": "clutch oil",
-          "action": "top up",
-          "quantity": "500ml"
+          "quantity": null,
+          "date_reference": null
         }
       ]
     },
     {
-      "entry_id": "T45",
+      "row_id": 3,
+      "label": "T89",
       "details": [
         {
           "item": "engine oil",
           "action": "top up",
-          "quantity": "2.142"
+          "quantity": "2 l 140",
+          "date_reference": "5.140"
         },
         {
           "item": "shearing oil",
           "action": "top up",
-          "quantity": "500ml"
+          "quantity": "500ml",
+          "date_reference": null
         }
       ]
     },
     {
-      "entry_id": "T53",
+      "row_id": 4,
+      "label": "T83",
       "details": [
         {
           "item": "coolant",
           "action": "top up",
-          "quantity": "5.140"
+          "quantity": "10 l 40",
+          "date_reference": "5.140"
         },
         {
           "item": "engine oil",
           "action": "top up",
-          "quantity": "5.140"
+          "quantity": "2 l 140",
+          "date_reference": "5.140"
         },
         {
-          "item": "engine fuel",
-          "action": "top up",
-          "quantity": "Refilled"
+          "item": "engine fuel filter",
+          "action": "replacement",
+          "quantity": null,
+          "date_reference": null
         },
         {
-          "item": "engine fuel",
-          "action": "top up",
-          "quantity": "Refilled"
+          "item": "engine oil filter",
+          "action": "replacement",
+          "quantity": null,
+          "date_reference": null
         }
       ]
     },
     {
-      "entry_id": "T61",
+      "row_id": 5,
+      "label": "T81",
       "details": [
         {
           "item": "engine oil",
           "action": "top up",
-          "quantity": "3.142"
+          "quantity": "3 l 40",
+          "date_reference": null
         },
         {
           "item": "clutch oil",
           "action": "top up",
-          "quantity": "200ml"
+          "quantity": "200ml",
+          "date_reference": null
         },
         {
           "item": "coolant",
           "action": "top up",
-          "quantity": "5.162"
+          "quantity": null,
+          "date_reference": "3.162"
         }
       ]
     },
     {
-      "entry_id": "T41",
+      "row_id": 6,
+      "label": "T81",
       "details": [
         {
           "item": "coolant",
           "action": "top up",
-          "quantity": "5.142"
+          "quantity": null,
+          "date_reference": "5.142"
         },
         {
           "item": "engine oil",
           "action": "top up",
-          "quantity": "3.142"
+          "quantity": "3 l 140",
+          "date_reference": null
         }
       ]
     },
     {
-      "entry_id": "T34",
+      "row_id": 7,
+      "label": "T89",
       "details": [
         {
           "item": "clutch oil",
           "action": "top up",
-          "quantity": "250ml"
+          "quantity": "250ml",
+          "date_reference": null
         },
         {
           "item": "clutch oil",
           "action": "remove",
-          "quantity": null
+          "quantity": null,
+          "date_reference": null
         },
         {
           "item": "shearing oil",
           "action": "top up",
-          "quantity": "500ml"
+          "quantity": "500ml",
+          "date_reference": null
         }
       ]
     },
     {
-      "entry_id": "T8",
+      "row_id": 8,
+      "label": "T81",
       "details": [
         {
           "item": "engine oil",
           "action": "top up",
-          "quantity": "3.140"
+          "quantity": "3 l 40",
+          "date_reference": null
         },
         {
           "item": "coolant",
           "action": "top up",
-          "quantity": "5.140"
+          "quantity": null,
+          "date_reference": "5.140"
         },
         {
           "item": "shearing oil",
           "action": "top up",
-          "quantity": "200ml"
+          "quantity": "200ml",
+          "date_reference": null
         }
       ]
     }
   ],
-  "additional_notes": "all general check-up done including: radiator, oil filter, brake oil, gear oil"
+  "additional_notes": "all General check check Air Filter Radiator 5 Min filter air gear oil"
 }
 ```

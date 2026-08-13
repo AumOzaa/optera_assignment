@@ -4,22 +4,22 @@ Extraction:
 ```json
 {
   "invoice_details": {
-    "invoice_type": "Tax Invoice",
+    "document_type": "Tax Invoice",
     "invoice_no": "1243",
     "date": "19-07-2025",
     "place_of_supply": "24-Gujarat"
   },
   "seller": {
     "name": "JAVID SABIRBhai SUNASARA",
-    "address": "HOUSE NUMBER 4/72 MILKAT NUMBER 721 BLOCK NUMBER 4 MUMAN VAS ROAD Siphon",
-    "phone": "9978536370",
-    "gstin": "24RRSPS5153J1KKZ3",
+    "address": "HOUSE NUMBER 4/72 MILKAT NUMBER 721 BLOCK NUMBER 4 MUMAN VAS ROAD Sgopura",
+    "phone": "9978538370",
+    "gstin": "24RSPS215031K0Z3",
     "state": "24-Gujarat"
   },
   "buyer": {
     "name": "DASHMESH TRANSPORT COMPANY",
-    "address": "Near Cargo Mirror Dashmesh House, Opp GIDC Ranoll Dashrath Vadodara",
-    "gstin": "24ABNPR9RS802P122",
+    "address": "Near Cargo Motor Dashmesh House, Opp GIDC Ranoll Dashrath Vadodara",
+    "gstin": "24ABNPR95802P122",
     "state": "24-Gujarat"
   },
   "line_items": [
@@ -32,17 +32,18 @@ Extraction:
       "price_per_unit": 50.85,
       "gst_percentage": "18.0%",
       "gst_amount": 359.69,
-      "total_amount": 2358.00
+      "amount": 2358.00
     }
   ],
   "totals": {
+    "total_quantity": 39.3,
     "sub_total": 2358.00,
-    "total": 2358.00,
-    "received": 2358.00,
+    "total": 2858.00,
+    "received": 2858.00,
     "balance": 0.00,
     "invoice_amount_in_words": "Two Thousand Three Hundred and Fifty Eight Rupees only"
   },
-  "tax_breakup": {
+  "tax_breakdown": {
     "hsn_sac": "31021000",
     "taxable_amount": 1998.31,
     "cgst_rate": "9.0%",

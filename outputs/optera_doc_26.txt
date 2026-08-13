@@ -5,20 +5,20 @@ Extraction:
 {
   "invoice_details": {
     "seller": {
-      "company_name": "Anupam Enterprise",
-      "established_year": 1994,
-      "address": "Ranoli Crossing At & H. No. 8, At Po & Dashrath, Dist. Vadodara- 391 740",
+      "name": "Anupam Enterprise",
+      "established_since": "1994",
+      "address": "Ranoli Crossing At & H. No. 8, At Po & Dashrath, Dist. Vadodara-391 740",
       "phone": "(0) 0265-2242808",
       "mobile": "+91 9408008181",
-      "msme_no": "UDYAM-GJ-24-0023158"
+      "gst_number": "24ACWPP0885C1ZB",
+      "msme_number": "UDYAM-GJ-24-0023158"
     },
-    "associated_brand": {
-      "name": "EXIDE Industries Limited",
-      "role": "Authorised Dealer",
-      "service_brand": "EXIDE Care"
-    },
-    "tax_details": {
-      "gst_no": "24ACWPP0885C1ZB"
+    "buyer": {
+      "name": "Avtarsingh Mahendrasingh Ramgadia",
+      "address": "Dashmesh House, Opp Gidc Ranoli Near Cargo Motor Dashrath Vadodara Vadodara",
+      "gstin_uin": "24ABNPR5802P1Z2",
+      "state_name": "Gujarat",
+      "state_code": "24"
     },
     "invoice_metadata": {
       "invoice_no": "AE/268/26-27",
@@ -26,73 +26,64 @@ Extraction:
       "challan_no": "053",
       "challan_date": "20-6-2026",
       "vehicle_no": "GJ 06 AU 9885",
-      "eway_bill_no": null
-    },
-    "buyer": {
-      "name": "Avtarsingh Mahendrasingh Ramgadia",
-      "address": "Dashrath House, Opp Gidc Ranoli Near Cargo Motor Dashrath Vadodara Vadodara",
-      "gstin_uin": "24ABNPR5802P1Z2",
-      "state_name": "Gujarat",
-      "state_code": "24",
+      "eway_bill_no": null,
       "po_no": null,
-      "po_dt": null
+      "po_dl": null
     },
     "line_items": [
       {
-        "sl_no": 1,
+        "sl_no": "1",
         "description": "XP1000",
-        "batch_numbers": [
-          "A1E6B242834",
-          "A1F6D402349"
-        ],
-        "additional_notes": "Fully Charged Battery Against Old Battery",
+        "details": {
+          "batch_1": "A1E6B242834",
+          "batch_2": "A1F6D402349",
+          "notes": "Fully Charged Battery Against Old Battery"
+        },
         "hsn_sac": "85071000",
-        "rate": 6610.17,
+        "rate": "6,610.17",
         "unit": "NO",
-        "amount": 13220.34
+        "amount": "13,220.34"
       }
     ],
-    "tax_breakdown": {
-      "output_cgst_rate": "9%",
-      "output_cgst_amount": 1189.83,
-      "output_sgst_rate": "9%",
-      "output_sgst_amount": 1189.83
+    "taxation": {
+      "taxable_value": "13,220.34",
+      "cgst": {
+        "rate": "9%",
+        "amount": "1,189.83"
+      },
+      "sgst_utgst": {
+        "rate": "9%",
+        "amount": "1,189.83"
+      },
+      "total_tax_amount": "2,379.66"
     },
     "totals": {
-      "taxable_value": 13220.34,
-      "cgst_amount": 1189.83,
-      "sgst_ugst_amount": 1189.83,
-      "total_tax_amount": 2379.66,
-      "grand_total": 15800.00,
-      "total_amount_in_words": "INR Fifteen Thousand Six Hundred Only"
+      "total_amount_numeric": "15,600.00",
+      "total_amount_words": "INR Fifteen Thousand Six Hundred Only",
+      "tax_amount_words": "INR Two Thousand Three Hundred Seventy Nine and Sixty Six paise Only"
     },
-    "tax_amount_in_words": "INR Two Thousand Three Hundred Seventy Nine and Sixty Six paise Only",
-    "payment_details": {
-      "bank_name": "Axis Bank",
+    "payment_and_banking": {
+      "company_pan": "ACWPP0885C",
+      "bank_name": "AXIS BANK",
       "account_no": "36020101001101001101",
-      "ifsc_code": "UTIN000B06",
-      "branch": "Nizampura & UBIN0B0062028"
+      "ifsc_code": "UTIN00B0362",
+      "branch": "Nizampura & UBIN0B0362028"
     },
-    "account_summary": {
-      "balance_summary": "1,91,132.00 Dr",
-      "Net_Amount": "1,91,132.00 Dr",
-      "Net_Outstanding_Balance": "2,08,732.00 Dr"
+    "balance_summary": {
+      "opening_balance": "1,91,132.00 Dr",
+      "receipt": "1,84,500.01 Cr",
+      "net_outstanding_balance": "2,06,732.00 Dr"
     },
     "terms_and_conditions": [
       "Goods once sold will not be taken back",
-      "WARRANTY DOES NOT COVER damages to the battery caused by accidents, fire, faulty electrical system in proper handling and are BEYOND THE CONTROL OF THE COMPANY AND MANUFACTURER",
-      "Guarantee / Warrantee will be given as per the policy of Mhrs. Terms & conditions",
-      "Service batteries will be charged annually for payment after due date",
+      "WARRANTY DOES NOT COVER damages to the battery caused by accidents, fire, faulty electrical system in proper and hardening are BENI",
+      "Warranty is available as per manufacturer's Guarantee / Warrantee as will be given per the policy of Mrs. Terms & conditions",
+      "Service batteries must be checked on charged annually for payment after due date",
       "18% will be charged annually for payment after due date",
       "BULGED & BLAST BATTERY NOT ACCEPTED UNDER WARRANTY"
     ],
     "legal": {
-      "jurisdiction": "SUBJECT TO VADODARA JURISDICTION",
-      "footer_notes": "This is a Computer Generated Invoice"
-    },
-    "contact_info": {
-      "email": "anupmexide@gmail.com",
-      "website": "www.anupambattery.com"
+      "jurisdiction": "SUBJECT TO VADODARA JURISDICTION"
     }
   }
 }

@@ -3,66 +3,66 @@ Classification: invoice
 Extraction:
 ```json
 {
-  "document_header": {
+  "document_info": {
     "title": "WORK REPORT",
-    "date": "19-06-2026",
+    "date": "19-06-2024",
     "location": "Paldi",
-    "report_number": "01",
-    "page": 1
+    "page": 1,
+    "report_id": "(01)"
   },
   "work_entries": [
     {
-      "sr": "01",
+      "sr_no": "01",
       "mech": null,
-      "bus_no": "TBM17",
-      "work_done": "Rear Left Side axle packing change, oil pck anabend tube"
+      "bus_no": "TAM17",
+      "work_done": "Rear Left Side axle packing change, oil pck and bond tube"
     },
     {
-      "sr": "02",
+      "sr_no": "02",
       "mech": null,
       "bus_no": "MAM44",
-      "work_done": "Water pump change, fan belt change, anabend oil pcs"
+      "work_done": "Water pump change, fan belt change, and bond oil pcs."
     },
     {
-      "sr": "03",
+      "sr_no": "03",
       "mech": "*",
-      "bus_no": "TCM48",
+      "bus_no": "TAM48",
       "work_done": "Reverce Gear Cable change"
     },
     {
-      "sr": "04",
+      "sr_no": "04",
       "mech": "5",
       "bus_no": "MAM21",
       "work_done": "benzo liner space, Relay Valve change with MPM48"
     },
     {
-      "sr": "05",
+      "sr_no": "05",
       "mech": null,
-      "bus_no": "TBM24",
-      "work_done": "All wheel brake Set"
+      "bus_no": "TAM24",
+      "work_done": "All wheel brake Set."
     },
     {
-      "sr": "06",
+      "sr_no": "06",
       "mech": "*",
       "bus_no": "TAM21",
       "work_done": "Radiator change, Coolant topup"
     },
     {
-      "sr": "07",
+      "sr_no": "07",
       "mech": null,
       "bus_no": "TAM27",
-      "work_done": "Rear Left Side wheel Service, old bearing fit 32210"
+      "work_done": "Rear Left Side wheel Service, old bearing Fit 322102"
     },
     {
-      "sr": "08",
+      "sr_no": "08",
       "mech": null,
       "bus_no": "MAM42",
       "work_done": "Air Compressor open and Ring change, steering oil topup 500 ml"
     },
     {
-      "sr": "09",
+      "sr_no": "09",
       "mech": null,
-      "bus_no": "TBM23",
+      "bus_no": "TAM23",
       "work_done": "Accuml. Steering oil topup"
     }
   ]

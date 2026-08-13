@@ -9,16 +9,16 @@ Extraction:
       "items": [
         {
           "description": "Engine oil top up",
-          "value": "4.1 ltr"
+          "quantity": "4.1 ltr"
         },
         {
           "description": "Coolant top up",
-          "value": "5.1 ltr"
+          "quantity": "5.1 ltr"
         }
       ],
       "general_checks": {
         "scope": "all General check Buses",
-        "checks": [
+        "details": [
           "all Buses Brake Setting",
           "Clutch Release Bearing oiling",
           "Radiator & Air Filter Air clean"
@@ -26,56 +26,70 @@ Extraction:
       }
     },
     {
-      "id": "Tcy 10",
-      "task": "Battery change",
-      "note": "Remove for Tcy 44",
-      "status": "Completed"
+      "date": null,
+      "vehicle_id": "Tcn 10",
+      "items": [
+        {
+          "description": "Battery change",
+          "note": "Remove for Tcn 44"
+        }
+      ],
+      "technician": "Arslan"
     },
     {
-      "id": "Tcy 19",
-      "tasks": [
-        "Battery water check",
-        "Battery water service"
-      ],
-      "status": "Completed"
+      "date": null,
+      "vehicle_id": "Tcn 19",
+      "items": [
+        {
+          "description": "Battery water check"
+        },
+        {
+          "description": "Battery water Service"
+        }
+      ]
     },
     {
       "date": "may 30",
       "items": [
         {
           "description": "Horn Switch change (New)",
-          "reference": "1"
+          "reference_id": "1"
         },
         {
           "description": "Horn push Clip change",
-          "reference": "2"
+          "reference_id": "2"
         }
       ]
     },
     {
-      "id": "Tcy 55",
-      "task": "door speed setting done",
-      "status": "Completed"
+      "date": null,
+      "vehicle_id": "Tcn 55",
+      "items": [
+        {
+          "description": "door speed setting done"
+        }
+      ]
     },
     {
       "date": "may 48",
       "items": [
         {
           "description": "Spark plug change",
-          "reference": "4"
+          "reference_id": "4"
         },
         {
           "description": "Ignition Coil Rubber New",
-          "reference": "4"
+          "reference_id": "4"
         }
       ]
     },
     {
-      "id": "Tcy 10",
+      "date": null,
+      "vehicle_id": "Tcn 10",
       "items": [
         {
           "description": "Stator motor change",
-          "reference": "1"
+          "reference_id": "1"
         },
         {
           "description": "Head light setting done"
@@ -84,16 +98,30 @@ Extraction:
     },
     {
       "date": "may 14",
-      "task": "Spark plug clean & refitting"
+      "items": [
+        {
+          "description": "Spark plug clean & Refitting"
+        }
+      ]
     },
     {
-      "id": "MAC-34",
-      "task": "Front Shock Repairing",
-      "status": "work in progress"
+      "date": null,
+      "vehicle_id": "MAC-34",
+      "items": [
+        {
+          "description": "Front Shock Repairing",
+          "status": "work in progress"
+        }
+      ]
     },
     {
+      "date": null,
       "scope": "all Buses",
-      "task": "Coolants check & top up done"
+      "items": [
+        {
+          "description": "Coolant check & top up done"
+        }
+      ]
     }
   ]
 }

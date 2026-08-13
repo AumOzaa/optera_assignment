@@ -5,14 +5,14 @@ Extraction:
 {
   "merchant_details": {
     "name": "Sajid Tyre Service",
-    "services": "ALL TYPES OF TYRE PUNCTURE, LANGOT, FILTER & SERVICES",
+    "services_offered": "ALL TYPES OF TYRE PUNCTURE, LANGOT, FILTER & SERVICES",
     "address": "U.P.Dhaba, Nr. Nayara Petrolpump, Bhensali, Ta: Vaga, Dist .: Bharuch."
   },
   "invoice_details": {
     "document_type": "Cash Memo",
     "invoice_number": "196",
-    "date": "07/07/2026",
-    "vehicle_number": "GJ06 AV 2305",
+    "date": "07/07/2023",
+    "vehicle_number": "GJ 06 AV 2305",
     "customer_name": null
   },
   "line_items": [
@@ -20,28 +20,114 @@ Extraction:
       "item_no": 1,
       "description": "Puncture Fitting",
       "quantity": 1,
-      "amount": 150,
-      "currency": "Rs."
+      "unit_price": 150,
+      "total_amount": 150
+    },
+    {
+      "item_no": 2,
+      "description": "Extra Puncture",
+      "quantity": null,
+      "unit_price": null,
+      "total_amount": null
     },
     {
       "item_no": 3,
       "description": "Machine Fitting",
       "quantity": 1,
-      "amount": 50,
-      "currency": "Rs."
+      "unit_price": 50,
+      "total_amount": 50
+    },
+    {
+      "item_no": 4,
+      "description": "Langot",
+      "quantity": null,
+      "unit_price": null,
+      "total_amount": null
+    },
+    {
+      "item_no": 5,
+      "description": "Geater",
+      "quantity": null,
+      "unit_price": null,
+      "total_amount": null
     },
     {
       "item_no": 6,
       "description": "Omni Patch 7-6 No-2",
       "quantity": null,
-      "amount": 1400,
-      "currency": "Rs."
+      "unit_price": 1400,
+      "total_amount": 1400
+    },
+    {
+      "item_no": 7,
+      "description": "Tube",
+      "quantity": null,
+      "unit_price": null,
+      "total_amount": null
+    },
+    {
+      "item_no": 8,
+      "description": "Tyre",
+      "quantity": null,
+      "unit_price": null,
+      "total_amount": null
+    },
+    {
+      "item_no": 9,
+      "description": "Valve Body",
+      "quantity": null,
+      "unit_price": null,
+      "total_amount": null
+    },
+    {
+      "item_no": 10,
+      "description": "Valve Pin",
+      "quantity": null,
+      "unit_price": null,
+      "total_amount": null
+    },
+    {
+      "item_no": 11,
+      "description": "Tyre Opening Fitting",
+      "quantity": null,
+      "unit_price": null,
+      "total_amount": null
+    },
+    {
+      "item_no": 12,
+      "description": "Simple Patch",
+      "quantity": null,
+      "unit_price": null,
+      "total_amount": null
+    },
+    {
+      "item_no": 13,
+      "description": "Air Check",
+      "quantity": null,
+      "unit_price": null,
+      "total_amount": null
+    },
+    {
+      "item_no": 14,
+      "description": "Redial Patch",
+      "quantity": null,
+      "unit_price": null,
+      "total_amount": null
+    },
+    {
+      "item_no": 15,
+      "description": "Filter",
+      "quantity": null,
+      "unit_price": null,
+      "total_amount": null
     }
   ],
   "totals": {
-    "total_amount": 1600,
+    "grand_total": 1600,
     "currency": "Rs."
   },
-  "signature_present": true
+  "footer": {
+    "signature_present": true
+  }
 }
 ```

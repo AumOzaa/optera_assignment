@@ -6,7 +6,7 @@ Extraction:
   "document_type": "WORK REPORT",
   "location": "Paldi",
   "date": "08-06-2020",
-  "page": 1,
+  "page_number": 1,
   "work_entries": [
     {
       "sr": "01",
@@ -24,13 +24,13 @@ Extraction:
       "sr": "03",
       "mech": null,
       "bus_no": "MAM43",
-      "work_done": "brake pedal valve change old fit"
+      "work_done": "brake pedal Valve change old fit"
     },
     {
       "sr": "04",
       "mech": null,
       "bus_no": "MPC 31",
-      "work_done": "All Coolant hose liner check and clean, Radiator clean"
+      "work_done": "All Coolant hose Liner check and clean, Rediator clean"
     },
     {
       "sr": "05",
@@ -48,7 +48,7 @@ Extraction:
       "sr": "07",
       "mech": null,
       "bus_no": "TAM23",
-      "work_done": "Rear Left Side wheel Service, brake liner change"
+      "work_done": "Rear Left Side wheel Service, brake Liner change"
     },
     {
       "sr": "08",

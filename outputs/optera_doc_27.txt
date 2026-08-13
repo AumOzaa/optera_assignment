@@ -13,15 +13,15 @@ Extraction:
     ],
     "gstin": null
   },
-  "invoice_details": {
+  "bill_details": {
     "bill_no": "286",
-    "date": "1/2025",
-    "customer_name_or_id": "GJ-06-AV-1045"
+    "date": "2025",
+    "customer_name": "GJ-06-AV-1045",
+    "customer_gstin_uin": null
   },
-  "customer_gstin_uin": null,
   "items": [
     {
-      "particulars": "ग्रीस गाड़ी मे किया हे",
+      "particulars": "ग्रीस गाड़ी मे किया है",
       "quantity": null,
       "rate": "200",
       "amount": null
@@ -33,6 +33,7 @@ Extraction:
   "footer_notes": [
     "E & O.E.",
     "Goods once sold will not be taken back"
-  ]
+  ],
+  "prepared_by": null
 }
 ```

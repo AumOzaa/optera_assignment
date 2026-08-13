@@ -3,177 +3,150 @@ Classification: invoice
 Extraction:
 ```json
 {
-  "report_metadata": {
-    "document_title": "SARANGPUR WORK REPORT",
-    "date": "19/6/",
-    "department": "MECH"
-  },
-  "work_logs": [
+  "document_title": "SARANGPUR WORK REPORT",
+  "date": "19/6/",
+  "department": "MECH",
+  "work_log": [
     {
       "sr_no": "TAM 34",
-      "equipment": "TAM 34",
-      "work_description": "आगे का लिफाफा GOHH ठीक किया"
+      "work_description": "आगद का लोहे का काम किया"
     },
     {
-      "sr_no": "TAM 35",
-      "equipment": "TAM 35",
-      "work_description": "आगे का ब्रेक पैड फिटमेंट किया"
+      "sr_no": "TAM 55",
+      "work_description": "आगद का लोहे का ड्रेनर किया"
     },
     {
       "sr_no": "TAM 46",
-      "equipment": "TAM 46",
-      "work_description": "पीछे का ब्रेक पैड फिटमेंट किया"
+      "work_description": "पाइप का लेवलिंग किया"
     },
     {
       "sr_no": "TAM 6",
-      "equipment": "TAM 6",
-      "work_description": "लिफाफा GOHH ठीक किया"
+      "work_description": "लोहे का काम किया"
     },
     {
       "sr_no": "TAM 8",
-      "equipment": "TAM 8",
-      "work_description": "पीछे का लिफाफा ठीक किया"
+      "work_description": "लोहे का काम किया"
     },
     {
       "sr_no": "TCM 21",
-      "equipment": "TCM 21",
-      "work_description": "आगे का ब्रेक पैड फिटमेंट किया और फिट चेक किया"
+      "work_description": "आगद का लेवलिंग काम किया और फिटिंग किया"
     },
     {
-      "sr_no": "TCM 33",
-      "equipment": "TCM 33",
-      "work_description": "इन्स्टॉल 2 जगह ठीक किया"
+      "sr_no": "TAM 38",
+      "work_description": "वि.डी.एस.आर. का काम किया"
     },
     {
-      "sr_no": "TCM 80",
-      "equipment": "TCM 80",
-      "work_description": "पीछे का ब्रेक पैड फिटमेंट किया"
+      "sr_no": "TOM 20",
+      "work_description": "पाइप का लेवलिंग काम किया"
     },
     {
-      "sr_no": "TCM 28",
-      "equipment": "TCM 28",
-      "work_description": "आगे का ब्रेक पैड फिटमेंट और फिट चेक किया"
+      "sr_no": "TOM 28",
+      "work_description": "आगद का लेवलिंग और फिटिंग काम किया"
     },
     {
-      "sr_no": "TCM 50",
-      "equipment": "TCM 50",
-      "work_description": "ऑयल सील लीकेज का काम किया और ब्रेक टेस्ट किया"
+      "sr_no": "Tom 50",
+      "work_description": "इंडोर का लोहे का काम किया और फिटिंग काम किया"
     },
     {
       "sr_no": "TAM 15",
-      "equipment": "TAM 15",
-      "work_description": "ब्रेक फिट चेक किया"
+      "work_description": "लोहे का काम किया"
     },
     {
-      "sr_no": "TAM 12",
-      "equipment": "TAM 12",
-      "work_description": "ब्रेक ऑयल लीक ठीक किया"
+      "sr_no": "TOM 12",
+      "work_description": "लोहे का काम किया"
     },
     {
       "sr_no": "TAM 35",
-      "equipment": "TAM 35",
-      "work_description": "ब्रेक फिटमेंट और फिट चेक किया"
+      "work_description": "लोहे का काम किया"
     },
     {
-      "sr_no": "TAM 51",
-      "equipment": "TAM 51",
-      "work_description": "ब्रेक फिटमेंट किया"
+      "sr_no": "TOM 51",
+      "work_description": "लोहे का काम किया"
     },
     {
-      "sr_no": "TAM 25",
-      "equipment": "TAM 25",
-      "work_description": "ब्रेक ऑयल लीक ठीक किया"
+      "sr_no": "TOM 25, 29",
+      "work_description": "लोहे का काम किया"
     },
     {
       "sr_no": "MAN 1",
-      "equipment": "MAN 1",
-      "work_description": "ब्रेक फिट किया"
+      "work_description": "लोहे का काम किया"
     }
   ],
   "additional_notes": {
-    "general_notes": "TAM 14, 15, 16, 22, 34 कार्यलय जनरल चेकिंग किया गया",
-    "specific_checks": [
+    "general_remarks": "TAM 14, 15, 16, 22, 34 का लेवलिंग काम किया",
+    "specific_items": [
       {
-        "unit": "TAM 22",
-        "observation": "ब्रेक ऑयल लीक ठीक किया"
+        "id": "TAM 22",
+        "description": "लोहे का काम किया"
       },
       {
-        "unit": "TAM 34",
-        "observation": "ब्रेक फिटमेंट और फिट चेक किया"
+        "id": "TAM 34",
+        "description": "इंडोर का लोहे का काम किया"
       },
       {
-        "unit": "TAM 14",
-        "observation": "ब्रेक फिटमेंट और फिट चेक किया"
+        "id": "TAM 14",
+        "description": "लोहे का काम किया"
       },
       {
-        "unit": "TAM 16",
-        "observation": "आगे का ब्रेक पैड नया डाला"
+        "id": "TAM 16",
+        "description": "आगद का काम किया"
       }
     ],
-    "general_observation": "सभी गाड़ियों में ब्रेक और टायर प्रेशर चेक किया गया"
+    "inspection_note": "सभी मशीनों की फिटिंग चेक की गई"
   },
-  "starter_inspection_table": [
+  "station_status_table": [
     {
-      "unit": "TAM 15",
-      "item_1": "तेल OK",
-      "item_2": "Check OK",
-      "item_3": "ब्रेक OK"
+      "id": "TAM 15",
+      "status_1": "Check ok",
+      "status_2": "Check ok"
     },
     {
-      "unit": "TAM 2",
-      "item_1": "तेल OK",
-      "item_2": "Check OK",
-      "item_3": "null"
+      "id": "TAM 2",
+      "status_1": "Check ok",
+      "status_2": "Check ok"
     },
     {
-      "unit": "TCM 2",
-      "item_1": "तेल OK",
-      "item_2": "Check OK",
-      "item_3": "null"
+      "id": "TOM 2",
+      "status_1": "Check ok",
+      "status_2": "Check ok"
     },
     {
-      "unit": "TCM 61",
-      "item_1": "तेल OK",
-      "item_2": "Check OK",
-      "item_3": "null"
+      "id": "TAM 61",
+      "status_1": "Check ok",
+      "status_2": "Check ok"
     },
     {
-      "unit": "TCM 7",
-      "item_1": "तेल OK",
-      "item_2": "Check OK",
-      "item_3": "नया डाला"
+      "id": "TOM 13",
+      "status_1": "Check ok",
+      "status_2": "Check ok"
     },
     {
-      "unit": "MAN 10",
-      "item_1": "Not pickup",
-      "item_2": "Check OK",
-      "item_3": "null"
+      "id": "MAN 10",
+      "status_1": "Not pickup",
+      "status_2": "Check ok"
     },
     {
-      "unit": "TCM 30",
-      "item_1": "तेल OK",
-      "item_2": "Check OK",
-      "item_3": "null"
+      "id": "MAN 30",
+      "status_1": "Check ok",
+      "status_2": "Check ok"
     },
     {
-      "unit": "TCM 2",
-      "item_1": "तेल OK",
-      "item_2": "Check OK",
-      "item_3": "null"
+      "id": "TOM 2",
+      "status_1": "Check ok",
+      "status_2": "Check ok"
     },
     {
-      "unit": "TCM 46",
-      "item_1": "तेल OK",
-      "item_2": "Check OK",
-      "item_3": "null"
+      "id": "TAM 46",
+      "status_1": "Check ok",
+      "status_2": "Check ok"
     },
     {
-      "unit": "TCM 85",
-      "item_1": "तेल OK",
-      "item_2": "Check OK",
-      "item_3": "null"
+      "id": "TAM 55",
+      "status_1": "Check ok",
+      "status_2": "Check ok"
     }
   ],
-  "signature": "H. Bhav. Udupa"
+  "signature_present": true,
+  "signature_name": "H. Bhav. Undava"
 }
 ```

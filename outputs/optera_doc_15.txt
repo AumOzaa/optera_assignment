@@ -3,133 +3,133 @@ Classification: invoice
 Extraction:
 ```json
 {
-  "document_type": "WORK REPORT",
-  "date": "15/6/2024",
-  "work_logs": [
+  "document_type": "Work Report",
+  "date": "15/6/2023",
+  "work_details": [
     {
-      "sr": 1,
+      "sr_no": 1,
       "bus_no": "42",
       "mech": "Naresh",
-      "work_done": "mence gear transfer"
+      "work_done": "mence you trasfar"
     },
     {
-      "sr": 2,
+      "sr_no": 2,
       "bus_no": "28",
       "mech": "Asay",
-      "work_done": "Nagerwal Mandla gear transfer"
+      "work_done": "Nagerwal Mandla god trasfrun"
     },
     {
-      "sr": 3,
+      "sr_no": 3,
       "bus_no": "11",
       "mech": "Om Prakash",
-      "work_done": "Hardison"
+      "work_done": "Hardarsan"
     },
     {
-      "sr": 4,
+      "sr_no": 4,
       "bus_no": "14",
-      "mech": "Ratipg",
-      "work_done": "Sawxminangen"
+      "mech": "Rafi q",
+      "work_done": "Sawximanger"
     },
     {
-      "sr": null,
+      "sr_no": null,
       "bus_no": "9",
       "mech": null,
       "work_done": "Manihangar gear Cable change. 15700"
     },
     {
-      "sr": null,
+      "sr_no": null,
       "bus_no": "12",
       "mech": null,
       "work_done": "Brek Setting"
     },
     {
-      "sr": null,
+      "sr_no": null,
       "bus_no": "45",
       "mech": null,
       "work_done": "Coolant change 15 Liter"
     },
     {
-      "sr": null,
+      "sr_no": null,
       "bus_no": "56",
       "mech": null,
-      "work_done": "Clutch booster chek Pending"
+      "work_done": "Clutch booster chek. Pending"
     },
     {
-      "sr": null,
+      "sr_no": null,
       "bus_no": "34",
       "mech": null,
-      "work_done": "Turbo change inter Coolar Saaf kiya"
+      "work_done": "Turbo change inter cooler Saaf kiya"
     },
     {
-      "sr": 5,
+      "sr_no": 5,
       "bus_no": "45",
       "mech": "Girdhari",
-      "work_done": "Flywed Sencer, gear Sencer Saaf kiya"
+      "work_done": "Flywed Sencer, gear sencer Saaf kiya"
     },
     {
-      "sr": null,
+      "sr_no": null,
       "bus_no": null,
-      "mech": "Tinjinder",
+      "mech": "Tinjidar",
       "work_done": "Rear door Washing chek ok"
     },
     {
-      "sr": null,
+      "sr_no": null,
       "bus_no": "58",
       "mech": null,
-      "work_done": "Dust bord Meter Fitting kiya"
+      "work_done": "Dust bord Meter Hating kiya"
     },
     {
-      "sr": null,
+      "sr_no": null,
       "bus_no": "11",
       "mech": null,
-      "work_done": "Hardison fanbelt Light kiya"
+      "work_done": "Hardarson fanbelt Light kiya"
     },
     {
-      "sr": null,
+      "sr_no": null,
       "bus_no": "18",
       "mech": null,
       "work_done": "R.T.S door Air Lekage. Band kiya"
     },
     {
-      "sr": null,
+      "sr_no": null,
       "bus_no": "42",
       "mech": null,
-      "work_done": "Momo Char Rosta Sc. layar"
+      "work_done": "Momo char Rasta Se layer"
     },
     {
-      "sr": null,
+      "sr_no": null,
       "bus_no": "22",
       "mech": null,
-      "work_done": "Wiker motor new fitting"
+      "work_done": "Wiper motor new fitting"
     },
     {
-      "sr": null,
+      "sr_no": null,
       "bus_no": "15",
       "mech": null,
-      "work_done": "Door chek OK"
+      "work_done": "Door chek Ok"
     },
     {
-      "sr": null,
+      "sr_no": null,
       "bus_no": "12",
       "mech": null,
       "work_done": "Rear door Setting"
     },
     {
-      "sr": null,
+      "sr_no": null,
       "bus_no": "7",
       "mech": null,
-      "work_done": "Rear door Air Lekage close"
+      "work_done": "Rear door Air Lekage Close."
     },
     {
-      "sr": null,
+      "sr_no": null,
       "bus_no": "34",
       "mech": null,
-      "work_done": "Head Light Bulb 2, Side Light Bulb 2, 1 Side Light Holder, MAC-47 ka horen dalen, Front Wiring Fitting"
+      "work_done": "Head Light Bulb 2, Side Light Bulb 2, 1 Side Light Holder, MAC-47 ka horen dala, Front Wiring Fitting"
     }
   ],
   "additional_notes": [
     {
-      "category": "PATA Tinjinder",
+      "header": "PATAT Tinjidar",
       "bus_numbers": [
         "14",
         "15",
@@ -141,7 +141,7 @@ Extraction:
         "57",
         "10"
       ],
-      "status": "Air check"
+      "work_done": "Air check"
     },
     {
       "bus_no": "55",

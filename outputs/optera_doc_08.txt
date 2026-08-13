@@ -3,69 +3,69 @@ Classification: invoice
 Extraction:
 ```json
 {
-  "document_type": "WORK REPORT",
+  "document_type": "Work Report",
   "location": "Paldi",
   "date": "12-06-2026",
-  "work_entries": [
+  "entries": [
     {
-      "sr": "01",
+      "sr_no": 1,
       "mech": null,
       "bus_no": "MAC31",
       "work_done": "AC blower motor fit"
     },
     {
-      "sr": "02",
+      "sr_no": 2,
       "mech": null,
-      "bus_no": "TAm25",
+      "bus_no": "TAM25",
       "work_done": "01 pcs battery was faulty"
     },
     {
-      "sr": "03",
+      "sr_no": 3,
       "mech": null,
-      "bus_no": "TAm48",
-      "work_done": "02 pcs New spark plug, 02 pcs New heat fit"
+      "bus_no": "TCM48",
+      "work_done": "02 pcs New spark plugs, 02 pcs New belt fit"
     },
     {
-      "sr": "04",
+      "sr_no": 4,
       "mech": null,
-      "bus_no": "TAm23",
+      "bus_no": "TAM23",
       "work_done": "All spark plugs and ignition coils are checked"
     },
     {
-      "sr": "05",
+      "sr_no": 5,
       "mech": null,
       "bus_no": "MAP42",
       "work_done": "head light bulb cap"
     },
     {
-      "sr": "06",
+      "sr_no": 6,
       "mech": null,
-      "bus_no": "TAm52",
-      "work_done": "01 ignition coil change, 01 pcs heat and 01 pcs spark plug change"
+      "bus_no": "TCM52",
+      "work_done": "01 ignition coil change, 01 pcs belt and 01 pcs spark plug change"
     },
     {
-      "sr": "07",
+      "sr_no": 7,
       "mech": null,
-      "bus_no": "mpm16",
+      "bus_no": "MPM16",
       "work_done": "01 pcs battery was faulty"
     },
     {
-      "sr": "08",
+      "sr_no": 8,
       "mech": null,
-      "bus_no": "TAm47",
-      "work_done": "clutch ciling, Gear ciling, kir pup ciling"
+      "bus_no": "TCM47",
+      "work_done": "clutch ciling, Gear ciling, kit pup ciling"
     },
     {
-      "sr": "09",
+      "sr_no": 9,
       "mech": null,
-      "bus_no": "Tpm23",
+      "bus_no": "TPM23",
       "work_done": "08 no hose clip 01 pcs"
     },
     {
-      "sr": "10",
+      "sr_no": 10,
       "mech": null,
-      "bus_no": "TAm48",
-      "work_done": "Turbo coolant hose change. Rediator clean, all Coolant hose liner are clean"
+      "bus_no": "TCM48",
+      "work_done": "Turbo coolant hose change. Radiator clean, all coolant hose liner are clean"
     }
   ]
 }

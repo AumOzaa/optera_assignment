@@ -6,38 +6,38 @@ Extraction:
   "document_type": "WORK REPORT",
   "location": "Paldi",
   "date": "16-06-2020",
-  "work_logs": [
+  "page": 1,
+  "work_entries": [
     {
-      "sr_no": "12",
+      "sr_no": 12,
       "mech": null,
-      "bus_no": "Main17",
+      "bus_no": "Main7",
       "work_done": "All wheel valve set"
     },
     {
-      "sr_no": "13",
+      "sr_no": 13,
       "mech": null,
       "bus_no": "mpm38",
-      "work_done": "Front Right Side tyre puncture Repair Completed"
+      "work_done": "Front Right Side tyre puncture Repair completed"
     },
     {
-      "sr_no": "14",
+      "sr_no": 14,
       "mech": null,
       "bus_no": "mpm20",
       "work_done": "Rear Right outer tyre puncture made and Fixed in mpm38 Rear Right outer Side"
     },
     {
-      "sr_no": "15",
+      "sr_no": 15,
       "mech": null,
       "bus_no": "Tpm13",
-      "work_done": "Rear Left outer tyre puncture made and fix it"
+      "work_done": "Rear left outer tyre puncture made and fix it"
     },
     {
-      "sr_no": "16",
+      "sr_no": 16,
       "mech": null,
       "bus_no": null,
       "work_done": "20 buses air fill Complete"
     }
-  ],
-  "page_number": 1
+  ]
 }
 ```

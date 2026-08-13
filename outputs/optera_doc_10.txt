@@ -3,78 +3,78 @@ Classification: invoice
 Extraction:
 ```json
 {
-  "document_type": "WORK REPORT",
-  "location": "Paldi",
-  "report_number": "62",
-  "date": "13-06-2026",
-  "work_logs": [
+  "document_info": {
+    "title": "Paldi WORK REPORT",
+    "date": "13-06-2026",
+    "page": 1
+  },
+  "work_records": [
     {
-      "sr": "01",
+      "sr_no": "01",
       "mech": null,
       "bus_no": "TAM23",
       "work_done": "axle packing change Rear Left Side"
     },
     {
-      "sr": "02",
+      "sr_no": "02",
       "mech": null,
       "bus_no": "MAM38",
-      "work_done": "All Wheel brake set"
+      "work_done": "All wheel brake set."
     },
     {
-      "sr": "03",
+      "sr_no": "03",
       "mech": null,
       "bus_no": "TCM47",
       "work_done": "steering pipe steering Cone to steering pump pipe change"
     },
     {
-      "sr": "04",
+      "sr_no": "04",
       "mech": null,
       "bus_no": "TAM2",
-      "work_done": "All wheel brake Set"
+      "work_done": "All wheel brake set."
     },
     {
-      "sr": "05",
+      "sr_no": "05",
       "mech": null,
       "bus_no": "TCM54",
-      "work_done": "Turbo Coolant hose change, od pc benz bolt with wiser, All Coolant hose lines are check"
+      "work_done": "Turbo Coolant hose change, odpipe benzo bolt with viser, All coolant hose lines are check."
     },
     {
-      "sr": "06",
+      "sr_no": "06",
       "mech": null,
       "bus_no": "TCM60",
       "work_done": "hand brake work complete"
     },
     {
-      "sr": "07",
+      "sr_no": "07",
       "mech": null,
       "bus_no": "MAM15",
-      "work_done": "All Wheel brake set"
+      "work_done": "All wheel brake set."
     },
     {
-      "sr": "08",
+      "sr_no": "08",
       "mech": null,
       "bus_no": "TCM52",
-      "work_done": "Rediator change, turbo Coolant hose change"
+      "work_done": "Rediator change, turbo Coolant hose change."
     },
     {
-      "sr": "09",
+      "sr_no": "09",
       "mech": null,
       "bus_no": "TAM25",
-      "work_done": "engine oil topup 0.5ltr"
+      "work_done": "engine oil topup 0.5 ltr."
     },
     {
-      "sr": "10",
+      "sr_no": "10",
       "mech": null,
       "bus_no": "TCM60",
       "work_done": "Grip handle change 20 pcs"
     },
     {
-      "sr": "11",
+      "sr_no": "11",
       "mech": null,
       "bus_no": "MAM15",
       "work_done": "Grip handle change 15 pcs"
     }
-  ],
-  "page_number": "1"
+  ]
 }
 ```

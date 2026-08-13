@@ -3,108 +3,114 @@ Classification: invoice
 Extraction:
 ```json
 {
-  "document_date": "20/6/26",
-  "location": "Lala Kunda, Bijnor",
-  "records": [
+  "document_date": "26/6/26",
+  "location": "Lala-kubul, Bijapur",
+  "entries": [
     {
-      "id": "TBM-7",
-      "description": "खाले में स्थित पोल",
-      "value": "0.04 m"
+      "item_id": "TMM-7",
+      "description": "घाटे में घटकर पलट, ओलाएं",
+      "details": null
     },
     {
-      "id": "TBM-8.9",
-      "description": "बारी ऊपर",
-      "value": null
+      "item_id": "TMM-8",
+      "description": "बड़ी गिरत नरम",
+      "details": null
     },
     {
-      "id": "TBM-9.2",
-      "description": "बंक की संदूकिया",
-      "value": null
+      "item_id": "TMM-9",
+      "description": "बेंक सटैया किया",
+      "details": null
     },
     {
-      "id": "TBM-9.4",
-      "description": "सेटिंग के ऊपर",
-      "value": "7509 m"
+      "item_id": "TMM-44",
+      "description": "सेटिंग का कापर डाला 7509m",
+      "details": null
     },
     {
-      "id": "TBM-11.6",
-      "description": "मेट मोड पर से संदूक ऊपर",
-      "value": null
+      "item_id": "TMM-16",
+      "description": "मेब कांड रा जे संडे डाट",
+      "details": null
     },
     {
-      "id": "TBM-12",
-      "description": "घर की दीवार और खंभा",
-      "value": null
+      "item_id": "TMM-14",
+      "description": "होद / Issoo / Gopal",
+      "details": null
     },
     {
-      "id": "TBM-8.5",
-      "description": "बारी सावल संदूक ऊपर",
-      "value": null
+      "item_id": "TMM-18",
+      "description": "जोन और निगाज",
+      "details": null
     },
     {
-      "id": "TBM-34",
-      "description": "पुल के ऊपर खंभे ऊपर",
-      "value": null
+      "item_id": "TMM-81",
+      "description": "होद सापा सटाय सापा डाला",
+      "details": null
     },
     {
-      "id": "TBM-13",
-      "description": "पुल खंभे सावल संदूक ऊपर",
-      "value": null
+      "item_id": "TMM-34",
+      "description": "पिं जो बरन पिपरिया किया",
+      "details": null
     },
     {
-      "id": "TBM-16",
-      "description": "घर की संदूक संदूक ऊपर द्वारा",
-      "value": "4.59 m"
+      "item_id": "TMM-13",
+      "description": "प्रस संगा सापा सटाय पीला इकट्ठा किया",
+      "details": null
     },
     {
-      "id": "TBM-7",
-      "description": "दालम सावलन ऊपर",
-      "value": null
+      "item_id": "TMM-16",
+      "description": "की तसली सापा सटाय पियरु डाला",
+      "details": "हो गया है डगाते नही पय पापुनजर पादप का"
     },
     {
-      "id": "TBM-2",
-      "description": "लंग और सावल ऊपर",
-      "value": null
+      "item_id": "TMM-7",
+      "description": "दाग सापान वर पाना",
+      "details": "नग सापान वर पाना पा सापान वर पानसा सापान वर पान सापान वर पान सापान वर पान सापान वर पान सापान वर पान सापान वर पान सापान वर पान सापान वर पान सापान वर पान सापान वर पान सापान वर पान सापान वर पान"
     },
     {
-      "id": "TBM-6.1",
-      "description": "सेट की दीवार पर",
-      "value": null
+      "item_id": "TMM-2",
+      "description": "नग सापान वर पानसा सापान वर पान सापान वर पान सापान वर पान सापान वर पान सापान वर पान सापान वर पान सापान वर पान सापान वर पान सापान वर पान सापान वर पान सापान वर पान सापान वर पान सापान वर पान सापान वर पान",
+      "details": null
     },
     {
-      "id": "TBM-38",
-      "description": "दालम खंभे के ऊपर",
-      "value": null
+      "item_id": "TMM-61",
+      "description": "सोत हो वापरीय पर कुछ बहुत",
+      "details": null
     },
     {
-      "id": "TBM-45",
-      "description": "खंभा के ऊपर",
-      "value": null
+      "item_id": "TMM-38",
+      "description": "प्रसाधनी का पाबन",
+      "details": null
     },
     {
-      "id": "TBM-10",
-      "description": "घर लागत दीवार ऊपर",
-      "value": null
+      "item_id": "TMM-45",
+      "description": "वही का एक प्रसाध",
+      "details": "की कुछ बहुत"
     },
     {
-      "id": "TBM-9.2",
-      "description": "घर लागत दीवार ऊपर",
-      "value": null
+      "item_id": "TMM-10",
+      "description": "हो लाट दाट",
+      "details": "नब दाट नब दाट नब दाट नब दाट नब दाट नब दाट नब दाट नब दाट नब दाट नब दाट नब दाट नब दाट नब दाट नब दाट नब दाट नब दाट नब दाट नब दाट नब दाट नब दाट नब दाट नब दाट नब दाट नब दाट नब दाट"
     },
     {
-      "id": "TBM-3",
-      "description": "खंभे के ऊपर",
-      "value": null
+      "item_id": "TMM-YA",
+      "description": "पन लाट दाट",
+      "details": null
     },
     {
-      "id": "TBM-18",
-      "description": "खंभे के ऊपर",
-      "value": null
+      "item_id": "TMM-VECU",
+      "description": "मराठस है यह जलत",
+      "details": null
+    },
+    {
+      "item_id": "TMM-3",
+      "description": "मिश्र",
+      "details": "पिं का प्रसाध का बा वापरीय पेक"
+    },
+    {
+      "item_id": "TMM-18",
+      "description": "सापाने व प्रसाधनी पेक",
+      "details": "हो गया पीपु"
     }
-  ],
-  "additional_notes": {
-    "bridge_island": "Gopal",
-    "mention_of_vecu": "TBM-9.2 notes mention VECU"
-  }
+  ]
 }
 ```

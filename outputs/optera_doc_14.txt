@@ -4,69 +4,60 @@ Extraction:
 ```json
 {
   "document_type": "WORK REPORT",
-  "location": "Paldi",
   "date": "14/06/2026",
-  "report_data": [
+  "location": "Paldi",
+  "entries": [
     {
       "sr_no": null,
-      "mech": null,
       "bus_no": "TCM-06",
       "work_done": "ब्रेक सेटिंग किया"
     },
     {
       "sr_no": null,
-      "mech": null,
-      "bus_no": "TCM-Ex",
-      "work_done": "नया काबला फिट और मोटर काम सही"
+      "bus_no": "TCM-ex",
+      "work_done": "नया काबला फिट मोटर फिटिंग सिमट"
     },
     {
       "sr_no": null,
-      "mech": null,
       "bus_no": "MAM43",
-      "work_done": "upper battery was faulty"
+      "work_done": "olper battery was faulty"
     },
     {
       "sr_no": null,
-      "mech": null,
       "bus_no": "TCM42",
-      "work_done": "cell, alternator, battery was checked"
+      "work_done": "cell, alternatar, battery was checked"
     },
     {
       "sr_no": null,
-      "mech": null,
       "bus_no": "MAM19",
-      "work_done": "driver cabin fan was faulty"
+      "work_done": "driver Cabin fan was faulty"
     },
     {
       "sr_no": null,
-      "mech": null,
       "bus_no": "MAM21",
-      "work_done": "drive cabin fan wiring repair"
+      "work_done": "drive Cabin fan wiring Repair"
     },
     {
       "sr_no": null,
-      "mech": null,
       "bus_no": "TAM26",
-      "work_done": "upper spark plug change, upper head light bulb change"
+      "work_done": "olper spark plug change, olper head light bulb change"
     },
     {
       "sr_no": null,
-      "mech": null,
       "bus_no": "TAM24",
       "work_done": "throttle body change with"
     },
     {
       "sr_no": null,
-      "mech": null,
       "bus_no": "MAM18",
-      "work_done": "starter motor repair, upper starter solenoid change"
+      "work_done": "Starter motor Repair, olper Starter Solenoid change"
     },
     {
       "sr_no": null,
-      "mech": null,
       "bus_no": "TAM12",
-      "work_done": "fan whiskers wiring repair, upper shocker new"
+      "work_done": "fan whiskers wiring Repair, olper shocket new"
     }
-  ]
+  ],
+  "page_number": 1
 }
 ```

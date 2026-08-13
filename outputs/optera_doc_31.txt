@@ -4,17 +4,17 @@ Extraction:
 ```json
 {
   "invoice_details": {
-    "seller": {
+    "vendor": {
       "name": "M K MOTORS",
-      "address": "R.S. NO. 46, PLOT NO.2, DURGA INDUSTRIAL ESTATE, VILLAGE SANKARDA, Padmala B O-391350 GUJARAT",
+      "address": "R.S. NO. 46, PLOT NO.2, DURGA INDUSTRIAL ESTATE, VILLAGE SANKARDA, Padmla B O-391350 GUJARAT",
       "phone": "9978982325",
       "email": "mkservicedms.baroda@gmail.com",
-      "gstin": "24AOMF2723Q1ZT",
-      "pan": "AOMF02723Q",
+      "gstin": "24AAMOFM272301ZT",
+      "pan": "AAMOFM2723Q",
       "cin": null,
       "authorized_dealer": "MAHINDRA & MAHINDRA LTD.(TRUCK AND BUS DIVISION)"
     },
-    "invoice_meta": {
+    "invoice_metadata": {
       "document_type": "TAX INVOICE",
       "rule_reference": "Rule 46 of CGST/SGST Rules, 2017",
       "invoice_status": "NEW",
@@ -26,8 +26,8 @@ Extraction:
       "customer_code": "CUS0297896",
       "customer_name": "DASHMESH TRANSPORT COMPANY",
       "gstin": "24ABNPR5802P1Z2",
-      "bill_to": "OPP CARGO MOTORS LTD OPP CARGO MOTORS LTD RANOLI VADODARA GUJARAT 391350",
-      "ship_to": "OPP CARGO MOTORS LTD OPP CARGO MOTORS LTD RANOLI VADODARA GUJARAT 391350",
+      "bill_to": "OPP CARGO MOTORS LTD OPP CARGO MOTORS LTDRANOLI RANOLI VADODARA GUJARAT 391350",
+      "ship_to": "OPP CARGO MOTORS LTD OPP CARGO MOTORS LTDRANOLI RANOLI VADODARA GUJARAT 391350",
       "place_of_supply": "GUJARAT",
       "state_code": "24",
       "phone_no": "8160269376",
@@ -49,18 +49,18 @@ Extraction:
         "discount": 0.00,
         "unit_price_after_dis": 544.92,
         "net_taxable_amt": 544.92,
-        "k_fces": 0.00,
-        "cgst_percentage": 9.00,
-        "cgst_amount": 49.04,
-        "sgst_utgst_percentage": 9.00,
-        "sgst_utgst_amount": 49.04,
+        "k_fces": null,
+        "cgst_percent": 9.00,
+        "cgst_amt": 49.04,
+        "sgst_utgst_percent": 9.00,
+        "sgst_utgst_amt": 49.04,
         "total_amount": 643.00
       }
     ],
-    "totals": {
+    "summary": {
       "sub_total": 544.92,
-      "cgst_total": 49.04,
-      "sgst_utgst_total": 49.04,
+      "total_cgst": 49.04,
+      "total_sgst_utgst": 49.04,
       "part_kfcess_amt": 0.60,
       "part_cgst_9_pct_amt": 49.64,
       "part_sgst_utgst_9_pct_amt": 49.64,

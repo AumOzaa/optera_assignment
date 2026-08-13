@@ -5,7 +5,7 @@ Extraction:
 {
   "invoice_details": {
     "business_name": "SINDHI ASLAM IQBAL",
-    "business_branding": "AS AUTO ELECTRIC WORKS",
+    "business_logo_text": "AS AUTO ELECTRIC WORKS",
     "contact_numbers": [
       "8511952874",
       "7567838303"
@@ -18,14 +18,12 @@ Extraction:
     "invoice_no": "1380",
     "date": "15/06/2026",
     "customer_details": {
-      "name": "T.C",
+      "name": "D.T.C",
       "address": "Ankleshwar",
       "gstin": null,
       "mobile": null
     },
-    "vehicle_details": {
-      "vehicle_no": "GJ 16 AV 6155"
-    },
+    "vehicle_no": "GJ 16 AV 6155",
     "line_items": [
       {
         "sr_no": 1,
@@ -37,10 +35,10 @@ Extraction:
       }
     ],
     "totals": {
+      "rupees_in_word": null,
       "advance": null,
       "balance": null,
-      "total": 500,
-      "rupees_in_word": null
+      "total": 500
     },
     "signatures": {
       "customer_sign": null,

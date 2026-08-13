@@ -5,53 +5,47 @@ Extraction:
 {
   "document_title": "KARANGPUR WORK REPORT",
   "date": "10/6/22",
-  "work_log": [
+  "table_data": [
     {
       "sr": "TKN-2",
-      "work": "117/112-25- कन्स. 4 पंप स. अोखिर",
+      "work": "102-110-124-148. 4 p.b. 2. အာဇာနီ 85-92 အာဇာနီ",
       "mech": null,
       "material": null
     },
     {
-      "sr": "TKN-03",
-      "work": "इलायमेंट",
+      "sr": "TKN 87",
+      "work": "11 work 8-အာဇာနီ အာဇာနီ-2",
+      "mech": "ဒီဇီယက် ချောင် 15यर",
+      "material": null
+    },
+    {
+      "sr": "TKN- 91",
+      "work": "10 အာဇာနီ အာဇာနီ 14 အာဇာနီ 500 x 2. အာဇာနီ",
       "mech": null,
       "material": null
     },
     {
-      "sr": "TKN-07",
-      "work": "11 वर्क के वास्तव कुनार-2",
-      "mech": "मेटर चेक सपट",
-      "material": null
-    },
-    {
-      "sr": "TKN-11",
-      "work": "10 पंप स. अोखिर / 14 पंप अोखिर 500 के. अोखिर",
+      "sr": "TKN 94",
+      "work": "ဒီဇီယက် ချောင် 14 ပတ် အာဇာနီ",
       "mech": null,
       "material": null
     },
     {
-      "sr": "TKN-14",
-      "work": "मेटर चेक सपट पाथ कुनार",
+      "sr": "TKN 91",
+      "work": "ဒီဇီယက် အာဇာနီ 8 အာဇာနီ 10 ပတ် ပျူ ပျူ ပျူ",
       "mech": null,
       "material": null
     },
     {
-      "sr": "TKN-31",
-      "work": "इ. स.न. अो पंप चेक कम बैक पाथय व",
+      "sr": "TKN 13",
+      "work": "အာဇာနီ အာဇာနီ",
       "mech": null,
       "material": null
     },
     {
-      "sr": "TKN-33",
-      "work": "बोरिंग अोखिर",
+      "sr": "TKN 81",
+      "work": "89 အာဇာနီ 600. အာဇာနီ အာဇာနီ အာဇာနီ အာဇာနီ",
       "mech": null,
-      "material": null
-    },
-    {
-      "sr": "TKN-81",
-      "work": "88 पंप 6405- ननला-न",
-      "mech": "अुनिड स. अोखिर",
       "material": null
     }
   ]

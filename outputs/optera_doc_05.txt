@@ -3,47 +3,47 @@ Classification: invoice
 Extraction:
 ```json
 {
-  "document_metadata": {
+  "document_info": {
     "title": "WORK REPORT",
     "location": "Paldi",
     "date": "19-06-2026",
     "page": 1,
-    "report_number": "(01)"
+    "report_number": "01"
   },
   "work_entries": [
     {
       "sr_no": "01",
       "mech": null,
       "bus_no": "TAM17",
-      "work_done": "Rear Left Side axle packing change, oil pck and bend oil tube"
+      "work_done": "Rear Left Side axle packing change, oil pck anabend tube"
     },
     {
       "sr_no": "02",
       "mech": null,
       "bus_no": "MAM44",
-      "work_done": "Water pump change, fan belt change, and bend oil pcr"
+      "work_done": "Water pump change, fan belt change, anabend oil pcr"
     },
     {
       "sr_no": "03",
-      "mech": "*",
+      "mech": null,
       "bus_no": "TAM48",
-      "work_done": "Reverse Gear Cable change"
+      "work_done": "Reverce Gear Cable change"
     },
     {
       "sr_no": "04",
-      "mech": "5",
+      "mech": null,
       "bus_no": "MAM21",
-      "work_done": "benzo liner oil pcr, Relay Valve change with MPM48"
+      "work_done": "benzo luzer oil pcr, Relay Valve change with mpm48"
     },
     {
       "sr_no": "05",
       "mech": null,
       "bus_no": "TAM24",
-      "work_done": "All wheel brake Set"
+      "work_done": "All wheel brake set"
     },
     {
       "sr_no": "06",
-      "mech": "*",
+      "mech": null,
       "bus_no": "TAM21",
       "work_done": "Radiator change, Coolant topup"
     },
@@ -51,13 +51,13 @@ Extraction:
       "sr_no": "07",
       "mech": null,
       "bus_no": "TAM27",
-      "work_done": "Rear Left Side wheel Service, old bearing Fit 322102"
+      "work_done": "Rear Left Side wheel Service, old bearing fit 322102"
     },
     {
       "sr_no": "08",
       "mech": null,
       "bus_no": "MAM42",
-      "work_done": "Air Compressor open and Ring change, steering oil topup 500 ml"
+      "work_done": "Air Compressor open and Ring change; steering oil topup 500 ml"
     },
     {
       "sr_no": "09",

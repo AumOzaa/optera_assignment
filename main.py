@@ -74,7 +74,7 @@ invoice
 notUseful
 
 invoice = a useful business document such as an invoice,
-bill, handwritten mechanic log, or meter/dashboard record.
+bill, handwritten mechanic log.
 
 notUseful = photos of tyres, batteries, vehicle parts,
 vehicles, or other images that are not useful documents.
@@ -112,6 +112,7 @@ def extract_information(image_path: Path) -> str:
                 "role": "user",
                 "content": """
 Extract all useful information from this document.
+Only if it is an invoice, do not move forward if it is an image of tyres,meter readings, or any other useless parts.
 
 Return ONLY valid JSON.
 

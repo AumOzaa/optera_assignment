@@ -3,55 +3,34 @@ Classification: invoice
 Extraction:
 ```json
 {
-  "document_title": "SARANGPUR WORK REPORT",
+  "document_type": "SARANGPUR WORK REPORT",
   "date": "14/6/26",
-  "work_entries": [
+  "entries": [
     {
       "sr": "1",
-      "worker": "Kamlesh / Suman",
-      "work_description": "TATA 2 - 4002 कंचवा आंतरिक बनावट सुधार सर्विस पूरा कर लिया",
+      "personnel": "Kamlesh / Suman",
+      "work": "POM 2 - 1100v कनवर्टर ओपिक कनवर्टर कंट्रोलर सर्विसिंग और सफाई",
       "mech": null,
       "material": null
     },
     {
       "sr": "2",
-      "worker": "Kamlesh / Suman",
-      "work_description": "TATA 2 - पाइप पाइप आउट मीटर चेंज 2 पीस 180mm",
+      "personnel": "Kamlesh / Suman",
+      "work": "कम्प्रेसर ऑयल पंप और बेयरिंग चेक 2 180mm",
       "mech": null,
       "material": null
     },
     {
       "sr": "3",
-      "worker": "Pathak / Basant",
-      "work_description": "P- पंप और मोटर का इंस्पेक्शन किया सभी पुर्जा अलग अलग किये",
+      "personnel": "Pathak / Basant",
+      "work": "P-पंप मोटर चेक और एग्जामिनेशन किया सभी पुर्जे अलग अलग किए। सेलेक्टर पाना नहीं था डीनगिम से लिया। काम जारी",
       "mech": null,
       "material": null
     },
     {
       "sr": "4",
-      "worker": "Pathak / Basant",
-      "work_description": "इलेकट्रिकल पाना नहींया डीनिकीन नग उपलब्ध",
-      "mech": null,
-      "material": null
-    },
-    {
-      "sr": "5",
-      "worker": "Pathak / Basant",
-      "work_description": "अमली बनी",
-      "mech": null,
-      "material": null
-    },
-    {
-      "sr": "6",
-      "worker": "Pathak / Basant",
-      "work_description": "जगरल का रिपेयर वाली",
-      "mech": null,
-      "material": null
-    },
-    {
-      "sr": "7",
-      "worker": "Pathak / Basant",
-      "work_description": "बोली का रिपेयर वाली",
+      "personnel": "Pathak / Basant",
+      "work": "जगनल का रिपेयर वाली बॉडी का रिपेयर जारी",
       "mech": null,
       "material": null
     }
