@@ -3,179 +3,154 @@ Classification: invoice
 Extraction:
 ```json
 {
-  "document_type": "Maintenance Log",
+  "document_type": "maintenance_log",
   "entries": [
     {
-      "row": 1,
-      "item": "clutch oil",
-      "action": "change",
-      "quantity": "500ml",
-      "date_or_reference": "5.6.1",
-      "notes": null
+      "entry_id": "T89",
+      "details": [
+        {
+          "item": "clutch oil",
+          "action": "change",
+          "quantity": "500ml"
+        }
+      ]
     },
     {
-      "row": 2,
-      "item": "engine oil",
-      "action": "top up",
-      "quantity": "3.142",
-      "date_or_reference": "6.2",
-      "notes": "Remove"
+      "entry_id": "T82",
+      "details": [
+        {
+          "item": "engine oil",
+          "action": "top up",
+          "quantity": "3.142"
+        },
+        {
+          "item": "coolant",
+          "action": "top up",
+          "quantity": "5.140"
+        },
+        {
+          "item": "clutch oil",
+          "action": "top up",
+          "quantity": "500ml"
+        }
+      ]
     },
     {
-      "row": 3,
-      "item": "coolant",
-      "action": "top up",
-      "quantity": "5.140",
-      "date_or_reference": null,
-      "notes": null
+      "entry_id": "T45",
+      "details": [
+        {
+          "item": "engine oil",
+          "action": "top up",
+          "quantity": "2.142"
+        },
+        {
+          "item": "shearing oil",
+          "action": "top up",
+          "quantity": "500ml"
+        }
+      ]
     },
     {
-      "row": 4,
-      "item": "engine oil",
-      "action": "top up",
-      "quantity": "2.142",
-      "date_or_reference": null,
-      "notes": null
+      "entry_id": "T53",
+      "details": [
+        {
+          "item": "coolant",
+          "action": "top up",
+          "quantity": "5.140"
+        },
+        {
+          "item": "engine oil",
+          "action": "top up",
+          "quantity": "5.140"
+        },
+        {
+          "item": "engine fuel",
+          "action": "top up",
+          "quantity": "Refilled"
+        },
+        {
+          "item": "engine fuel",
+          "action": "top up",
+          "quantity": "Refilled"
+        }
+      ]
     },
     {
-      "row": 5,
-      "item": "shearing oil",
-      "action": "top up",
-      "quantity": "500ml",
-      "date_or_reference": null,
-      "notes": null
+      "entry_id": "T61",
+      "details": [
+        {
+          "item": "engine oil",
+          "action": "top up",
+          "quantity": "3.142"
+        },
+        {
+          "item": "clutch oil",
+          "action": "top up",
+          "quantity": "200ml"
+        },
+        {
+          "item": "coolant",
+          "action": "top up",
+          "quantity": "5.162"
+        }
+      ]
     },
     {
-      "row": 6,
-      "item": "coolant",
-      "action": "top up",
-      "quantity": "5.140",
-      "date_or_reference": null,
-      "notes": null
+      "entry_id": "T41",
+      "details": [
+        {
+          "item": "coolant",
+          "action": "top up",
+          "quantity": "5.142"
+        },
+        {
+          "item": "engine oil",
+          "action": "top up",
+          "quantity": "3.142"
+        }
+      ]
     },
     {
-      "row": 7,
-      "item": "engine oil",
-      "action": "top up",
-      "quantity": "2.142",
-      "date_or_reference": null,
-      "notes": null
+      "entry_id": "T34",
+      "details": [
+        {
+          "item": "clutch oil",
+          "action": "top up",
+          "quantity": "250ml"
+        },
+        {
+          "item": "clutch oil",
+          "action": "remove",
+          "quantity": null
+        },
+        {
+          "item": "shearing oil",
+          "action": "top up",
+          "quantity": "500ml"
+        }
+      ]
     },
     {
-      "row": 8,
-      "item": "engine fuel",
-      "action": "top up",
-      "quantity": "5.140",
-      "date_or_reference": null,
-      "notes": null
-    },
-    {
-      "row": 9,
-      "item": "engine oil",
-      "action": "top up",
-      "quantity": null,
-      "date_or_reference": null,
-      "notes": "air pipe Refillight"
-    },
-    {
-      "row": 10,
-      "item": "engine oil",
-      "action": "top up",
-      "quantity": "3.142",
-      "date_or_reference": null,
-      "notes": null
-    },
-    {
-      "row": 11,
-      "item": "clutch oil",
-      "action": "top up",
-      "quantity": "200ml",
-      "date_or_reference": null,
-      "notes": null
-    },
-    {
-      "row": 12,
-      "item": "clutch oil",
-      "action": "top up",
-      "quantity": "200ml",
-      "date_or_reference": null,
-      "notes": null
-    },
-    {
-      "row": 13,
-      "item": "coolant",
-      "action": "top up",
-      "quantity": "5.162",
-      "date_or_reference": null,
-      "notes": null
-    },
-    {
-      "row": 14,
-      "item": "coolant",
-      "action": "top up",
-      "quantity": "5.142",
-      "date_or_reference": null,
-      "notes": null
-    },
-    {
-      "row": 15,
-      "item": "engine oil",
-      "action": "top up",
-      "quantity": "3.142",
-      "date_or_reference": null,
-      "notes": null
-    },
-    {
-      "row": 16,
-      "item": "clutch oil",
-      "action": "top up",
-      "quantity": "250ml",
-      "date_or_reference": null,
-      "notes": null
-    },
-    {
-      "row": 17,
-      "item": "clutch oil",
-      "action": "top up",
-      "quantity": null,
-      "date_or_reference": null,
-      "notes": "Remove"
-    },
-    {
-      "row": 18,
-      "item": "shearing oil",
-      "action": "top up",
-      "quantity": "500ml",
-      "date_or_reference": null,
-      "notes": null
-    },
-    {
-      "row": 19,
-      "item": "engine oil",
-      "action": "top up",
-      "quantity": "3.140",
-      "date_or_reference": null,
-      "notes": null
-    },
-    {
-      "row": 20,
-      "item": "coolant",
-      "action": "top up",
-      "quantity": "5.140",
-      "date_or_reference": null,
-      "notes": null
-    },
-    {
-      "row": 21,
-      "item": "shearing oil",
-      "action": "top up",
-      "quantity": "200ml",
-      "date_or_reference": null,
-      "notes": null
+      "entry_id": "T8",
+      "details": [
+        {
+          "item": "engine oil",
+          "action": "top up",
+          "quantity": "3.140"
+        },
+        {
+          "item": "coolant",
+          "action": "top up",
+          "quantity": "5.140"
+        },
+        {
+          "item": "shearing oil",
+          "action": "top up",
+          "quantity": "200ml"
+        }
+      ]
     }
   ],
-  "additional_notes": [
-    "all General check’s Given- Oil, fuel, battery, Radiator & Misc Filter check’s are done"
-  ]
+  "additional_notes": "all general check-up done including: radiator, oil filter, brake oil, gear oil"
 }
 ```

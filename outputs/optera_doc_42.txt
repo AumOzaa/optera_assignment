@@ -12,20 +12,23 @@ Extraction:
       "value": 38.6,
       "unit": "km"
     },
-    "average_fuel_economy": {
-      "value": 31,
-      "unit": "km/l"
+    "fuel_efficiency": {
+      "afe": {
+        "value": 31,
+        "unit": "km/l"
+      }
     },
-    "voltage": {
-      "value": 12.7,
-      "unit": "V"
-    },
-    "time": "07:16PM",
-    "gear_position": "N",
     "indicators": {
-      "fuel_level": "low",
-      "temperature": "low",
-      "light_indicator": "active"
+      "gear": "N",
+      "battery_voltage": {
+        "value": 12.7,
+        "unit": "V"
+      },
+      "time": "07:16PM"
+    },
+    "gauges": {
+      "fuel_level": "Low (Near E)",
+      "bar_indicators": "Active"
     }
   }
 }

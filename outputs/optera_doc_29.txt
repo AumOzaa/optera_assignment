@@ -3,48 +3,49 @@ Classification: invoice
 Extraction:
 ```json
 {
-  "business_information": {
+  "invoice_details": {
     "business_name": "SINDHI ASLAM IQBAL",
-    "brand_logo_text": "AS AUTO ELECTRIC WORKS",
+    "business_branding": "AS AUTO ELECTRIC WORKS",
     "contact_numbers": [
       "8511952874",
       "7567838303"
     ],
-    "address": "Shop No.18 Radha Krishna Transport Nagar, Nr. Radha Krishna Hotel, N/H. No.8, Motali, Ta. Ankleshwar, Dist. Bharuch.",
     "bank_details": {
       "ifsc": "PUNB0390100",
       "account_no": "3901000400036330"
-    }
-  },
-  "invoice_details": {
-    "invoice_no": null,
+    },
+    "address": "Shop No.18 Radha Krishna Transport Nagar, Nr. Radha Krishna Hotel, N/H. No.8, Motali, Ta. Ankleshwar, Dist. Bharuch.",
+    "invoice_no": "1380",
     "date": "15/06/2026",
-    "customer_name": "T.C",
-    "customer_address": "Ankleshwar",
-    "customer_gstin": null,
-    "customer_mobile": null,
-    "vehicle_no": "GJ16 AU6155"
-  },
-  "line_items": [
-    {
-      "sr_no": 1,
-      "particular": "Laptop Diagnostic",
-      "rate": null,
-      "qty": null,
-      "amount": 500,
-      "ps": null
+    "customer_details": {
+      "name": "T.C",
+      "address": "Ankleshwar",
+      "gstin": null,
+      "mobile": null
+    },
+    "vehicle_details": {
+      "vehicle_no": "GJ 16 AV 6155"
+    },
+    "line_items": [
+      {
+        "sr_no": 1,
+        "particular": "Laptop Diagnostic",
+        "rate": null,
+        "qty": null,
+        "amount": 500,
+        "ps": null
+      }
+    ],
+    "totals": {
+      "advance": null,
+      "balance": null,
+      "total": 500,
+      "rupees_in_word": null
+    },
+    "signatures": {
+      "customer_sign": null,
+      "authorised_signature": "Present"
     }
-  ],
-  "totals": {
-    "rupees_in_word": null,
-    "advance": null,
-    "balance": null,
-    "total_amount": 500
-  },
-  "document_metadata": {
-    "document_type": "Invoice/Bill",
-    "copy_type": "ORIGINAL FOR RECIPIENT",
-    "stamp_number": "1380"
   }
 }
 ```

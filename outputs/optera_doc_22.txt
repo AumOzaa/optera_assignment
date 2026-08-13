@@ -5,61 +5,62 @@ Extraction:
 {
   "document_type": "WORK REPORT",
   "date": "18/06/2026",
+  "location": "Pondy",
   "page": 1,
-  "records": [
+  "work_entries": [
     {
-      "sr": 8,
+      "sr_no": 8,
       "mech": null,
-      "bus_no": "TAM 38",
-      "work_done": "Front Right Side brake Rebar change."
+      "bus_no": "TAM38",
+      "work_done": "Front Right Side brake Rechar change."
     },
     {
-      "sr": 9,
+      "sr_no": 9,
       "mech": null,
-      "bus_no": "TAM 28",
+      "bus_no": "TAM28",
       "work_done": "All wheel brake set."
     },
     {
-      "sr": 10,
+      "sr_no": 10,
       "mech": null,
-      "bus_no": "TAM 12",
+      "bus_no": "TAM12",
       "work_done": "all wheel brake set"
     },
     {
-      "sr": 11,
+      "sr_no": 11,
       "mech": null,
-      "bus_no": "TAM 06",
+      "bus_no": "TAM06",
       "work_done": "head light bulb change 01 pc."
     },
     {
-      "sr": 12,
+      "sr_no": 12,
       "mech": null,
-      "bus_no": "MPM 44",
-      "work_done": "front pressure sensor change 01 pc."
+      "bus_no": "MPM44",
+      "work_done": "front pressure Sensor change 01 pc."
     },
     {
-      "sr": 13,
+      "sr_no": 13,
       "mech": null,
-      "bus_no": "TAM 43",
-      "work_done": "Combination switch change 01 pce."
+      "bus_no": "TAM43",
+      "work_done": "Combination Switch change 01 pce."
     },
     {
-      "sr": 14,
+      "sr_no": 14,
       "mech": null,
-      "bus_no": "TAM 12",
+      "bus_no": "TAM12",
       "work_done": "head light wiring Repair"
     },
     {
-      "sr": 15,
+      "sr_no": 15,
       "mech": null,
-      "bus_no": "TAM 13",
+      "bus_no": "TAM13",
       "work_done": "horn button change 01 pce."
     },
     {
-      "sr": 16,
+      "sr_no": 16,
       "mech": null,
-      "bus_no": "TAM 23",
-      "work_done": "turbo coolant pipe changed"
+      "bus_no": "TAM23",
+      "work_done": "turbo Coolant pipe changed"
     }
   ]
 }

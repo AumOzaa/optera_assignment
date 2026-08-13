@@ -3,22 +3,20 @@ Classification: invoice
 Extraction:
 ```json
 {
-  "merchant_details": {
-    "name": "TIWARI AUTO PARTS",
-    "address": "C-6, Ishwar Park, Opp. Reliance Gate No. 1, Hazira Road, Surat - 394 510",
-    "contact_number": "87806 93146",
-    "business_type": "ALL TYPE OF SPARE PARTS SELLING & PLASTIC, TADPATRO SELLING"
-  },
   "invoice_details": {
-    "bill_no": "312",
+    "vendor_name": "TIWARI AUTO PARTS",
+    "vendor_address": "C-6, Ishwar Park, Opp. Reliance Gate No. 1, Hazira Road, Surat - 394 510",
+    "vendor_phone": "87806 93146",
+    "vendor_business_type": "ALL TYPE OF SPARE PARTS SELLING & PLASTIC, TADPATRO SELLING",
+    "bill_number": "312",
     "date": "08/07/2024",
-    "customer_name": "D.T.C",
-    "vehicle_no": "GJ16AV 9065",
+    "customer_name": "D T C",
+    "vehicle_number": "GJ 16 AV 9065",
     "payment_method": null
   },
-  "items": [
+  "line_items": [
     {
-      "no": "1",
+      "item_number": "1",
       "description": "DEF TATA",
       "rate": null,
       "amount": 1750
@@ -29,7 +27,7 @@ Extraction:
     "currency": "Rupees"
   },
   "signatures": {
-    "merchant_signature": true,
+    "vendor_signature": "Present",
     "customer_signature": null
   }
 }

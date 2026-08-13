@@ -4,7 +4,7 @@ Extraction:
 ```json
 {
   "instrument_cluster": {
-    "fuel_consumption": {
+    "fuel_efficiency": {
       "value": 0.0,
       "unit": "km/L"
     },
@@ -13,16 +13,12 @@ Extraction:
       "unit": "km"
     },
     "fuel_level": {
-      "indicator": "gauge",
       "status": "low",
-      "labels": {
-        "empty": "E",
-        "full": "F"
-      }
+      "indicator_position": "near E"
     },
     "adblue_level": {
-      "indicator": "gauge",
-      "status": "low"
+      "status": "low",
+      "indicator_position": "near E"
     }
   }
 }

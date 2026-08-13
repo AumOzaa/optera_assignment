@@ -3,64 +3,63 @@ Classification: invoice
 Extraction:
 ```json
 {
-  "instrument_cluster": {
-    "labels": {
-      "part_number": "002754162620020E1604200725007755",
-      "description": "ERGO PACK INSTRUMENT CLUSTER"
+  "instrument_cluster_label": {
+    "serial_number": "002754162620020E1604200725007755",
+    "description": "ERGO PACK INSTRUMENT CLUSTER"
+  },
+  "gauges": {
+    "tachometer": {
+      "unit": "rpm x 100",
+      "current_value": 0
     },
-    "gauges": {
-      "tachometer": {
-        "unit": "rpm x 100",
-        "current_value": 0
-      },
-      "speedometer": {
-        "unit": "km/h",
-        "current_value": 0
-      },
-      "temperature": {
-        "label": "TEMP",
-        "current_value": "Cold (C)"
-      },
-      "fuel": {
-        "label": "FUEL",
-        "current_value": "Approximately 1/4"
-      }
+    "speedometer": {
+      "unit": "km/h",
+      "current_value": 0
     },
-    "digital_display": {
-      "odometer": {
-        "value": 31617.6,
-        "unit": "km"
-      },
-      "trip_a": {
-        "value": 130.8,
-        "unit": "km"
-      },
-      "average_fuel_economy": {
-        "label": "AFE",
-        "value": 4.7,
-        "unit": "km/l"
-      },
-      "voltage": {
-        "value": 26,
-        "unit": "V"
-      },
-      "time": "07:38 PM",
-      "gear_position": "N",
-      "def_level": "Half",
-      "indicators": {
-        "transmission_range": [
-          "P",
-          "R",
-          "N",
-          "D",
-          "S"
-        ],
-        "status_lights": {
-          "oil_pressure_warning": true,
-          "battery_warning": true
-        }
-      }
+    "temperature": {
+      "label": "TEMP",
+      "status": "Cold/Low"
+    },
+    "fuel": {
+      "label": "FUEL",
+      "level": "Approximately 1/4"
     }
+  },
+  "digital_display": {
+    "odometer": {
+      "value": 31617.6,
+      "unit": "km"
+    },
+    "trip_a": {
+      "value": 130.8,
+      "unit": "km"
+    },
+    "average_fuel_economy": {
+      "label": "AFE",
+      "value": 4.7,
+      "unit": "km/l"
+    },
+    "voltage": {
+      "value": 26,
+      "unit": "V"
+    },
+    "time": "07:38 PM",
+    "gear_position": "N",
+    "def_level": {
+      "label": "DEF",
+      "status": "Full"
+    },
+    "indicators": {
+      "bar_levels": {
+        "bar1": "Low",
+        "bar2": "Low"
+      },
+      "light_status": "On"
+    }
+  },
+  "warning_lights": {
+    "oil_pressure_warning": "Active",
+    "battery_charge_warning": "Active"
   }
 }
 ```

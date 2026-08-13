@@ -4,54 +4,54 @@ Extraction:
 ```json
 {
   "document_title": "KARANGPUR WORK REPORT",
-  "date": "10/6/26",
-  "table_data": [
+  "date": "10/6/22",
+  "work_log": [
     {
-      "sr": "TCN-2",
-      "work": "1/2/25-26-1.1-2.5-2.7-2.8-2.9-2.10",
+      "sr": "TKN-2",
+      "work": "117/112-25- कन्स. 4 पंप स. अोखिर",
       "mech": null,
       "material": null
     },
     {
-      "sr": "TCN 87",
-      "work": "11 work 8-20-22-33-44-55-66-77-88",
-      "mech": "S. Girish Chand",
-      "material": null
-    },
-    {
-      "sr": "TCN- P1",
-      "work": "10-10-11-12-13-14-15",
-      "mech": "S. Anil",
-      "material": null
-    },
-    {
-      "sr": "TCN P1",
-      "work": "14 work layout 500 x 500",
-      "mech": "S. Anil",
-      "material": null
-    },
-    {
-      "sr": "TCN P4",
-      "work": "S. Girish Chand",
-      "mech": "Pavan Kumar",
-      "material": null
-    },
-    {
-      "sr": "TCN 31",
-      "work": "S. S. R. work balance work",
-      "mech": "S. Pavan Kumar",
-      "material": null
-    },
-    {
-      "sr": "TCN 13",
-      "work": "S. S. R. balance",
+      "sr": "TKN-03",
+      "work": "इलायमेंट",
       "mech": null,
       "material": null
     },
     {
-      "sr": "TCN 81",
-      "work": "80 work 60.5-140-160",
-      "mech": "S. Anil S. Anil",
+      "sr": "TKN-07",
+      "work": "11 वर्क के वास्तव कुनार-2",
+      "mech": "मेटर चेक सपट",
+      "material": null
+    },
+    {
+      "sr": "TKN-11",
+      "work": "10 पंप स. अोखिर / 14 पंप अोखिर 500 के. अोखिर",
+      "mech": null,
+      "material": null
+    },
+    {
+      "sr": "TKN-14",
+      "work": "मेटर चेक सपट पाथ कुनार",
+      "mech": null,
+      "material": null
+    },
+    {
+      "sr": "TKN-31",
+      "work": "इ. स.न. अो पंप चेक कम बैक पाथय व",
+      "mech": null,
+      "material": null
+    },
+    {
+      "sr": "TKN-33",
+      "work": "बोरिंग अोखिर",
+      "mech": null,
+      "material": null
+    },
+    {
+      "sr": "TKN-81",
+      "work": "88 पंप 6405- ननला-न",
+      "mech": "अुनिड स. अोखिर",
       "material": null
     }
   ]

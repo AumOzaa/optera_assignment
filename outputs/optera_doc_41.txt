@@ -8,27 +8,17 @@ Extraction:
   "transaction_details": {
     "total_amount": 3199.76,
     "currency": "Rs.",
-    "volume": 43.24,
-    "volume_unit": "Litres",
+    "quantity": 43.24,
+    "unit_of_measurement": "Litres",
     "unit_price": 74.00,
     "unit_price_currency": "Rs./Litre",
     "urea_concentration_percentage": 32.50
   },
-  "hardware_details": {
-    "components": [
-      "Digital display",
-      "Numeric keypad",
-      "Payment/Card slot"
-    ],
-    "labels": [
-      "TATA Genuine Parts",
-      "Connecting Aspirations"
-    ]
-  },
+  "certification": "TATA Genuine Parts",
   "metadata": {
     "photo_credit": "Amit Singh Rathore",
-    "timestamp": "13 July 2026 at 12:12",
-    "device": "OnePlus"
+    "device": "OnePlus",
+    "timestamp": "13 July 2026 at 12:12"
   }
 }
 ```

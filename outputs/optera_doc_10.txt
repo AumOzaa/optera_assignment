@@ -5,9 +5,9 @@ Extraction:
 {
   "document_type": "WORK REPORT",
   "location": "Paldi",
-  "date": "13-06-2026",
   "report_number": "62",
-  "work_entries": [
+  "date": "13-06-2026",
+  "work_logs": [
     {
       "sr": "01",
       "mech": null,
@@ -36,13 +36,13 @@ Extraction:
       "sr": "05",
       "mech": null,
       "bus_no": "TCM54",
-      "work_done": "Turbo Coolant hose change, odpiece benzo bolt with wiser, All Coolant hose lines are check"
+      "work_done": "Turbo Coolant hose change, od pc benz bolt with wiser, All Coolant hose lines are check"
     },
     {
       "sr": "06",
       "mech": null,
       "bus_no": "TCM60",
-      "work_done": "hand brake work Complete"
+      "work_done": "hand brake work complete"
     },
     {
       "sr": "07",
@@ -75,6 +75,6 @@ Extraction:
       "work_done": "Grip handle change 15 pcs"
     }
   ],
-  "page": "1"
+  "page_number": "1"
 }
 ```

@@ -24,19 +24,19 @@ Extraction:
       "sr": "03",
       "mech": null,
       "bus_no": "MAM43",
-      "work_done": "brake pedal Valve change old fit"
+      "work_done": "brake pedal valve change old fit"
     },
     {
       "sr": "04",
       "mech": null,
       "bus_no": "MPC 31",
-      "work_done": "All Coolant hose Liner check and clean, Rediator clean"
+      "work_done": "All Coolant hose liner check and clean, Radiator clean"
     },
     {
       "sr": "05",
       "mech": null,
       "bus_no": "TAM32",
-      "work_done": "brake Rectar kit change 01 pce"
+      "work_done": "brake Rechar kit change 01 pce"
     },
     {
       "sr": "06",
@@ -48,7 +48,7 @@ Extraction:
       "sr": "07",
       "mech": null,
       "bus_no": "TAM23",
-      "work_done": "Rear Left Side wheel Service, brake Liner change"
+      "work_done": "Rear Left Side wheel Service, brake liner change"
     },
     {
       "sr": "08",
@@ -59,7 +59,7 @@ Extraction:
     {
       "sr": "09",
       "mech": null,
-      "bus_no": "TAM47",
+      "bus_no": "TCM47",
       "work_done": "02 pce battery New fit"
     }
   ]

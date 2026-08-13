@@ -11,14 +11,14 @@ Extraction:
       "98246 50125",
       "8980284066"
     ],
-    "gst_tin": "24BOMPM8191K1ZA",
+    "gst_tin_no": "24BOMPM8191K1ZA",
     "bank_details": {
       "account_name": "UMA-CO-OPERATIVE LTD.",
       "account_number": "323004101001053",
       "ifsc": "YESBOUMA004"
     },
-    "payment_options": {
-      "g_pay_number": "8980284066"
+    "payment_methods": {
+      "g_pay_no": "8980284066"
     }
   },
   "invoice_details": {
@@ -35,14 +35,14 @@ Extraction:
     {
       "sr_no": 1,
       "description": "Driver Seat Driver Back",
-      "qty": "2 Pc",
+      "qty": "2 pc",
       "rate": null,
       "amount": 700
     },
     {
       "sr_no": 2,
       "description": "Conductor Seat Conductor Back",
-      "qty": "2 Pc",
+      "qty": "2 pc",
       "rate": null,
       "amount": 700
     }

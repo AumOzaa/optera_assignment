@@ -5,126 +5,132 @@ Extraction:
 {
   "document_type": "WORK REPORT",
   "date": "15/6/2024",
-  "work_entries": [
+  "work_logs": [
     {
-      "sr_no": 1,
+      "sr": 1,
       "bus_no": "42",
       "mech": "Naresh",
-      "work_done": "merce gear transfer"
+      "work_done": "mence gear transfer"
     },
     {
-      "sr_no": 2,
+      "sr": 2,
       "bus_no": "28",
       "mech": "Asay",
-      "work_done": "Nagerwal Mandir gear transfer"
+      "work_done": "Nagerwal Mandla gear transfer"
     },
     {
-      "sr_no": 3,
+      "sr": 3,
       "bus_no": "11",
       "mech": "Om Prakash",
       "work_done": "Hardison"
     },
     {
-      "sr_no": 4,
+      "sr": 4,
       "bus_no": "14",
       "mech": "Ratipg",
-      "work_done": "Sawiknaran"
+      "work_done": "Sawxminangen"
     },
     {
-      "sr_no": null,
+      "sr": null,
       "bus_no": "9",
       "mech": null,
-      "work_done": "Manihangar gear cable change. 15700"
+      "work_done": "Manihangar gear Cable change. 15700"
     },
     {
-      "sr_no": null,
+      "sr": null,
       "bus_no": "12",
       "mech": null,
       "work_done": "Brek Setting"
     },
     {
-      "sr_no": null,
+      "sr": null,
       "bus_no": "45",
       "mech": null,
       "work_done": "Coolant change 15 Liter"
     },
     {
-      "sr_no": null,
+      "sr": null,
       "bus_no": "56",
       "mech": null,
       "work_done": "Clutch booster chek Pending"
     },
     {
-      "sr_no": null,
+      "sr": null,
       "bus_no": "34",
       "mech": null,
-      "work_done": "Turbo change inter cooler Saaf kiya"
+      "work_done": "Turbo change inter Coolar Saaf kiya"
     },
     {
-      "sr_no": 5,
+      "sr": 5,
       "bus_no": "45",
-      "mech": "Girdhari / Tinjidar",
-      "work_done": "Flywed Sencer, gear sencer Saaf kiya. Rear door Washing chek ok"
+      "mech": "Girdhari",
+      "work_done": "Flywed Sencer, gear Sencer Saaf kiya"
     },
     {
-      "sr_no": null,
+      "sr": null,
+      "bus_no": null,
+      "mech": "Tinjinder",
+      "work_done": "Rear door Washing chek ok"
+    },
+    {
+      "sr": null,
       "bus_no": "58",
       "mech": null,
       "work_done": "Dust bord Meter Fitting kiya"
     },
     {
-      "sr_no": null,
+      "sr": null,
       "bus_no": "11",
       "mech": null,
       "work_done": "Hardison fanbelt Light kiya"
     },
     {
-      "sr_no": null,
+      "sr": null,
       "bus_no": "18",
       "mech": null,
-      "work_done": "B.R.T.S door Air Lekage Band kiya"
+      "work_done": "R.T.S door Air Lekage. Band kiya"
     },
     {
-      "sr_no": null,
+      "sr": null,
       "bus_no": "42",
       "mech": null,
-      "work_done": "Mamochar Rosta Sc layen"
+      "work_done": "Momo Char Rosta Sc. layar"
     },
     {
-      "sr_no": null,
+      "sr": null,
       "bus_no": "22",
       "mech": null,
       "work_done": "Wiker motor new fitting"
     },
     {
-      "sr_no": null,
+      "sr": null,
       "bus_no": "15",
       "mech": null,
-      "work_done": "Door chek ok"
+      "work_done": "Door chek OK"
     },
     {
-      "sr_no": null,
+      "sr": null,
       "bus_no": "12",
       "mech": null,
       "work_done": "Rear door Setting"
     },
     {
-      "sr_no": null,
+      "sr": null,
       "bus_no": "7",
       "mech": null,
-      "work_done": "Rear door Air Lekage Close"
+      "work_done": "Rear door Air Lekage close"
     },
     {
-      "sr_no": null,
+      "sr": null,
       "bus_no": "34",
       "mech": null,
-      "work_done": "Head Light Bulb 2, Side Light Bulb 2, 1 Side Light Holder, MAC-47 ka horn dala Front Wiring Fitting"
+      "work_done": "Head Light Bulb 2, Side Light Bulb 2, 1 Side Light Holder, MAC-47 ka horen dalen, Front Wiring Fitting"
     }
   ],
   "additional_notes": [
     {
-      "section": "PATR Tinjidar",
-      "bus_nos": [
+      "category": "PATA Tinjinder",
+      "bus_numbers": [
         "14",
         "15",
         "6",
@@ -135,14 +141,11 @@ Extraction:
         "57",
         "10"
       ],
-      "work": "Air check"
+      "status": "Air check"
     },
     {
-      "section": "Other",
-      "bus_nos": [
-        "55"
-      ],
-      "work": null
+      "bus_no": "55",
+      "work_done": null
     }
   ]
 }

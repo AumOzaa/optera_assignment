@@ -3,130 +3,108 @@ Classification: invoice
 Extraction:
 ```json
 {
-  "document_date": "26/6/26",
-  "location": "Lala Kula / Bijapur",
-  "entries": [
+  "document_date": "20/6/26",
+  "location": "Lala Kunda, Bijnor",
+  "records": [
     {
       "id": "TBM-7",
-      "description": "छाते के अंदर स्थित पोल, ओला ६",
-      "details": null
+      "description": "खाले में स्थित पोल",
+      "value": "0.04 m"
     },
     {
       "id": "TBM-8.9",
-      "description": "खाई के करीब",
-      "details": null
+      "description": "बारी ऊपर",
+      "value": null
     },
     {
-      "id": "TBM-9",
-      "description": "एक सेंटिना करीब किया",
-      "details": null
+      "id": "TBM-9.2",
+      "description": "बंक की संदूकिया",
+      "value": null
     },
     {
-      "id": "TBM-11",
-      "description": "सेंटिना के ऊपर डाला 7509m",
-      "details": {
-        "measurement": "7509m"
-      }
+      "id": "TBM-9.4",
+      "description": "सेटिंग के ऊपर",
+      "value": "7509 m"
     },
     {
-      "id": "TBM-14",
-      "description": "मेन रोड पर सेंटिना डाला",
-      "details": null
-    },
-    {
-      "id": "TBM-18",
-      "description": "रास्ते पर मोड और किनारा",
-      "details": null
-    },
-    {
-      "id": "TBM-21",
-      "description": "खाई पास सेंटिना डाला",
-      "details": null
-    },
-    {
-      "id": "TBM-34",
-      "description": "पीछे पर करीब किया",
-      "details": null
-    },
-    {
-      "id": "TBM-37",
-      "description": "खाई अंग्रेजी सेंटिना पौधा लगाया",
-      "details": null
-    },
-    {
-      "id": "TBM-16",
-      "description": "वा ततली सेंटिना अंग्रेजी द्वारा डाला",
-      "details": null
-    },
-    {
-      "id": "TBM-18",
-      "description": "रास्ते पर अंग्रेजी पासपूनि डाला",
-      "details": null
-    },
-    {
-      "id": "TBM-7",
-      "description": "खाई सागायर वृक्ष पास पौधा लगाया",
-      "details": null
-    },
-    {
-      "id": "TBM-10",
-      "description": "खाई और झाड़ पास का प्लास्टिक द्वारा किया",
-      "details": null
+      "id": "TBM-11.6",
+      "description": "मेट मोड पर से संदूक ऊपर",
+      "value": null
     },
     {
       "id": "TBM-12",
-      "description": "TBM-38 सेंटिना की दूरी",
-      "details": null
+      "description": "घर की दीवार और खंभा",
+      "value": null
+    },
+    {
+      "id": "TBM-8.5",
+      "description": "बारी सावल संदूक ऊपर",
+      "value": null
+    },
+    {
+      "id": "TBM-34",
+      "description": "पुल के ऊपर खंभे ऊपर",
+      "value": null
+    },
+    {
+      "id": "TBM-13",
+      "description": "पुल खंभे सावल संदूक ऊपर",
+      "value": null
+    },
+    {
+      "id": "TBM-16",
+      "description": "घर की संदूक संदूक ऊपर द्वारा",
+      "value": "4.59 m"
+    },
+    {
+      "id": "TBM-7",
+      "description": "दालम सावलन ऊपर",
+      "value": null
+    },
+    {
+      "id": "TBM-2",
+      "description": "लंग और सावल ऊपर",
+      "value": null
+    },
+    {
+      "id": "TBM-6.1",
+      "description": "सेट की दीवार पर",
+      "value": null
     },
     {
       "id": "TBM-38",
-      "description": "खाई के पास सेंटिना की दूरी",
-      "details": null
-    },
-    {
-      "id": "TBM-61",
-      "description": "खाई के पास सेंटिना की दूरी",
-      "details": null
+      "description": "दालम खंभे के ऊपर",
+      "value": null
     },
     {
       "id": "TBM-45",
-      "description": "खाई का एक पेड़ पौधे की दूरी",
-      "details": null
+      "description": "खंभा के ऊपर",
+      "value": null
     },
     {
       "id": "TBM-10",
-      "description": "खाई पास पेड़ वृक्ष पास डाला",
-      "details": null
+      "description": "घर लागत दीवार ऊपर",
+      "value": null
     },
     {
-      "id": "TBM-Y2",
-      "description": "खाई पास पेड़ वृक्ष पास डाला",
-      "details": null
-    },
-    {
-      "id": "TBM-N61",
-      "description": "खाई का एक पेड़ पौधे की दूरी",
-      "details": null
+      "id": "TBM-9.2",
+      "description": "घर लागत दीवार ऊपर",
+      "value": null
     },
     {
       "id": "TBM-3",
-      "description": "खाई का एक पेड़ पौधे की दूरी",
-      "details": null
+      "description": "खंभे के ऊपर",
+      "value": null
     },
     {
       "id": "TBM-18",
-      "description": "रास्ते पर अंग्रेजी पौधा लगाया",
-      "details": null
+      "description": "खंभे के ऊपर",
+      "value": null
     }
   ],
   "additional_notes": {
-    "location_context": "Bijapur",
-    "recurring_terms": [
-      "TBM",
-      "सेंटिना (Sentina)",
-      "खाई (Ditch/Trench)",
-      "पौधा (Plant)"
-    ]
+    "bridge_island": "Gopal",
+    "mention_of_vecu": "TBM-9.2 notes mention VECU"
   }
 }
 ```

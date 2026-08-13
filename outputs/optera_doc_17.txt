@@ -5,149 +5,149 @@ Extraction:
 {
   "document_type": "VADAJ WORK REPORT",
   "date": "16/6/26",
-  "work_logs": [
+  "work_entries": [
     {
       "sr": "TCM35",
-      "work": "चुर्रा पालोन, कनवर्टर एवं वाल्व सर्विस किया और लील वाल्व बदला",
+      "work": "चुरो पेलन, कनवर्टर और सस्पेंशन चेक किया। और तेल डालकर चालू किया",
       "mech": "Pathak / Basant",
       "material": null
     },
     {
-      "sr": "TCM99",
-      "work": "TCM 95 को वेल्ड रिपेयर किया",
+      "sr": "TCM95",
+      "work": "TCM-95 की ब्रेक रिपेयर किया",
       "mech": "Pathak / Basant",
       "material": null
     },
     {
       "sr": "TCM39",
-      "work": "पसमाय के तेल टंक का पाइप बदला 1 1/2 इंच",
-      "mech": "Kamlesh / Khushhal / Gyanu",
-      "material": "1 1/2 इंच पाइप"
+      "work": "पसादे के बेल्ट का काम किया पाइप चेंज किया 1/2 इंच और आयपर",
+      "mech": "Kamlesh / Khushalb / Gyanu",
+      "material": "1/2 inch"
     },
     {
       "sr": "TCM47",
-      "work": "हार्डन रोल एवं रबर पैडिंग डाला",
-      "mech": "Kamlesh / Khushhal / Gyanu",
+      "work": "साइड गार्ड और रियर बम्पर पेंटिंग डाला",
+      "mech": "Kamlesh / Khushalb / Gyanu",
       "material": null
     },
     {
       "sr": "TCM43",
-      "work": "होई ऑइल पाइप बदला - 20 mm",
-      "mech": "Kamlesh / Khushhal / Gyanu",
-      "material": "20 mm पाइप"
+      "work": "सेकंड इंजन नोजल चेंज किया। अलाइनमेंट चेक किया। पानी डाला और चेक किया गाड़ी टेकन मार कर ले गया",
+      "mech": "Kamlesh / Khushalb / Gyanu",
+      "material": null
     },
     {
       "sr": "TCM28",
-      "work": "कनवेयर बेल्ट का वेल्डिंग कार्य किया गया",
-      "mech": "Kamlesh / Khushhal / Gyanu",
+      "work": "ब्रेक लीकेज चेक किया और रिपेयर कर दिया",
+      "mech": "Kamlesh / Khushalb / Gyanu",
       "material": null
     },
     {
       "sr": "TCM20",
-      "work": "500g की ऑयल",
-      "mech": "Ali Bhai / Ruknu",
+      "work": "5002 की ऑयल",
+      "mech": "Ali Bhai / Ruhiya",
       "material": null
     },
     {
       "sr": "TCM27",
-      "work": "500g की ऑयल बदला एवं ग्रीसिंग किया",
-      "mech": "Ali Bhai / Ruknu",
+      "work": "5009 की ऑयल और 2008 की सर्विसिंग चेक किया",
+      "mech": "Ali Bhai / Ruhiya",
       "material": null
     },
     {
       "sr": "TCM25",
-      "work": "हैंडल वेल्डिंग कार्य",
-      "mech": "Ali Bhai / Ruknu",
+      "work": "अपर बेल्ट चेंज किया",
+      "mech": "Ali Bhai / Ruhiya",
       "material": null
     },
     {
       "sr": "TCM31",
-      "work": "बेल्ट व चेन बदला एवं ऑयल भरा",
-      "mech": "Ali Bhai / Ruknu",
+      "work": "बेल्ट S- बेल्ट चेंज किया और आयपर",
+      "mech": "Ali Bhai / Ruhiya",
       "material": null
     },
     {
-      "sr": "TCM 50",
-      "work": "ऊपर का कपड़ा बदला गया",
-      "mech": "R. Kailash / B. Pochhan",
+      "sr": "TCM50",
+      "work": "ऊपर का pedi काम किया",
+      "mech": "R.Kailash / B. Pracham",
       "material": null
     },
     {
-      "sr": "MAC 1",
-      "work": "बेल्ट बदला एवं सर्विसिंग किया",
-      "mech": "R. Kailash / B. Pochhan",
-      "material": null
-    },
-    {
-      "sr": "TCM 33",
-      "work": "ऊपर का कपड़ा बदला",
-      "mech": "R. Kailash / B. Pochhan",
-      "material": null
-    },
-    {
-      "sr": "TCM 2",
-      "work": "ऊपर का कपड़ा बदला",
-      "mech": "R. Kailash / B. Pochhan",
+      "sr": "MAC1",
+      "work": "पंप काम किया और फिल्टर चेंज किया",
+      "mech": "R.Kailash / B. Pracham",
       "material": null
     },
     {
       "sr": "TCM35",
-      "work": "अलाइनमेंट किया एवं सर्विस किया",
+      "work": "ऊपर का लीविंग किया",
+      "mech": "R.Kailash / B. Pracham",
+      "material": null
+    },
+    {
+      "sr": "TCM2",
+      "work": "ऊपर गियर बॉक्स काम किया",
+      "mech": "R.Kailash / B. Pracham",
+      "material": null
+    },
+    {
+      "sr": "TCM35",
+      "work": "अल्टरनेटर काम किया और रिपेयर किया",
       "mech": "Ali / Sadana",
       "material": null
     },
     {
-      "sr": "TCM 43",
-      "work": "मोटर का वेल्डिंग कार्य",
-      "mech": "Electrician (Hitesh, Nilesh)",
+      "sr": "TCM43",
+      "work": "अल्टरनेटर फिट किया",
+      "mech": "Electrician / Hitesh, Nilesh",
       "material": null
     },
     {
-      "sr": "TCM 6",
-      "work": "मोटर बदला एवं वायरिंग किया",
-      "mech": "Electrician (Hitesh, Nilesh)",
+      "sr": "TCM6",
+      "work": "ऑयल चेंज, फिल्टर चेंज और लिंकिंग चेक किया",
+      "mech": "Electrician / Hitesh, Nilesh",
       "material": null
     },
     {
-      "sr": "TCM 22",
-      "work": "पैनल का काम किया",
-      "mech": "Electrician (Hitesh, Nilesh)",
+      "sr": "TCM22",
+      "work": "अल्टरनेटर चेक किया",
+      "mech": "Electrician / Hitesh, Nilesh",
       "material": null
     },
     {
-      "sr": "TCM 50",
-      "work": "वायरिंग का काम किया",
-      "mech": "Electrician (Hitesh, Nilesh)",
+      "sr": "TCM59",
+      "work": "इंजन स्टार्ट किया",
+      "mech": "Electrician / Hitesh, Nilesh",
       "material": null
     },
     {
-      "sr": "TCM 17",
-      "work": "Main Pickup check plug plus wiring check done",
-      "mech": "Electrician (Hitesh, Nilesh)",
+      "sr": "TCM17",
+      "work": "Non pickup check plug plus wiring check and ok",
+      "mech": "Electrician / Hitesh, Nilesh",
       "material": null
     },
     {
-      "sr": "TCM 7",
-      "work": "Main Pickup check plus wiring check done",
-      "mech": "Electrician (Hitesh, Nilesh)",
+      "sr": "TCM7",
+      "work": "Non pickup check plug plus wiring and ok",
+      "mech": "Electrician / Hitesh, Nilesh",
       "material": null
     },
     {
-      "sr": "TCM 20",
-      "work": "Wiring check done",
-      "mech": "Electrician (Hitesh, Nilesh)",
+      "sr": "TCM20",
+      "work": "Checking wiring minimal",
+      "mech": "Electrician / Hitesh, Nilesh",
       "material": null
     },
     {
-      "sr": "TCM 50",
-      "work": "अलाइनमेंट का काम किया",
-      "mech": "Electrician (Hitesh, Nilesh)",
+      "sr": "TCM50",
+      "work": "अल्टरनेटर फिट किया",
+      "mech": "Electrician / Hitesh, Nilesh",
       "material": null
     },
     {
-      "sr": "TCM 51",
-      "work": "अलाइनमेंट का काम किया",
-      "mech": "Electrician (Hitesh, Nilesh)",
+      "sr": "TCM51",
+      "work": "अल्टरनेटर फिट किया",
+      "mech": "Electrician / Hitesh, Nilesh",
       "material": null
     }
   ]

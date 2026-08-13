@@ -3,43 +3,43 @@ Classification: invoice
 Extraction:
 ```json
 {
-  "document_info": {
+  "document_metadata": {
     "title": "WORK REPORT",
-    "date": "19-06-2026",
     "location": "Paldi",
+    "date": "19-06-2026",
     "page": 1,
-    "report_id": "(01)"
+    "report_number": "(01)"
   },
-  "work_logs": [
+  "work_entries": [
     {
       "sr_no": "01",
       "mech": null,
       "bus_no": "TAM17",
-      "work_done": "Rear Left Side axle packing change, oil pck anabnd tube"
+      "work_done": "Rear Left Side axle packing change, oil pck and bend oil tube"
     },
     {
       "sr_no": "02",
       "mech": null,
       "bus_no": "MAM44",
-      "work_done": "Water pump change, fan belt change, anabnd oil pcs"
+      "work_done": "Water pump change, fan belt change, and bend oil pcr"
     },
     {
       "sr_no": "03",
       "mech": "*",
       "bus_no": "TAM48",
-      "work_done": "Reverce Gear Cable change"
+      "work_done": "Reverse Gear Cable change"
     },
     {
       "sr_no": "04",
       "mech": "5",
       "bus_no": "MAM21",
-      "work_done": "benzo liner oil pce, Relay Valve change with mpm48"
+      "work_done": "benzo liner oil pcr, Relay Valve change with MPM48"
     },
     {
       "sr_no": "05",
       "mech": null,
       "bus_no": "TAM24",
-      "work_done": "All wheel brake set"
+      "work_done": "All wheel brake Set"
     },
     {
       "sr_no": "06",
@@ -51,7 +51,7 @@ Extraction:
       "sr_no": "07",
       "mech": null,
       "bus_no": "TAM27",
-      "work_done": "Rear Left Side wheel Service, old bearing fit 32210"
+      "work_done": "Rear Left Side wheel Service, old bearing Fit 322102"
     },
     {
       "sr_no": "08",
@@ -63,7 +63,7 @@ Extraction:
       "sr_no": "09",
       "mech": null,
       "bus_no": "TAM23",
-      "work_done": "Accuml. Steering oil topup"
+      "work_done": "Accum l. Steering oil topup"
     }
   ]
 }

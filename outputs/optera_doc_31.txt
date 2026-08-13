@@ -4,13 +4,13 @@ Extraction:
 ```json
 {
   "invoice_details": {
-    "vendor": {
+    "seller": {
       "name": "M K MOTORS",
       "address": "R.S. NO. 46, PLOT NO.2, DURGA INDUSTRIAL ESTATE, VILLAGE SANKARDA, Padmala B O-391350 GUJARAT",
-      "phone_number": "9978982325",
+      "phone": "9978982325",
       "email": "mkservicedms.baroda@gmail.com",
-      "gstin": "24AAMOFM2723Q1ZT",
-      "pan": "AAOMF2723Q",
+      "gstin": "24AOMF2723Q1ZT",
+      "pan": "AOMF02723Q",
       "cin": null,
       "authorized_dealer": "MAHINDRA & MAHINDRA LTD.(TRUCK AND BUS DIVISION)"
     },
@@ -23,20 +23,17 @@ Extraction:
       "payment_mode": "CREDIT"
     },
     "customer_details": {
-      "customer_code": "CUS029786",
+      "customer_code": "CUS0297896",
       "customer_name": "DASHMESH TRANSPORT COMPANY",
       "gstin": "24ABNPR5802P1Z2",
-      "bill_to": "OPP CARGO MOTORS LTD OPP CARGO MOTORS LTDRANOLI RANOLI VADODARA GUJARAT 391350",
-      "ship_to": "OPP CARGO MOTORS LTD OPP CARGO MOTORS LTDRANOLI RANOLI VADODARA GUJARAT 391350",
+      "bill_to": "OPP CARGO MOTORS LTD OPP CARGO MOTORS LTD RANOLI VADODARA GUJARAT 391350",
+      "ship_to": "OPP CARGO MOTORS LTD OPP CARGO MOTORS LTD RANOLI VADODARA GUJARAT 391350",
       "place_of_supply": "GUJARAT",
       "state_code": "24",
       "phone_no": "8160269376",
       "pan_no": null
     },
-    "shipment_details": {
-      "state": "GUJARAT",
-      "state_code": "24",
-      "sale_type": "WITHIN STATE",
+    "vehicle_details": {
       "vehicle_reg_no": "GJ16AU6145",
       "chassis_no": null
     },
@@ -50,9 +47,9 @@ Extraction:
         "invoiced_qty": 1.000,
         "unit_price": 544.92,
         "discount": 0.00,
-        "unit_price_after_discount": 544.92,
-        "net_taxable_amount": 544.92,
-        "kfc_amount": null,
+        "unit_price_after_dis": 544.92,
+        "net_taxable_amt": 544.92,
+        "k_fces": 0.00,
         "cgst_percentage": 9.00,
         "cgst_amount": 49.04,
         "sgst_utgst_percentage": 9.00,
@@ -62,17 +59,17 @@ Extraction:
     ],
     "totals": {
       "sub_total": 544.92,
-      "total_cgst": 49.04,
-      "total_sgst_utgst": 49.04,
+      "cgst_total": 49.04,
+      "sgst_utgst_total": 49.04,
       "part_kfcess_amt": 0.60,
       "part_cgst_9_pct_amt": 49.64,
       "part_sgst_utgst_9_pct_amt": 49.64,
       "total_discount_given": 0.00,
       "other_charges": 0,
-      "other_charges_gst_18_pct": 0,
+      "other_charges_gst_tax_18_pct": 0,
       "transportation_charges": 0,
-      "transportation_charges_cgst_9_pct": 0,
-      "transportation_charges_sgst_utgst_9_pct": 0,
+      "transportation_charges_cgst_tax_9_pct": 0,
+      "transportation_charges_sgst_utgst_tax_9_pct": 0,
       "tcs": 0.00,
       "round_off": 0.00,
       "total_amount_payable": 643,

@@ -3,42 +3,55 @@ Classification: invoice
 Extraction:
 ```json
 {
-  "report_header": {
-    "report_name": "SARANGPUR WORK REPORT",
-    "date": "14/6/26"
-  },
-  "work_logs": [
+  "document_title": "SARANGPUR WORK REPORT",
+  "date": "14/6/26",
+  "work_entries": [
     {
       "sr": "1",
-      "work": {
-        "personnel": "Kamlesh / Suman",
-        "description": "1100 V conveyor automatic-automatic balance bucket conveyor service part replacement"
-      },
+      "worker": "Kamlesh / Suman",
+      "work_description": "TATA 2 - 4002 कंचवा आंतरिक बनावट सुधार सर्विस पूरा कर लिया",
       "mech": null,
       "material": null
     },
     {
       "sr": "2",
-      "work": {
-        "description": "Pipe fitting and diameter check 2 180 mm"
-      },
+      "worker": "Kamlesh / Suman",
+      "work_description": "TATA 2 - पाइप पाइप आउट मीटर चेंज 2 पीस 180mm",
       "mech": null,
       "material": null
     },
     {
       "sr": "3",
-      "work": {
-        "personnel": "Pathak / Basant",
-        "description": "Pump motor connection and alignment work done. All parts checked. Conveyor belt tensioning and alignment checked. Cleaning done."
-      },
+      "worker": "Pathak / Basant",
+      "work_description": "P- पंप और मोटर का इंस्पेक्शन किया सभी पुर्जा अलग अलग किये",
       "mech": null,
       "material": null
     },
     {
       "sr": "4",
-      "work": {
-        "description": "General report updated. Daily report updated."
-      },
+      "worker": "Pathak / Basant",
+      "work_description": "इलेकट्रिकल पाना नहींया डीनिकीन नग उपलब्ध",
+      "mech": null,
+      "material": null
+    },
+    {
+      "sr": "5",
+      "worker": "Pathak / Basant",
+      "work_description": "अमली बनी",
+      "mech": null,
+      "material": null
+    },
+    {
+      "sr": "6",
+      "worker": "Pathak / Basant",
+      "work_description": "जगरल का रिपेयर वाली",
+      "mech": null,
+      "material": null
+    },
+    {
+      "sr": "7",
+      "worker": "Pathak / Basant",
+      "work_description": "बोली का रिपेयर वाली",
       "mech": null,
       "material": null
     }

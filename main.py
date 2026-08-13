@@ -2,7 +2,7 @@ from pathlib import Path
 
 import ollama
 from PIL import Image, ImageFile
-
+import json
 
 IMAGE_DIR = Path("images")
 OUTPUT_DIR = Path("outputs")
@@ -10,6 +10,24 @@ NORMALIZED_DIR = Path("normalized")
 
 ImageFile.LOAD_TRUNCATED_IMAGES = True
 
+def log_usage(
+    image_name: str,
+    model: str,
+    response
+):
+    record = {
+        "image": image_name,
+        "model": model,
+        "input_tokens": response.prompt_eval_count,
+        "output_tokens": response.eval_count,
+        "total_tokens": (
+            response.prompt_eval_count +
+            response.eval_count
+        )
+    }
+
+    with open("usage.jsonl", "a", encoding="utf-8") as f:
+        f.write(json.dumps(record) + "\n")
 
 def normalize_image(image_path: Path) -> Path:
     """
@@ -67,7 +85,17 @@ Do not return anything other than one of the two labels.
             }
         ],
     )
+    input_tokens = response.prompt_eval_count
+    output_tokens = response.eval_count
+    log_usage(
+        image_path.name,
+        "gemma4:e4b",
+        response
+    )
 
+    print("Input tokens:", response.prompt_eval_count)
+    print("Output tokens:", response.eval_count)
+    print("Total tokens:", response.prompt_eval_count + response.eval_count)
     return response["message"]["content"].strip()
 
 
@@ -99,6 +127,14 @@ Rules:
             }
         ],
     )
+    log_usage(
+        image_path.name,
+        "gemma4:31b-cloud",
+        response
+    )
+    print("Input tokens:", response.prompt_eval_count)
+    print("Output tokens:", response.eval_count)
+    print("Total tokens:", response.prompt_eval_count + response.eval_count)
 
     return response["message"]["content"].strip()
 

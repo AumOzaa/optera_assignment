@@ -5,178 +5,163 @@ Extraction:
 {
   "document_type": "VADAJ WORK REPORT",
   "date": "7/6/26",
-  "report_entries": [
+  "work_logs": [
     {
-      "worker": "Kamlesh / Pathak",
+      "personnel": "Kamlesh / Pathak",
       "tasks": [
         {
-          "asset_id": "TCM 28, 35, 39, 90",
-          "work_description": "साफ-सफाई किया और चेक किया और काम चालू किया",
-          "mech": null,
-          "material": null
+          "equipment_id": "TCM 28, 35, 39, 90",
+          "description": "साफ-सफाई किया और चेक कर लिया",
+          "status": "Completed"
         },
         {
-          "asset_id": "TCM 28",
-          "work_description": "अन्दर वाला सेंटर पिन साफ किया और चेक किया और फिट किया",
-          "mech": null,
-          "material": null
+          "equipment_id": "TCM 28",
+          "description": "तेल डाला और चेक किया",
+          "status": "Completed"
         },
         {
-          "asset_id": "TCM 30",
-          "work_description": "चेक किया अन्दर वाला सेंटर पिन",
-          "mech": null,
-          "material": null
+          "equipment_id": "TCM 30",
+          "description": "तेल डाला और चेक किया",
+          "status": "Completed"
         },
         {
-          "asset_id": "TCM 35",
-          "work_description": "अन्दर वाला सेंटर पिन साफ किया और चेक किया और फिट किया",
-          "mech": null,
-          "material": null
+          "equipment_id": "TCM 35",
+          "description": "तेल डाला और चेक किया",
+          "status": "Completed"
         },
         {
-          "asset_id": "TCM 39",
-          "work_description": "साफ चेक किया और चेक किया और फिट किया और फिट किया और फिट किया",
-          "mech": null,
-          "material": null
+          "equipment_id": "TCM 39",
+          "description": "तेल डाला और चेक किया और हाइड्रोलिक पाइप फिटिंग किया",
+          "status": "Completed"
         },
         {
-          "asset_id": "R. TOM 22",
-          "work_description": "इलेक्ट्रिक पैनल की फिटिंग किया और चेक किया और फिट किया",
-          "mech": null,
-          "material": null
+          "equipment_id": "R. TOM 22",
+          "description": "इलेक्ट्रिक स्टार्टर फिट किया और चेक किया",
+          "status": "Completed"
         },
         {
-          "asset_id": "TOM 2",
-          "work_description": "अन्दर वाला पिन साफ किया",
-          "mech": null,
-          "material": null
+          "equipment_id": "TOM 2",
+          "description": "आवाज चेक की",
+          "status": "Completed"
         },
         {
-          "asset_id": "TOM 12",
-          "work_description": "चेक किया और फिट किया",
-          "mech": null,
-          "material": null
+          "equipment_id": "TOM 12",
+          "description": "चेक किया और काम चालू किया",
+          "status": "Completed"
         },
         {
-          "asset_id": "MAC 1",
-          "work_description": "साफ किया और फिट किया और चालू किया",
-          "mech": "TOM 17",
-          "material": null
+          "equipment_id": "MAC 1",
+          "description": "चेक किया और काम चालू किया",
+          "status": "Completed"
+        },
+        {
+          "equipment_id": "TOM 17",
+          "description": "चेक किया",
+          "status": "Completed"
         }
       ]
     },
     {
-      "section": "Body 0 - अहमदाबाद/ लगनबहा",
+      "category": "Body / साइडलास्ट / लगबाली",
       "tasks": [
         {
-          "asset_id": "TOM 21",
-          "work_description": "साफ किया और चेक किया और फिट किया और फिट किया",
-          "mech": null,
-          "material": null
+          "equipment_id": "TOM 21",
+          "description": "साफ किया और चेक किया",
+          "status": null
         },
         {
-          "asset_id": "TOM 36",
-          "work_description": "पडकन साफ किया और फिट किया",
-          "mech": null,
-          "material": null
+          "equipment_id": "TOM 36",
+          "description": "पार्कर तेल डाला",
+          "status": null
         },
         {
-          "asset_id": "TOM 65",
-          "work_description": "पडकन साफ किया और फिट किया",
-          "mech": null,
-          "material": null
+          "equipment_id": "TOM 65",
+          "description": "पार्कर तेल डाला",
+          "status": null
         },
         {
-          "asset_id": "TOM 3",
-          "work_description": "साफ किया और फिट किया 5/2 इंच",
-          "mech": null,
-          "material": null
+          "equipment_id": "TOM 3",
+          "description": "तेल डाला 5/2 इंच",
+          "status": null
         },
         {
-          "asset_id": "TOM 34",
-          "work_description": "साफ किया और फिट किया 5/2 इंच",
-          "mech": null,
-          "material": null
+          "equipment_id": "TOM 34",
+          "description": "तेल डाला 5/2 इंच",
+          "status": null
         },
         {
-          "asset_id": "TOM 4",
-          "work_description": "साफ किया और फिट किया 5/2 इंच",
-          "mech": null,
-          "material": null
+          "equipment_id": "TOM 4",
+          "description": "तेल डाला 5/2 इंच",
+          "status": null
         },
         {
-          "asset_id": "TOM 35",
-          "work_description": "फिटिंग किया और फिट किया 5/2 इंच",
-          "mech": null,
-          "material": null
+          "equipment_id": "TOM 35",
+          "description": "तेल डाला 5/2 इंच",
+          "status": null
         }
       ]
     },
     {
-      "worker": "Hitesh / Nilesh",
+      "personnel": "Hitesh / Nilesh",
       "tasks": [
         {
-          "asset_id": "TOM 4",
-          "work_description": "कि बेटी केबल के TOM 10 में डाला",
-          "mech": null,
-          "material": null
+          "equipment_id": "TOM 4",
+          "description": "बेल्ट चेंज किया TOM 10 में डाला",
+          "status": "Completed"
         },
         {
-          "asset_id": "TOM 6",
-          "work_description": "काम चालू किया, चेक किया",
-          "mech": null,
-          "material": null
+          "equipment_id": "TOM 6",
+          "description": "तेल डाला और चालू किया",
+          "status": "Completed"
         },
         {
-          "asset_id": "TOM 4",
-          "work_description": "का ECU केबल को TOM 6 में डाला",
-          "mech": null,
-          "material": null
+          "equipment_id": "TOM 4",
+          "description": "ECU चेक किया TOM 6 में डाला",
+          "status": "Completed"
         },
         {
-          "asset_id": "TOM 20",
-          "work_description": "चेक किया और फिट किया",
-          "mech": null,
-          "material": null
+          "equipment_id": "TOM 20",
+          "description": "तेल डाला",
+          "status": "Completed"
         },
         {
-          "asset_id": "TOM 52",
-          "work_description": "चेक किया और फिट किया",
-          "mech": null,
-          "material": null
+          "equipment_id": "TOM 52",
+          "description": "स्टार्टर फिट किया और तेल डाला",
+          "status": "Completed"
         },
         {
-          "asset_id": "TOM 11, 10, 16",
-          "work_description": "चेक किया और फिट किया और चालू किया",
-          "mech": null,
-          "material": null
+          "equipment_id": "TOM 11, 10, 16",
+          "description": "तेल डाला और चालू किया",
+          "status": "Completed"
         },
         {
-          "asset_id": "TOM 8",
-          "work_description": "ROM, ब्लैक नया डाला और फिट किया",
-          "mech": null,
-          "material": null
+          "equipment_id": "TOM 8",
+          "description": "ROM तेल डाला और चालू किया",
+          "status": "Completed"
         },
         {
-          "asset_id": "TOM 27",
-          "work_description": "ROM ब्लैक नया डाला",
-          "mech": null,
-          "material": null
+          "equipment_id": "TOM 27",
+          "description": "ROM तेल डाला",
+          "status": "Completed"
         },
         {
-          "asset_id": "TOM 6",
-          "work_description": "हॉर्न नया डाला",
-          "mech": null,
-          "material": null
+          "equipment_id": "TOM 6",
+          "description": "तेल डाला",
+          "status": "Completed"
         },
         {
-          "asset_id": "TOM 10",
-          "work_description": "हॉर्न नया डाला",
-          "mech": null,
-          "material": null
+          "equipment_id": "TOM 10",
+          "description": "तेल डाला",
+          "status": "Completed"
         }
       ]
     }
-  ]
+  ],
+  "columns": {
+    "SR": null,
+    "WORK": "Extracted",
+    "MECH": null,
+    "MATERIAL": null
+  }
 }
 ```

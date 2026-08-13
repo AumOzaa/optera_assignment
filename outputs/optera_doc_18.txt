@@ -6,7 +6,7 @@ Extraction:
   "document_type": "WORK REPORT",
   "date": "15-06-2023",
   "page": 1,
-  "work_entries": [
+  "report_details": [
     {
       "br": "01",
       "mech": null,
@@ -21,7 +21,7 @@ Extraction:
     },
     {
       "br": "03",
-      "mech": "snowflake_symbol",
+      "mech": "✳",
       "bus_no": "MPM45",
       "work_done": "02 pc battery change. ADC5121A119572 - Powerzone AEA6217A11960 - Powerzone"
     },
@@ -29,17 +29,17 @@ Extraction:
       "br": "04",
       "mech": "G",
       "bus_no": "TAM26",
-      "work_done": "Driver Cabin fan plot Anail"
+      "work_done": "Driver Cabin fan plot Anil"
     },
     {
       "br": "05",
       "mech": null,
       "bus_no": "MPM39",
-      "work_done": "front oxygen temp sensor shocket fitted"
+      "work_done": "front oxygen temp. sensor socket fitted"
     },
     {
       "br": "06",
-      "mech": "snowflake_symbol",
+      "mech": "✳",
       "bus_no": "MPM42",
       "work_done": "Rear left brake light bulb change 01 pc"
     },
@@ -51,7 +51,7 @@ Extraction:
     },
     {
       "br": "08",
-      "mech": "V",
+      "mech": "Z",
       "bus_no": "TAM26",
       "work_done": "Cell, alternator battery check"
     },
@@ -59,7 +59,7 @@ Extraction:
       "br": "09",
       "mech": null,
       "bus_no": "MPM22",
-      "work_done": "temprature sensor changed"
+      "work_done": "temperature sensor changed"
     }
   ]
 }
