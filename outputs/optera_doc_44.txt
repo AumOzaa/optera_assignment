@@ -1,0 +1,57 @@
+Classification: invoice
+
+Extraction:
+```json
+{
+  "instrument_cluster": {
+    "speedometer": {
+      "unit": "km/h",
+      "current_value": null,
+      "v_min": "25 km/h",
+      "v_max": "125 km/h"
+    },
+    "tachometer": {
+      "unit": "rpm x 100",
+      "current_value": null
+    },
+    "digital_display": {
+      "gear_indicator": "N",
+      "trip_meter": {
+        "value": 8356.3,
+        "unit": "km"
+      },
+      "odometer": {
+        "value": 459794.3,
+        "unit": "km"
+      },
+      "coolant_temperature": {
+        "value": 83,
+        "unit": "°C"
+      },
+      "time": "13:33",
+      "status_indicators": [
+        "MR"
+      ]
+    },
+    "fuel_gauge": {
+      "level": "approximately 1/4",
+      "unit": "fraction"
+    },
+    "warning_lights": {
+      "active": [
+        "STOP"
+      ],
+      "inactive": [
+        "Parking brake",
+        "Oil pressure",
+        "Battery/Charging"
+      ]
+    }
+  },
+  "metadata": {
+    "device": "vivo Y20A 2021",
+    "user": "kamal ahmad",
+    "timestamp": "Jul 19, 2026, 15:55"
+  }
+}
+```

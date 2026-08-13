@@ -1,0 +1,80 @@
+Classification: invoice
+
+Extraction:
+```json
+{
+  "document_type": "WORK REPORT",
+  "location": "Paldi",
+  "date": "13-06-2026",
+  "report_number": "62",
+  "work_entries": [
+    {
+      "sr": "01",
+      "mech": null,
+      "bus_no": "TAM23",
+      "work_done": "axle packing change Rear Left Side"
+    },
+    {
+      "sr": "02",
+      "mech": null,
+      "bus_no": "MAM38",
+      "work_done": "All Wheel brake set"
+    },
+    {
+      "sr": "03",
+      "mech": null,
+      "bus_no": "TCM47",
+      "work_done": "steering pipe steering Cone to steering pump pipe change"
+    },
+    {
+      "sr": "04",
+      "mech": null,
+      "bus_no": "TAM2",
+      "work_done": "All wheel brake Set"
+    },
+    {
+      "sr": "05",
+      "mech": null,
+      "bus_no": "TCM54",
+      "work_done": "Turbo Coolant hose change, odpiece benzo bolt with wiser, All Coolant hose lines are check"
+    },
+    {
+      "sr": "06",
+      "mech": null,
+      "bus_no": "TCM60",
+      "work_done": "hand brake work Complete"
+    },
+    {
+      "sr": "07",
+      "mech": null,
+      "bus_no": "MAM15",
+      "work_done": "All Wheel brake set"
+    },
+    {
+      "sr": "08",
+      "mech": null,
+      "bus_no": "TCM52",
+      "work_done": "Rediator change, turbo Coolant hose change"
+    },
+    {
+      "sr": "09",
+      "mech": null,
+      "bus_no": "TAM25",
+      "work_done": "engine oil topup 0.5ltr"
+    },
+    {
+      "sr": "10",
+      "mech": null,
+      "bus_no": "TCM60",
+      "work_done": "Grip handle change 20 pcs"
+    },
+    {
+      "sr": "11",
+      "mech": null,
+      "bus_no": "MAM15",
+      "work_done": "Grip handle change 15 pcs"
+    }
+  ],
+  "page": "1"
+}
+```

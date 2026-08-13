@@ -1,0 +1,161 @@
+Classification: invoice
+
+Extraction:
+```json
+{
+  "document_title": "SARANGPUR WORK REPORT",
+  "date": "19/6/",
+  "department": "MECH",
+  "work_log": [
+    {
+      "sr": "TAM 34",
+      "work": "आगरा पाइप बदलना ओइलांन फिट किया"
+    },
+    {
+      "sr": "TAM 35",
+      "work": "आगरा पाइप का ओइलांन फिटमेंट किया"
+    },
+    {
+      "sr": "TAM 46",
+      "work": "पाइप का बदलना ओइलांन फिटमेंट"
+    },
+    {
+      "sr": "TAM 6",
+      "work": "लेबिका पाइप बदलना ओइलांन फिट किया"
+    },
+    {
+      "sr": "TAM 8",
+      "work": "लेबिका पाइप बदलना ओइलांन फिट किया"
+    },
+    {
+      "sr": "TCM 21",
+      "work": "आगरा पाइप बदलना ओइलांन फिट करना और फिट चेक किया"
+    },
+    {
+      "sr": "TAM 38",
+      "work": "वि.लो. ओइलांन 2 जगह फिट किया"
+    },
+    {
+      "sr": "TCM 20",
+      "work": "पाइप के बदलना का काम किया"
+    },
+    {
+      "sr": "TCM 28",
+      "work": "आगरा पाइप बदलना ओइलांन फिटमेंट करके फिट किया"
+    },
+    {
+      "sr": "TCM 50",
+      "work": "ओइलांन का सफाई एवं ओइलांन साफ किया और फिटिंग चेक किया"
+    },
+    {
+      "sr": "TAM 15",
+      "work": "और फिटिंग चेक किया"
+    },
+    {
+      "sr": "TAM 12",
+      "work": "बदला ओइलांन 2009 फिट किया"
+    },
+    {
+      "sr": "TAM 35",
+      "work": "ओइलांन के पाइप फिट किया"
+    },
+    {
+      "sr": "TAM 51",
+      "work": "SR 88-205 फिट"
+    },
+    {
+      "sr": "TAM 25, 29",
+      "work": "बदला ओइलांन फिट"
+    },
+    {
+      "sr": "MAN 1",
+      "work": "बदला फिट"
+    }
+  ],
+  "additional_notes": {
+    "general_remarks": "जनरल TAM 14, 15, 16, 22, 34. कार्यावली जनरल चेकिंग किया",
+    "specific_checks": [
+      {
+        "sr": "TAM 22",
+        "remark": "बदला ओइलांन फिट किया"
+      },
+      {
+        "sr": "TAM 34",
+        "remark": "ओइलांन फिटमेंट और फिट किया"
+      },
+      {
+        "sr": "TAM 14",
+        "remark": "गंदा ओइलांन साफ किया"
+      },
+      {
+        "sr": "TAM 16",
+        "remark": "आगरा पाइप बदलना ओइलांन नया लगाया"
+      }
+    ],
+    "general_instruction": "सभी गाड़ी में हर ओइलांन लाइनन फिटमेंट चेक किया गया"
+  },
+  "station_report": [
+    {
+      "sr": "TAM 15",
+      "detail_1": "तेल 132 Ltr",
+      "detail_2": "Check ok",
+      "detail_3": "साफिंग Check ok"
+    },
+    {
+      "sr": "TAM 21",
+      "detail_1": "तेल 132 Ltr",
+      "detail_2": "गाडी Check ok",
+      "detail_3": null
+    },
+    {
+      "sr": "TCM 2",
+      "detail_1": "तेल 132 Ltr",
+      "detail_2": "चैक किया ok",
+      "detail_3": null
+    },
+    {
+      "sr": "TAM 61",
+      "detail_1": "तेल 132 Ltr",
+      "detail_2": "चैक किया ok",
+      "detail_3": null
+    },
+    {
+      "sr": "TAM 13",
+      "detail_1": "तेल 132 Ltr",
+      "detail_2": "साफ किया",
+      "detail_3": "नया लगाया"
+    },
+    {
+      "sr": "MAN 10",
+      "detail_1": "Not Pickup",
+      "detail_2": "Check ok",
+      "detail_3": null
+    },
+    {
+      "sr": "TAM 30",
+      "detail_1": "Sluice",
+      "detail_2": "साफ किया",
+      "detail_3": "साफ की"
+    },
+    {
+      "sr": "TCM 2",
+      "detail_1": "तेल 132 Ltr",
+      "detail_2": "Sluice साफ किया",
+      "detail_3": null
+    },
+    {
+      "sr": "TAM 46",
+      "detail_1": "तेल 132 Ltr",
+      "detail_2": "Sluice साफ किया",
+      "detail_3": null
+    },
+    {
+      "sr": "TAM 35",
+      "detail_1": "तेल 132 Ltr",
+      "detail_2": "Sluice साफ किया",
+      "detail_3": null
+    }
+  ],
+  "signature": "H. Bhan. Udhav"
+}
+```

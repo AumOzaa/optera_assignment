@@ -1,0 +1,160 @@
+Classification: invoice
+
+Extraction:
+```json
+{
+  "document_info": {
+    "company": "Mexco",
+    "report_type": "WORK REPORT",
+    "date": "7/6",
+    "year": 2026,
+    "page": 1
+  },
+  "work_logs": [
+    {
+      "sr": 1,
+      "bus_no": "44",
+      "mech": "Dayanand",
+      "work_done": "Agla peche Tyre change kija"
+    },
+    {
+      "sr": null,
+      "bus_no": "52",
+      "mech": "Indrajeet",
+      "work_done": "Tyer Punsher kija"
+    },
+    {
+      "sr": null,
+      "bus_no": "6",
+      "mech": null,
+      "work_done": "Driver Side peche Punsher kija"
+    },
+    {
+      "sr": null,
+      "bus_no": "15",
+      "mech": null,
+      "work_done": "Rear Left Side Punsher kija"
+    },
+    {
+      "sr": null,
+      "bus_no": "3",
+      "mech": null,
+      "work_done": "50, 51, 20, 13, 23, 14, 17, Home Checking"
+    },
+    {
+      "sr": null,
+      "bus_no": "26",
+      "mech": "Sandeep",
+      "work_done": "Four lined ka liner dala, 2 liter engine oil"
+    },
+    {
+      "sr": null,
+      "bus_no": "20",
+      "mech": "Naresh",
+      "work_done": "Clutch setting"
+    },
+    {
+      "sr": null,
+      "bus_no": "50",
+      "mech": "Ajay",
+      "work_done": "Rear left side liner dala"
+    },
+    {
+      "sr": null,
+      "bus_no": "11",
+      "mech": null,
+      "work_done": "200g shiming oil top up"
+    },
+    {
+      "sr": null,
+      "bus_no": "37",
+      "mech": null,
+      "work_done": "Brek setting"
+    },
+    {
+      "sr": null,
+      "bus_no": "3",
+      "mech": null,
+      "work_done": "Four lined ka Brak setting"
+    },
+    {
+      "sr": null,
+      "bus_no": "25",
+      "mech": null,
+      "work_done": "Radiator change kija"
+    },
+    {
+      "sr": null,
+      "bus_no": "42",
+      "mech": null,
+      "work_done": "Soni ke chal gat trasfar"
+    },
+    {
+      "sr": null,
+      "bus_no": "49",
+      "mech": null,
+      "work_done": "Hira wali gat trasfar"
+    },
+    {
+      "sr": null,
+      "bus_no": "35",
+      "mech": null,
+      "work_done": "Depo gat trasfar"
+    },
+    {
+      "sr": null,
+      "bus_no": "3, 4",
+      "mech": null,
+      "work_done": "(Oil filter, 4 Plug, 11 Silver oil) x 2 Service"
+    },
+    {
+      "sr": 5,
+      "bus_no": "51",
+      "mech": "Girdhari lul",
+      "work_done": "Battery change kija MAC-15 ka 1 Hour setting"
+    },
+    {
+      "sr": 6,
+      "bus_no": "19",
+      "mech": "Joginder lul",
+      "work_done": "Two Radiator new fitting"
+    },
+    {
+      "sr": null,
+      "bus_no": "11",
+      "mech": null,
+      "work_done": "Air lekage chek kija"
+    },
+    {
+      "sr": null,
+      "bus_no": "3",
+      "mech": null,
+      "work_done": "Rear door Air lekage cheks"
+    },
+    {
+      "sr": 7,
+      "bus_no": "17",
+      "mech": "KALAM",
+      "work_done": "Ac check Blower motor fault Pending"
+    },
+    {
+      "sr": null,
+      "bus_no": "1",
+      "mech": null,
+      "work_done": "Ac check ok"
+    },
+    {
+      "sr": null,
+      "bus_no": "5",
+      "mech": null,
+      "work_done": "Ac check"
+    },
+    {
+      "sr": null,
+      "bus_no": "50",
+      "mech": null,
+      "work_done": "Ac check Condenser fan Problem Pending"
+    }
+  ]
+}
+```

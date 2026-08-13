@@ -1,0 +1,132 @@
+Classification: invoice
+
+Extraction:
+```json
+{
+  "document_date": "26/6/26",
+  "location": "Lala Kula / Bijapur",
+  "entries": [
+    {
+      "id": "TBM-7",
+      "description": "छाते के अंदर स्थित पोल, ओला ६",
+      "details": null
+    },
+    {
+      "id": "TBM-8.9",
+      "description": "खाई के करीब",
+      "details": null
+    },
+    {
+      "id": "TBM-9",
+      "description": "एक सेंटिना करीब किया",
+      "details": null
+    },
+    {
+      "id": "TBM-11",
+      "description": "सेंटिना के ऊपर डाला 7509m",
+      "details": {
+        "measurement": "7509m"
+      }
+    },
+    {
+      "id": "TBM-14",
+      "description": "मेन रोड पर सेंटिना डाला",
+      "details": null
+    },
+    {
+      "id": "TBM-18",
+      "description": "रास्ते पर मोड और किनारा",
+      "details": null
+    },
+    {
+      "id": "TBM-21",
+      "description": "खाई पास सेंटिना डाला",
+      "details": null
+    },
+    {
+      "id": "TBM-34",
+      "description": "पीछे पर करीब किया",
+      "details": null
+    },
+    {
+      "id": "TBM-37",
+      "description": "खाई अंग्रेजी सेंटिना पौधा लगाया",
+      "details": null
+    },
+    {
+      "id": "TBM-16",
+      "description": "वा ततली सेंटिना अंग्रेजी द्वारा डाला",
+      "details": null
+    },
+    {
+      "id": "TBM-18",
+      "description": "रास्ते पर अंग्रेजी पासपूनि डाला",
+      "details": null
+    },
+    {
+      "id": "TBM-7",
+      "description": "खाई सागायर वृक्ष पास पौधा लगाया",
+      "details": null
+    },
+    {
+      "id": "TBM-10",
+      "description": "खाई और झाड़ पास का प्लास्टिक द्वारा किया",
+      "details": null
+    },
+    {
+      "id": "TBM-12",
+      "description": "TBM-38 सेंटिना की दूरी",
+      "details": null
+    },
+    {
+      "id": "TBM-38",
+      "description": "खाई के पास सेंटिना की दूरी",
+      "details": null
+    },
+    {
+      "id": "TBM-61",
+      "description": "खाई के पास सेंटिना की दूरी",
+      "details": null
+    },
+    {
+      "id": "TBM-45",
+      "description": "खाई का एक पेड़ पौधे की दूरी",
+      "details": null
+    },
+    {
+      "id": "TBM-10",
+      "description": "खाई पास पेड़ वृक्ष पास डाला",
+      "details": null
+    },
+    {
+      "id": "TBM-Y2",
+      "description": "खाई पास पेड़ वृक्ष पास डाला",
+      "details": null
+    },
+    {
+      "id": "TBM-N61",
+      "description": "खाई का एक पेड़ पौधे की दूरी",
+      "details": null
+    },
+    {
+      "id": "TBM-3",
+      "description": "खाई का एक पेड़ पौधे की दूरी",
+      "details": null
+    },
+    {
+      "id": "TBM-18",
+      "description": "रास्ते पर अंग्रेजी पौधा लगाया",
+      "details": null
+    }
+  ],
+  "additional_notes": {
+    "location_context": "Bijapur",
+    "recurring_terms": [
+      "TBM",
+      "सेंटिना (Sentina)",
+      "खाई (Ditch/Trench)",
+      "पौधा (Plant)"
+    ]
+  }
+}
+```

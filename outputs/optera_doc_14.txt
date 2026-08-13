@@ -1,0 +1,73 @@
+Classification: invoice
+
+Extraction:
+```json
+{
+  "document_type": "WORK REPORT",
+  "date": "14/06/2024",
+  "location": "Paldi",
+  "report_details": [
+    {
+      "sr": null,
+      "mech": null,
+      "bus_no": "TCM-06",
+      "work_done": "ब्रेक सेटिंग किया"
+    },
+    {
+      "sr": null,
+      "mech": null,
+      "bus_no": "TCM-EX",
+      "work_done": "नया काबला फिट मोटर बैटरी set"
+    },
+    {
+      "sr": null,
+      "mech": null,
+      "bus_no": "MAM43",
+      "work_done": "olper battery was faulty"
+    },
+    {
+      "sr": null,
+      "mech": null,
+      "bus_no": "TCM42",
+      "work_done": "cell, alternator, battery was checked"
+    },
+    {
+      "sr": null,
+      "mech": null,
+      "bus_no": "MAM19",
+      "work_done": "driver Cabin fan was faulty"
+    },
+    {
+      "sr": null,
+      "mech": null,
+      "bus_no": "MAM21",
+      "work_done": "drive Cabin fan wiring Repair"
+    },
+    {
+      "sr": null,
+      "mech": null,
+      "bus_no": "TAM26",
+      "work_done": "olper spark plug change, olper head light bulb change"
+    },
+    {
+      "sr": null,
+      "mech": null,
+      "bus_no": "TAM24",
+      "work_done": "throttle body change with"
+    },
+    {
+      "sr": null,
+      "mech": null,
+      "bus_no": "MAM18",
+      "work_done": "starter motor Repair, olper starter Solenoid change"
+    },
+    {
+      "sr": null,
+      "mech": null,
+      "bus_no": "TAM12",
+      "work_done": "fan whiskers wiring Repair, olper shocket new"
+    }
+  ],
+  "page": 1
+}
+```

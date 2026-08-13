@@ -1,0 +1,54 @@
+Classification: invoice
+
+Extraction:
+```json
+{
+  "document_type": "Cash Memo",
+  "business_details": {
+    "business_name": "Sajid Tyre Service",
+    "services_offered": "ALL TYPES OF TYRE PUNCTURE, LANGOT, FILTER & SERVICES",
+    "address": "U.P.Dhaba, Nr. Nayara Petrolpump, Bhensali, Ta: Vaga, Dist .: Bharuch."
+  },
+  "invoice_details": {
+    "invoice_number": "196",
+    "date": "07/07/2023",
+    "vehicle_number": "GJ 06 AV 2305",
+    "customer_name": null
+  },
+  "line_items": [
+    {
+      "item_number": 1,
+      "particulars": "Puncture Fitting",
+      "quantity": 1,
+      "amount": 150,
+      "currency": "Rs."
+    },
+    {
+      "item_number": 3,
+      "particulars": "Machine Fitting",
+      "quantity": 1,
+      "amount": 50,
+      "currency": "Rs."
+    },
+    {
+      "item_number": 6,
+      "particulars": "Omni Patch 7-6 No-2",
+      "quantity": null,
+      "amount": 1400,
+      "currency": "Rs."
+    },
+    {
+      "item_number": 13,
+      "particulars": "Air Check",
+      "quantity": null,
+      "amount": null,
+      "currency": "Rs."
+    }
+  ],
+  "totals": {
+    "total_amount": 1600,
+    "currency": "Rs."
+  },
+  "signature_present": true
+}
+```

@@ -1,0 +1,47 @@
+Classification: invoice
+
+Extraction:
+```json
+{
+  "report_header": {
+    "report_name": "SARANGPUR WORK REPORT",
+    "date": "14/6/26"
+  },
+  "work_logs": [
+    {
+      "sr": "1",
+      "work": {
+        "personnel": "Kamlesh / Suman",
+        "description": "1100 V conveyor automatic-automatic balance bucket conveyor service part replacement"
+      },
+      "mech": null,
+      "material": null
+    },
+    {
+      "sr": "2",
+      "work": {
+        "description": "Pipe fitting and diameter check 2 180 mm"
+      },
+      "mech": null,
+      "material": null
+    },
+    {
+      "sr": "3",
+      "work": {
+        "personnel": "Pathak / Basant",
+        "description": "Pump motor connection and alignment work done. All parts checked. Conveyor belt tensioning and alignment checked. Cleaning done."
+      },
+      "mech": null,
+      "material": null
+    },
+    {
+      "sr": "4",
+      "work": {
+        "description": "General report updated. Daily report updated."
+      },
+      "mech": null,
+      "material": null
+    }
+  ]
+}
+```

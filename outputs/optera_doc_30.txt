@@ -1,0 +1,195 @@
+Classification: invoice
+
+Extraction:
+```json
+{
+  "invoice_details": {
+    "document_type": "CASH MEMO / Tax Invoice",
+    "company_name": "SHIV SHAKTI MOTORS",
+    "address": "OPP. RELIANCE GATE NO. 1 NR. T.K.PATEL PETROLE SERVICE STATION HAZIRA ROAD MORA SURAT - 394516",
+    "contact": {
+      "mobile": [
+        "9427808435",
+        "8867862709"
+      ],
+      "email": "shivshaktimotors395@gmail.com"
+    },
+    "gstin": "24AKWPS P9470L1Z1",
+    "state": "Gujarat - 24",
+    "msme_no": "UDYAM-GJ-22-0243315",
+    "invoice_no": "GSTT/3402",
+    "invoice_date": "20/07/2026",
+    "challan_no": null,
+    "e_way_bill_no": null,
+    "l_r_no": null,
+    "vehicle_no": "GJ05ALH4001"
+  },
+  "billing_details": {
+    "customer_name": "DASHMESH TRANSPORT COMPANY (D.T.C)",
+    "address": "OPP GIDC RANDOLI NEAR CARGO MOTOR DORAHATRO VADODARA",
+    "state": "Gujarat - 24",
+    "gstin": "24BNRPS80BP21Z2",
+    "mobile_no": null
+  },
+  "line_items": [
+    {
+      "sr_no": 1,
+      "description": "885418025259 SET OF 2 FILTER",
+      "hsn_sac_code": null,
+      "qty": 1.0,
+      "unit": "SET",
+      "rate": 677.97,
+      "taxable_value": 677.97,
+      "gst_rate": "18%",
+      "gst_amount": 122.04,
+      "total_amount": 800.01
+    },
+    {
+      "sr_no": 2,
+      "description": "LST101, FUEL STRAINER GLASS(L)",
+      "hsn_sac_code": "84219000",
+      "qty": 1.0,
+      "unit": "Pcs",
+      "rate": 677.97,
+      "taxable_value": 677.97,
+      "gst_rate": "18%",
+      "gst_amount": 122.04,
+      "total_amount": 800.01
+    },
+    {
+      "sr_no": 3,
+      "description": "HODGE CLIP STEEL, HD",
+      "hsn_sac_code": "84219000",
+      "qty": 1.0,
+      "unit": "Pcs",
+      "rate": 127.12,
+      "taxable_value": 127.12,
+      "gst_rate": "18%",
+      "gst_amount": 22.88,
+      "total_amount": 150.00
+    },
+    {
+      "sr_no": 4,
+      "description": "COTTER PIN 3.0X1.5 LOTH",
+      "hsn_sac_code": "7300",
+      "qty": 2.0,
+      "unit": "Pcs",
+      "rate": 27.12,
+      "taxable_value": 54.24,
+      "gst_rate": "18%",
+      "gst_amount": 9.76,
+      "total_amount": 64.00
+    },
+    {
+      "sr_no": 5,
+      "description": "SIDE MIRROR GLASS LEFT NC TC",
+      "hsn_sac_code": "83101020",
+      "qty": 1.0,
+      "unit": "Pcs",
+      "rate": 20.00,
+      "taxable_value": 20.00,
+      "gst_rate": "18%",
+      "gst_amount": 3.60,
+      "total_amount": 23.60
+    },
+    {
+      "sr_no": 6,
+      "description": "SIDE MIRROR TURBO BIG RETO71",
+      "hsn_sac_code": "7009",
+      "qty": 1.0,
+      "unit": "Pcs",
+      "rate": 165.28,
+      "taxable_value": 165.28,
+      "gst_rate": "18%",
+      "gst_amount": 29.74,
+      "total_amount": 195.02
+    },
+    {
+      "sr_no": 7,
+      "description": "REVERSE HORN 24V TUK TUK IOTA",
+      "hsn_sac_code": "7009",
+      "qty": 1.0,
+      "unit": "Pcs",
+      "rate": 144.07,
+      "taxable_value": 144.07,
+      "gst_rate": "18%",
+      "gst_amount": 25.94,
+      "total_amount": 170.01
+    },
+    {
+      "sr_no": 8,
+      "description": "DAMAK PATTI",
+      "hsn_sac_code": "8531",
+      "qty": 1.0,
+      "unit": "Pcs",
+      "rate": 194.92,
+      "taxable_value": 194.92,
+      "gst_rate": "18%",
+      "gst_amount": 35.08,
+      "total_amount": 230.00
+    },
+    {
+      "sr_no": 9,
+      "description": "BRAKE FUEL 250ML, TVS",
+      "hsn_sac_code": "8607",
+      "qty": 7.0,
+      "unit": "FOOT",
+      "rate": 33.90,
+      "taxable_value": 237.30,
+      "gst_rate": "18%",
+      "gst_amount": 42.72,
+      "total_amount": 280.02
+    },
+    {
+      "sr_no": null,
+      "description": null,
+      "hsn_sac_code": "2710",
+      "qty": 1.0,
+      "unit": "Pcs",
+      "rate": 75.28,
+      "taxable_value": 75.28,
+      "gst_rate": "18%",
+      "gst_amount": 13.74,
+      "total_amount": 90.02
+    }
+  ],
+  "totals": {
+    "sub_total_taxable": 1697.16,
+    "total_gst": 302.90,
+    "grand_total": 2000.06,
+    "round_off": -0.06,
+    "total_inr": 2000.00,
+    "amount_in_words": "Two Thousand Rupees Only"
+  },
+  "tax_breakdown": [
+    {
+      "gst_percent": "18.00",
+      "taxable_amt": 1677.16,
+      "cgst_amt": 150.95,
+      "sgst_amt": 150.95,
+      "igst_amt": null,
+      "total_amt": 1979.06
+    },
+    {
+      "gst_percent": "5.00",
+      "taxable_amt": 20.00,
+      "cgst_amt": 0.50,
+      "sgst_amt": 0.50,
+      "igst_amt": null,
+      "total_amt": 21.00
+    },
+    {
+      "total_taxable": 1697.16,
+      "total_cgst": 151.45,
+      "total_sgst": 151.45,
+      "total_igst": 0
+    }
+  ],
+  "banking_details": {
+    "bank": "KOTAK MAHINDRA BANK",
+    "branch": "HAZIRA, SURAT",
+    "account_no": "08742120001540",
+    "ifsc_code": "KKBK0000874"
+  }
+}
+```

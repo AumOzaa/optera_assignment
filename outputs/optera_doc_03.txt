@@ -1,0 +1,67 @@
+Classification: invoice
+
+Extraction:
+```json
+{
+  "document_type": "WORK REPORT",
+  "location": "Paldi",
+  "date": "08-06-2020",
+  "page": 1,
+  "work_entries": [
+    {
+      "sr": "01",
+      "mech": null,
+      "bus_no": "TAM17",
+      "work_done": "8mm Air pressure checkout change-, axle packing 01 pce"
+    },
+    {
+      "sr": "02",
+      "mech": null,
+      "bus_no": "TAM38",
+      "work_done": "All Wheel brake set"
+    },
+    {
+      "sr": "03",
+      "mech": null,
+      "bus_no": "MAM43",
+      "work_done": "brake pedal Valve change old fit"
+    },
+    {
+      "sr": "04",
+      "mech": null,
+      "bus_no": "MPC 31",
+      "work_done": "All Coolant hose Liner check and clean, Rediator clean"
+    },
+    {
+      "sr": "05",
+      "mech": null,
+      "bus_no": "TAM32",
+      "work_done": "brake Rectar kit change 01 pce"
+    },
+    {
+      "sr": "06",
+      "mech": null,
+      "bus_no": "TCMex1",
+      "work_done": "Air dry valve change 01 hand brake work complete"
+    },
+    {
+      "sr": "07",
+      "mech": null,
+      "bus_no": "TAM23",
+      "work_done": "Rear Left Side wheel Service, brake Liner change"
+    },
+    {
+      "sr": "08",
+      "mech": null,
+      "bus_no": "MAM21",
+      "work_done": "02 pce battery New fit"
+    },
+    {
+      "sr": "09",
+      "mech": null,
+      "bus_no": "TAM47",
+      "work_done": "02 pce battery New fit"
+    }
+  ]
+}
+```

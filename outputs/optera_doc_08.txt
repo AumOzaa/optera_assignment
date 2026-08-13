@@ -1,0 +1,73 @@
+Classification: invoice
+
+Extraction:
+```json
+{
+  "document_type": "WORK REPORT",
+  "location": "Paldi",
+  "date": "12-06-2026",
+  "work_logs": [
+    {
+      "sr_no": "01",
+      "mech": null,
+      "bus_no": "MAC31",
+      "work_done": "AC blower motor fit"
+    },
+    {
+      "sr_no": "02",
+      "mech": null,
+      "bus_no": "TAM25",
+      "work_done": "01 pcs battery was faulty"
+    },
+    {
+      "sr_no": "03",
+      "mech": null,
+      "bus_no": "TCM48",
+      "work_done": "02 pcs New spark plugs, 02 pcs New heat fit"
+    },
+    {
+      "sr_no": "04",
+      "mech": null,
+      "bus_no": "TAM23",
+      "work_done": "All spark plugs and ignition coils are checked"
+    },
+    {
+      "sr_no": "05",
+      "mech": null,
+      "bus_no": "MPM42",
+      "work_done": "head light bulb cap"
+    },
+    {
+      "sr_no": "06",
+      "mech": null,
+      "bus_no": "TCM52",
+      "work_done": "01 ignition coil change, 01 pcs heat and 01 pcs spark plug change"
+    },
+    {
+      "sr_no": "07",
+      "mech": null,
+      "bus_no": "MPM16",
+      "work_done": "01 pcs battery was faulty"
+    },
+    {
+      "sr_no": "08",
+      "mech": null,
+      "bus_no": "TCM47",
+      "work_done": "clutch cilining, Gear cilining, kit pump cilining"
+    },
+    {
+      "sr_no": "09",
+      "mech": null,
+      "bus_no": "TPM23",
+      "work_done": "08 no hose clip 01 pcs"
+    },
+    {
+      "sr_no": "10",
+      "mech": null,
+      "bus_no": "TCM48",
+      "work_done": "Turbo coolant hose change, Radiator clean, all Coolant hose liner are clean"
+    }
+  ],
+  "page_number": 1
+}
+```

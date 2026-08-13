@@ -1,0 +1,149 @@
+Classification: invoice
+
+Extraction:
+```json
+{
+  "document_type": "WORK REPORT",
+  "date": "15/6/2024",
+  "work_entries": [
+    {
+      "sr_no": 1,
+      "bus_no": "42",
+      "mech": "Naresh",
+      "work_done": "merce gear transfer"
+    },
+    {
+      "sr_no": 2,
+      "bus_no": "28",
+      "mech": "Asay",
+      "work_done": "Nagerwal Mandir gear transfer"
+    },
+    {
+      "sr_no": 3,
+      "bus_no": "11",
+      "mech": "Om Prakash",
+      "work_done": "Hardison"
+    },
+    {
+      "sr_no": 4,
+      "bus_no": "14",
+      "mech": "Ratipg",
+      "work_done": "Sawiknaran"
+    },
+    {
+      "sr_no": null,
+      "bus_no": "9",
+      "mech": null,
+      "work_done": "Manihangar gear cable change. 15700"
+    },
+    {
+      "sr_no": null,
+      "bus_no": "12",
+      "mech": null,
+      "work_done": "Brek Setting"
+    },
+    {
+      "sr_no": null,
+      "bus_no": "45",
+      "mech": null,
+      "work_done": "Coolant change 15 Liter"
+    },
+    {
+      "sr_no": null,
+      "bus_no": "56",
+      "mech": null,
+      "work_done": "Clutch booster chek Pending"
+    },
+    {
+      "sr_no": null,
+      "bus_no": "34",
+      "mech": null,
+      "work_done": "Turbo change inter cooler Saaf kiya"
+    },
+    {
+      "sr_no": 5,
+      "bus_no": "45",
+      "mech": "Girdhari / Tinjidar",
+      "work_done": "Flywed Sencer, gear sencer Saaf kiya. Rear door Washing chek ok"
+    },
+    {
+      "sr_no": null,
+      "bus_no": "58",
+      "mech": null,
+      "work_done": "Dust bord Meter Fitting kiya"
+    },
+    {
+      "sr_no": null,
+      "bus_no": "11",
+      "mech": null,
+      "work_done": "Hardison fanbelt Light kiya"
+    },
+    {
+      "sr_no": null,
+      "bus_no": "18",
+      "mech": null,
+      "work_done": "B.R.T.S door Air Lekage Band kiya"
+    },
+    {
+      "sr_no": null,
+      "bus_no": "42",
+      "mech": null,
+      "work_done": "Mamochar Rosta Sc layen"
+    },
+    {
+      "sr_no": null,
+      "bus_no": "22",
+      "mech": null,
+      "work_done": "Wiker motor new fitting"
+    },
+    {
+      "sr_no": null,
+      "bus_no": "15",
+      "mech": null,
+      "work_done": "Door chek ok"
+    },
+    {
+      "sr_no": null,
+      "bus_no": "12",
+      "mech": null,
+      "work_done": "Rear door Setting"
+    },
+    {
+      "sr_no": null,
+      "bus_no": "7",
+      "mech": null,
+      "work_done": "Rear door Air Lekage Close"
+    },
+    {
+      "sr_no": null,
+      "bus_no": "34",
+      "mech": null,
+      "work_done": "Head Light Bulb 2, Side Light Bulb 2, 1 Side Light Holder, MAC-47 ka horn dala Front Wiring Fitting"
+    }
+  ],
+  "additional_notes": [
+    {
+      "section": "PATR Tinjidar",
+      "bus_nos": [
+        "14",
+        "15",
+        "6",
+        "35",
+        "49",
+        "57",
+        "55",
+        "57",
+        "10"
+      ],
+      "work": "Air check"
+    },
+    {
+      "section": "Other",
+      "bus_nos": [
+        "55"
+      ],
+      "work": null
+    }
+  ]
+}
+```

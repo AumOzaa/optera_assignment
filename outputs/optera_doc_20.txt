@@ -1,0 +1,43 @@
+Classification: invoice
+
+Extraction:
+```json
+{
+  "document_type": "WORK REPORT",
+  "location": "Paldi",
+  "date": "16-06-2020",
+  "work_entries": [
+    {
+      "sr_no": "12",
+      "mech": null,
+      "bus_no": "TN17",
+      "work_done": "All wheel valve set"
+    },
+    {
+      "sr_no": "13",
+      "mech": null,
+      "bus_no": "mpmm38",
+      "work_done": "Front Right Side tyre puncture Repair Completed"
+    },
+    {
+      "sr_no": "14",
+      "mech": null,
+      "bus_no": "mpmm20",
+      "work_done": "Rear Right outer tyre puncture made and Fixed in mpmm32 Rear Right outer Side"
+    },
+    {
+      "sr_no": "15",
+      "mech": null,
+      "bus_no": "Tpm13",
+      "work_done": "Rear left outer tyre puncture made and fix it"
+    },
+    {
+      "sr_no": "16",
+      "mech": null,
+      "bus_no": null,
+      "work_done": "20 buses air fill Complete"
+    }
+  ],
+  "page_number": "Page 1"
+}
+```

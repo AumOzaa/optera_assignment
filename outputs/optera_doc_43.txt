@@ -1,0 +1,64 @@
+Classification: invoice
+
+Extraction:
+```json
+{
+  "tax_invoice": {
+    "invoice_details": {
+      "invoice_no": "1243",
+      "date": "19-07-2025",
+      "place_of_supply": "24-Gujarat"
+    },
+    "seller": {
+      "name": "JAVID SABIRBhai SUNASARA",
+      "address": "HOUSE NUMBER 4/72 MILKAT NUMBER 721 BLOCK NUMBER 4 MUMAN VAS ROAD Sichpora",
+      "phone_no": "9978538370",
+      "gstin": "24RBRPS5153J1KKZ3",
+      "state": "24-Gujarat"
+    },
+    "buyer": {
+      "name": "DASHMESH TRANSPORT COMPANY",
+      "address": "Near Cargo Motor Dashmesh House, Opp GIDC Ranoll Dashrath Vadodara",
+      "gstin": "24ABSNP/RSR802P122",
+      "state": "24-Gujarat"
+    },
+    "line_items": [
+      {
+        "item_no": 1,
+        "item_name": "DIESEL EXHAUST FLUID",
+        "hsn_sac": "31021000",
+        "quantity": 39.3,
+        "unit": "Ltr",
+        "price_per_unit": 50.85,
+        "gst_percentage": "18.0%",
+        "gst_amount": 359.69,
+        "total_amount": 2358.00
+      }
+    ],
+    "totals": {
+      "sub_total": 2358.00,
+      "total": 2858.00,
+      "received": 2858.00,
+      "balance": 0.00,
+      "invoice_amount_in_words": "Two Thousand Three Hundred and Fifty Eight Rupees only"
+    },
+    "tax_breakdown": {
+      "hsn_sac": "31021000",
+      "taxable_amount": 1998.31,
+      "cgst": {
+        "rate": "9.0%",
+        "amount": 179.85
+      },
+      "sgst": {
+        "rate": "9.0%",
+        "amount": 179.85
+      },
+      "total_tax_amount": 359.69
+    },
+    "other_details": {
+      "description": "SJ 16 AY 4826",
+      "terms_and_conditions": "Thank you for doing business with us."
+    }
+  }
+}
+```

@@ -1,0 +1,57 @@
+Classification: invoice
+
+Extraction:
+```json
+{
+  "document_type": "BILL OF SUPPLY CREDIT MEMO",
+  "vendor": {
+    "name": "PURAN CAR SEAT",
+    "address": "Shop No. 6, IPCL Road, Ranoli Crossing, Opp. BPCL Petrol Pump, RANOLI, Vadodara-391 350",
+    "contact_numbers": [
+      "98246 50125",
+      "8980284066"
+    ],
+    "gst_tin": "24BOMPM8191K1ZA",
+    "bank_details": {
+      "account_name": "UMA-CO-OPERATIVE LTD.",
+      "account_number": "323004101001053",
+      "ifsc": "YESBOUMA004"
+    },
+    "payment_options": {
+      "g_pay_number": "8980284066"
+    }
+  },
+  "invoice_details": {
+    "invoice_no": "691",
+    "date": "4/6/26",
+    "customer": {
+      "name": "G.S.R.T.C. D.T.C.",
+      "location": "Vadodara",
+      "gst_no": "24"
+    },
+    "vehicle_no": "GJ 16 AU 6545"
+  },
+  "items": [
+    {
+      "sr_no": 1,
+      "description": "Driver Seat Driver Back",
+      "qty": "2 Pc",
+      "rate": null,
+      "amount": 700
+    },
+    {
+      "sr_no": 2,
+      "description": "Conductor Seat Conductor Back",
+      "qty": "2 Pc",
+      "rate": null,
+      "amount": 700
+    }
+  ],
+  "totals": {
+    "total_amount": 1400
+  },
+  "footer_notes": [
+    "Subject to Vadodara jurisdiction only."
+  ]
+}
+```

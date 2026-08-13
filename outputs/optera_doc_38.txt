@@ -1,0 +1,41 @@
+Classification: invoice
+
+Extraction:
+```json
+{
+  "instrument_cluster": {
+    "odometer": {
+      "value": 32065.4,
+      "unit": "km"
+    },
+    "trip_meter": {
+      "trip_a": {
+        "value": 1458.1,
+        "unit": "km"
+      }
+    },
+    "fuel_economy": {
+      "afe": {
+        "value": 3.4,
+        "unit": "km/l"
+      }
+    },
+    "vehicle_status": {
+      "gear": "N",
+      "voltage": {
+        "value": 26,
+        "unit": "V"
+      },
+      "time": "08:21 AM",
+      "def_level": "approximately 75%",
+      "indicators": {
+        "light_on": true
+      }
+    },
+    "gauges": {
+      "fuel_level": "approximately 1/4 tank",
+      "temperature": "low/cold"
+    }
+  }
+}
+```

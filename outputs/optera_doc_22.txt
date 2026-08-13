@@ -1,0 +1,66 @@
+Classification: invoice
+
+Extraction:
+```json
+{
+  "document_type": "WORK REPORT",
+  "date": "18/06/2026",
+  "page": 1,
+  "records": [
+    {
+      "sr": 8,
+      "mech": null,
+      "bus_no": "TAM 38",
+      "work_done": "Front Right Side brake Rebar change."
+    },
+    {
+      "sr": 9,
+      "mech": null,
+      "bus_no": "TAM 28",
+      "work_done": "All wheel brake set."
+    },
+    {
+      "sr": 10,
+      "mech": null,
+      "bus_no": "TAM 12",
+      "work_done": "all wheel brake set"
+    },
+    {
+      "sr": 11,
+      "mech": null,
+      "bus_no": "TAM 06",
+      "work_done": "head light bulb change 01 pc."
+    },
+    {
+      "sr": 12,
+      "mech": null,
+      "bus_no": "MPM 44",
+      "work_done": "front pressure sensor change 01 pc."
+    },
+    {
+      "sr": 13,
+      "mech": null,
+      "bus_no": "TAM 43",
+      "work_done": "Combination switch change 01 pce."
+    },
+    {
+      "sr": 14,
+      "mech": null,
+      "bus_no": "TAM 12",
+      "work_done": "head light wiring Repair"
+    },
+    {
+      "sr": 15,
+      "mech": null,
+      "bus_no": "TAM 13",
+      "work_done": "horn button change 01 pce."
+    },
+    {
+      "sr": 16,
+      "mech": null,
+      "bus_no": "TAM 23",
+      "work_done": "turbo coolant pipe changed"
+    }
+  ]
+}
+```

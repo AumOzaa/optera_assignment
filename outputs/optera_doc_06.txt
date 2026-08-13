@@ -1,0 +1,59 @@
+Classification: invoice
+
+Extraction:
+```json
+{
+  "document_title": "KARANGPUR WORK REPORT",
+  "date": "10/6/26",
+  "table_data": [
+    {
+      "sr": "TCN-2",
+      "work": "1/2/25-26-1.1-2.5-2.7-2.8-2.9-2.10",
+      "mech": null,
+      "material": null
+    },
+    {
+      "sr": "TCN 87",
+      "work": "11 work 8-20-22-33-44-55-66-77-88",
+      "mech": "S. Girish Chand",
+      "material": null
+    },
+    {
+      "sr": "TCN- P1",
+      "work": "10-10-11-12-13-14-15",
+      "mech": "S. Anil",
+      "material": null
+    },
+    {
+      "sr": "TCN P1",
+      "work": "14 work layout 500 x 500",
+      "mech": "S. Anil",
+      "material": null
+    },
+    {
+      "sr": "TCN P4",
+      "work": "S. Girish Chand",
+      "mech": "Pavan Kumar",
+      "material": null
+    },
+    {
+      "sr": "TCN 31",
+      "work": "S. S. R. work balance work",
+      "mech": "S. Pavan Kumar",
+      "material": null
+    },
+    {
+      "sr": "TCN 13",
+      "work": "S. S. R. balance",
+      "mech": null,
+      "material": null
+    },
+    {
+      "sr": "TCN 81",
+      "work": "80 work 60.5-140-160",
+      "mech": "S. Anil S. Anil",
+      "material": null
+    }
+  ]
+}
+```

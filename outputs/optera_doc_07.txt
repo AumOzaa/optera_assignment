@@ -1,0 +1,73 @@
+Classification: invoice
+
+Extraction:
+```json
+{
+  "document_type": "WORK REPORT",
+  "date": "11-06-2020",
+  "page": 1,
+  "report_id": "01",
+  "entries": [
+    {
+      "sr": "01",
+      "mech": null,
+      "bus_no": "TAM13",
+      "work_done": "Clutch plate Set change"
+    },
+    {
+      "sr": "02",
+      "mech": "L",
+      "bus_no": "Tcm52",
+      "work_done": "Cooling plate Assy change, anabond tube 01 pc, benzo Visor 02 pc, breather pipe broken"
+    },
+    {
+      "sr": "03",
+      "mech": "star_symbol",
+      "bus_no": "TAM17",
+      "work_done": "HPR Coolant hose change"
+    },
+    {
+      "sr": "04",
+      "mech": null,
+      "bus_no": "MAM38",
+      "work_done": "All Wheel brake set"
+    },
+    {
+      "sr": "05",
+      "mech": "G",
+      "bus_no": "Tcm69",
+      "work_done": "500 ml Steering oil, Rim pin oiling"
+    },
+    {
+      "sr": "06",
+      "mech": "star_symbol",
+      "bus_no": "Tcm47",
+      "work_done": "250 ml brake oil topup, 500 ml stg oil topup, clutch oiling"
+    },
+    {
+      "sr": "07",
+      "mech": null,
+      "bus_no": "TAM17",
+      "work_done": "horn Setting, 01 pc fuse"
+    },
+    {
+      "sr": "08",
+      "mech": "Z",
+      "bus_no": "Tcm60",
+      "work_done": "All Spark plug open and check"
+    },
+    {
+      "sr": "09",
+      "mech": "Z",
+      "bus_no": "Tcm67",
+      "work_done": "oil pressure Sensor fit"
+    },
+    {
+      "sr": "10",
+      "mech": "Z",
+      "bus_no": "MAM20",
+      "work_done": "head light bulb 01 pc, head light Setting"
+    }
+  ]
+}
+```

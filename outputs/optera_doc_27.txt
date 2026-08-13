@@ -1,0 +1,38 @@
+Classification: invoice
+
+Extraction:
+```json
+{
+  "document_type": "BILL OF SUPPLY",
+  "memo_type": "CASH / CREDIT MEMO",
+  "vendor": {
+    "name": "Sikotar Sarkar KIRAN GREASING SERVICE",
+    "contact_numbers": [
+      "96722 81501",
+      "74358 49960"
+    ],
+    "gstin": null
+  },
+  "invoice_details": {
+    "bill_no": "286",
+    "date": " / 202 ",
+    "customer_name": "GJ-06-AV-1045",
+    "customer_gstin_uin": null
+  },
+  "items": [
+    {
+      "particulars": "ग्रीस गाडी मे किया है",
+      "quantity": null,
+      "rate": "200",
+      "amount": null
+    }
+  ],
+  "totals": {
+    "total_amount": "200"
+  },
+  "footer": {
+    "notes": "Goods once sold will not be taken back",
+    "prepared_by": null
+  }
+}
+```

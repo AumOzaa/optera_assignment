@@ -1,0 +1,191 @@
+Classification: invoice
+
+Extraction:
+```json
+{
+  "document_title": "SARANGPUR WORK REPORT",
+  "date": "17/6/26",
+  "work_logs": [
+    {
+      "id": "TCM 7",
+      "description": "सक्सम के शोकर टावर फिट किया",
+      "category": "MECH",
+      "material": null
+    },
+    {
+      "id": "TCM 14",
+      "description": "वेल्डिंग किया",
+      "category": "MECH",
+      "material": null
+    },
+    {
+      "id": "TCM 59",
+      "description": "सक्सम वेल्डिंग किया",
+      "category": "MECH",
+      "material": null
+    },
+    {
+      "id": "TCM 15",
+      "description": "वेल्डिंग किया",
+      "category": "MECH",
+      "material": null
+    },
+    {
+      "id": "TCM 20",
+      "description": "ओवरहॉल किया",
+      "category": "MECH",
+      "material": null
+    },
+    {
+      "id": "TCM 28",
+      "description": "व्हील का बियरिंग का डीजल पंप फिट किया",
+      "category": "MECH",
+      "material": null
+    },
+    {
+      "id": "TCM 34",
+      "description": "व्हील का बियरिंग का डीजल पंप फिट किया",
+      "category": "MECH",
+      "material": null
+    },
+    {
+      "id": "TCM 15",
+      "description": "व्हील का बियरिंग का डीजल पंप फिट किया",
+      "category": "MECH",
+      "material": null
+    },
+    {
+      "id": "TCM 18",
+      "description": "व्हील का बियरिंग का डीजल पंप फिट किया",
+      "category": "MECH",
+      "material": null
+    },
+    {
+      "id": "TCM 58",
+      "description": "व्हील का बियरिंग का डीजल पंप फिट किया",
+      "category": "MECH",
+      "material": null
+    },
+    {
+      "id": "TCM 58",
+      "description": "व्हील का बियरिंग का डीजल पंप फिट किया और तेलिंग देखा",
+      "category": "MECH",
+      "material": null
+    },
+    {
+      "id": "TCM 10",
+      "description": "व्हील का बियरिंग का डीजल पंप फिट किया",
+      "category": "MECH",
+      "material": null
+    },
+    {
+      "id": "TCM 14",
+      "description": "आगे वाले बियरिंग का डीजल पंप फिट किया",
+      "category": "MECH",
+      "material": null
+    },
+    {
+      "id": "TCM 32",
+      "description": "आगे वाले बियरिंग का डीजल पंप फिट किया",
+      "category": "MECH",
+      "material": null
+    },
+    {
+      "id": "TCM 34",
+      "description": "आगे वाले बियरिंग का डीजल पंप फिट किया और व्हील कवर फिट किया",
+      "category": "MECH",
+      "material": null
+    },
+    {
+      "id": "TCM 42",
+      "description": "Tire Rack बदला गया",
+      "category": "MECH",
+      "material": "Engine oil 2 ltr"
+    },
+    {
+      "id": "TCM 39",
+      "description": "Steering oil 500gm / Diesel 250gm",
+      "category": "MECH",
+      "material": "Steering oil 500gm, Diesel 250gm"
+    },
+    {
+      "id": "TCM 50",
+      "description": "Oil 2 ltr and Steering oil 500gm",
+      "category": "MECH",
+      "material": "Oil 2 ltr, Steering oil 500gm"
+    },
+    {
+      "id": "TCM 51",
+      "description": "Engine oil 2 ltr",
+      "category": "MECH",
+      "material": "Engine oil 2 ltr"
+    },
+    {
+      "id": "TCM 41",
+      "description": "Steering oil 1 ltr / Engine oil 2 ltr",
+      "category": "MECH",
+      "material": "Steering oil 1 ltr, Engine oil 2 ltr"
+    },
+    {
+      "id": "TCM 58",
+      "description": "चेक किया",
+      "category": "MECH",
+      "material": null
+    },
+    {
+      "id": "TCM 10",
+      "description": "चेक किया",
+      "category": "MECH",
+      "material": null
+    },
+    {
+      "id": "TCM 8",
+      "description": "चेक किया",
+      "category": "MECH",
+      "material": null
+    },
+    {
+      "id": "TCM 21",
+      "description": "चेक किया",
+      "category": "MECH",
+      "material": null
+    },
+    {
+      "id": "TCM 2",
+      "description": "चेक किया",
+      "category": "MECH",
+      "material": null
+    },
+    {
+      "id": "TCM 24",
+      "description": "चेक किया",
+      "category": "MECH",
+      "material": null
+    },
+    {
+      "id": "TCM 34",
+      "description": "चेक किया",
+      "category": "MECH",
+      "material": null
+    },
+    {
+      "id": "TCM 50",
+      "description": "चेक किया",
+      "category": "MECH",
+      "material": null
+    },
+    {
+      "id": "TCM 1",
+      "description": "चेक किया",
+      "category": "MECH",
+      "material": null
+    },
+    {
+      "id": "MAC 8",
+      "description": "चेक किया",
+      "category": "MECH",
+      "material": null
+    }
+  ]
+}
+```

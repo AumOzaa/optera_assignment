@@ -1,0 +1,29 @@
+Classification: invoice
+
+Extraction:
+```json
+{
+  "instrument_cluster": {
+    "fuel_consumption": {
+      "value": 0.0,
+      "unit": "km/L"
+    },
+    "odometer": {
+      "value": 188973,
+      "unit": "km"
+    },
+    "fuel_level": {
+      "indicator": "gauge",
+      "status": "low",
+      "labels": {
+        "empty": "E",
+        "full": "F"
+      }
+    },
+    "adblue_level": {
+      "indicator": "gauge",
+      "status": "low"
+    }
+  }
+}
+```

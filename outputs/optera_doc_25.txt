@@ -1,0 +1,224 @@
+Classification: invoice
+
+Extraction:
+```json
+{
+  "document_type": "CNG REPORT",
+  "date": "22/6/2025",
+  "report_sections": [
+    {
+      "supervisor_or_person": "Alikhil SAMU Vasu",
+      "entries": [
+        {
+          "bus_no": "TAM-22",
+          "rm": "पाना की सफाई और चला जातान पेमेंट किया",
+          "gas": null,
+          "amount": null,
+          "remark": null
+        },
+        {
+          "bus_no": "TCM-29",
+          "rm": "सफाई किया गया",
+          "gas": null,
+          "amount": null,
+          "remark": null
+        },
+        {
+          "bus_no": "TCM-42",
+          "rm": "बुरू साफ़ किया",
+          "gas": null,
+          "amount": null,
+          "remark": null
+        },
+        {
+          "bus_no": "जेनसेट",
+          "rm": "मोबिल TCM-9, 12, 20, 26, 28",
+          "gas": null,
+          "amount": null,
+          "remark": null
+        },
+        {
+          "bus_no": "TCM-9",
+          "rm": "Engine oil 2 m l साफ़ किया भागो 2 m l साफ़ किया",
+          "gas": null,
+          "amount": null,
+          "remark": "1500"
+        },
+        {
+          "bus_no": "TCM-22",
+          "rm": "engine oil 2 m l साफ़ किया",
+          "gas": null,
+          "amount": null,
+          "remark": "1 m l"
+        },
+        {
+          "bus_no": "TCM-28",
+          "rm": "engine oil 2 m l साफ़ किया",
+          "gas": null,
+          "amount": null,
+          "remark": "2 m l"
+        },
+        {
+          "bus_no": "TCM-12",
+          "rm": "steering oil 250 gm",
+          "gas": null,
+          "amount": null,
+          "remark": null
+        },
+        {
+          "bus_no": "TCM-20",
+          "rm": "steering oil 250 gm",
+          "gas": null,
+          "amount": null,
+          "remark": null
+        },
+        {
+          "bus_no": "TCM-11",
+          "rm": "ड्रेन वाल्व साफ़ किया",
+          "gas": null,
+          "amount": null,
+          "remark": null
+        }
+      ]
+    },
+    {
+      "supervisor_or_person": "Nilesh (Electrician)",
+      "entries": [
+        {
+          "bus_no": "TCM-36",
+          "rm": "अल्टरनेटर तार नाप्यु",
+          "gas": null,
+          "amount": null,
+          "remark": null
+        },
+        {
+          "bus_no": "MAC 2",
+          "rm": "27V की बैटरी",
+          "gas": null,
+          "amount": null,
+          "remark": null
+        },
+        {
+          "bus_no": "TCM 21",
+          "rm": "बैटरी चार्ज किया और अल्टरनेटर चार्ज चेक",
+          "gas": null,
+          "amount": null,
+          "remark": null
+        },
+        {
+          "bus_no": "TCM 58",
+          "rm": "मीटर सही की बैटरी चेक की",
+          "gas": null,
+          "amount": null,
+          "remark": null
+        },
+        {
+          "bus_no": "TAM 35",
+          "rm": "इलेक्ट्रिक ok है",
+          "gas": null,
+          "amount": null,
+          "remark": null
+        },
+        {
+          "bus_no": "TCM 11",
+          "rm": "डोर लॉक ok है",
+          "gas": null,
+          "amount": null,
+          "remark": null
+        },
+        {
+          "bus_no": "TCM 2",
+          "rm": "Non AC backup check ok",
+          "gas": null,
+          "amount": null,
+          "remark": null
+        },
+        {
+          "bus_no": "TCM 7",
+          "rm": "सेल्फ स्टार्ट check ok",
+          "gas": null,
+          "amount": null,
+          "remark": null
+        },
+        {
+          "bus_no": "TCM 9",
+          "rm": "Non AC backup check ok",
+          "gas": null,
+          "amount": null,
+          "remark": "तोल बोलेन की कार्य"
+        },
+        {
+          "bus_no": "TCM 1",
+          "rm": "इलेक्ट्रिक चेक किया और वाशिंग",
+          "gas": null,
+          "amount": null,
+          "remark": null
+        }
+      ]
+    },
+    {
+      "supervisor_or_person": "General/Misc",
+      "entries": [
+        {
+          "bus_no": "Dashbot",
+          "rm": "Burburbh Multiple Roadladsi pillarst",
+          "gas": null,
+          "amount": null,
+          "remark": null
+        },
+        {
+          "bus_no": "TCM-2",
+          "rm": "water pump और तेल वाशिंग किया",
+          "gas": null,
+          "amount": null,
+          "remark": null
+        },
+        {
+          "bus_no": "TCM-64",
+          "rm": "Oil service Done 15 Min Engine oil, oil filter change And piston filter change",
+          "gas": null,
+          "amount": null,
+          "remark": null
+        },
+        {
+          "bus_no": "TCM-92",
+          "rm": "coolant water 6 mtrs",
+          "gas": null,
+          "amount": null,
+          "remark": null
+        },
+        {
+          "bus_no": "TCM-12",
+          "rm": "Engine oil 5 mtr",
+          "gas": null,
+          "amount": null,
+          "remark": null
+        },
+        {
+          "bus_no": "TCM-90",
+          "rm": "Engine oil 4 mtrs",
+          "gas": null,
+          "amount": null,
+          "remark": null
+        },
+        {
+          "bus_no": "TAM-2",
+          "rm": "Engine oil 3 mtrs",
+          "gas": null,
+          "amount": null,
+          "remark": null
+        },
+        {
+          "bus_no": "General",
+          "rm": "Coolant water 5 mtr",
+          "gas": null,
+          "amount": null,
+          "remark": null
+        }
+      ]
+    }
+  ],
+  "footer": "PTO",
+  "page_number": 1
+}
+```

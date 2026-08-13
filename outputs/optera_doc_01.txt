@@ -1,0 +1,182 @@
+Classification: invoice
+
+Extraction:
+```json
+{
+  "document_type": "VADAJ WORK REPORT",
+  "date": "7/6/26",
+  "report_entries": [
+    {
+      "worker": "Kamlesh / Pathak",
+      "tasks": [
+        {
+          "asset_id": "TCM 28, 35, 39, 90",
+          "work_description": "साफ-सफाई किया और चेक किया और काम चालू किया",
+          "mech": null,
+          "material": null
+        },
+        {
+          "asset_id": "TCM 28",
+          "work_description": "अन्दर वाला सेंटर पिन साफ किया और चेक किया और फिट किया",
+          "mech": null,
+          "material": null
+        },
+        {
+          "asset_id": "TCM 30",
+          "work_description": "चेक किया अन्दर वाला सेंटर पिन",
+          "mech": null,
+          "material": null
+        },
+        {
+          "asset_id": "TCM 35",
+          "work_description": "अन्दर वाला सेंटर पिन साफ किया और चेक किया और फिट किया",
+          "mech": null,
+          "material": null
+        },
+        {
+          "asset_id": "TCM 39",
+          "work_description": "साफ चेक किया और चेक किया और फिट किया और फिट किया और फिट किया",
+          "mech": null,
+          "material": null
+        },
+        {
+          "asset_id": "R. TOM 22",
+          "work_description": "इलेक्ट्रिक पैनल की फिटिंग किया और चेक किया और फिट किया",
+          "mech": null,
+          "material": null
+        },
+        {
+          "asset_id": "TOM 2",
+          "work_description": "अन्दर वाला पिन साफ किया",
+          "mech": null,
+          "material": null
+        },
+        {
+          "asset_id": "TOM 12",
+          "work_description": "चेक किया और फिट किया",
+          "mech": null,
+          "material": null
+        },
+        {
+          "asset_id": "MAC 1",
+          "work_description": "साफ किया और फिट किया और चालू किया",
+          "mech": "TOM 17",
+          "material": null
+        }
+      ]
+    },
+    {
+      "section": "Body 0 - अहमदाबाद/ लगनबहा",
+      "tasks": [
+        {
+          "asset_id": "TOM 21",
+          "work_description": "साफ किया और चेक किया और फिट किया और फिट किया",
+          "mech": null,
+          "material": null
+        },
+        {
+          "asset_id": "TOM 36",
+          "work_description": "पडकन साफ किया और फिट किया",
+          "mech": null,
+          "material": null
+        },
+        {
+          "asset_id": "TOM 65",
+          "work_description": "पडकन साफ किया और फिट किया",
+          "mech": null,
+          "material": null
+        },
+        {
+          "asset_id": "TOM 3",
+          "work_description": "साफ किया और फिट किया 5/2 इंच",
+          "mech": null,
+          "material": null
+        },
+        {
+          "asset_id": "TOM 34",
+          "work_description": "साफ किया और फिट किया 5/2 इंच",
+          "mech": null,
+          "material": null
+        },
+        {
+          "asset_id": "TOM 4",
+          "work_description": "साफ किया और फिट किया 5/2 इंच",
+          "mech": null,
+          "material": null
+        },
+        {
+          "asset_id": "TOM 35",
+          "work_description": "फिटिंग किया और फिट किया 5/2 इंच",
+          "mech": null,
+          "material": null
+        }
+      ]
+    },
+    {
+      "worker": "Hitesh / Nilesh",
+      "tasks": [
+        {
+          "asset_id": "TOM 4",
+          "work_description": "कि बेटी केबल के TOM 10 में डाला",
+          "mech": null,
+          "material": null
+        },
+        {
+          "asset_id": "TOM 6",
+          "work_description": "काम चालू किया, चेक किया",
+          "mech": null,
+          "material": null
+        },
+        {
+          "asset_id": "TOM 4",
+          "work_description": "का ECU केबल को TOM 6 में डाला",
+          "mech": null,
+          "material": null
+        },
+        {
+          "asset_id": "TOM 20",
+          "work_description": "चेक किया और फिट किया",
+          "mech": null,
+          "material": null
+        },
+        {
+          "asset_id": "TOM 52",
+          "work_description": "चेक किया और फिट किया",
+          "mech": null,
+          "material": null
+        },
+        {
+          "asset_id": "TOM 11, 10, 16",
+          "work_description": "चेक किया और फिट किया और चालू किया",
+          "mech": null,
+          "material": null
+        },
+        {
+          "asset_id": "TOM 8",
+          "work_description": "ROM, ब्लैक नया डाला और फिट किया",
+          "mech": null,
+          "material": null
+        },
+        {
+          "asset_id": "TOM 27",
+          "work_description": "ROM ब्लैक नया डाला",
+          "mech": null,
+          "material": null
+        },
+        {
+          "asset_id": "TOM 6",
+          "work_description": "हॉर्न नया डाला",
+          "mech": null,
+          "material": null
+        },
+        {
+          "asset_id": "TOM 10",
+          "work_description": "हॉर्न नया डाला",
+          "mech": null,
+          "material": null
+        }
+      ]
+    }
+  ]
+}
+```
