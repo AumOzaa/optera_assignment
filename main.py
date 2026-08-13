@@ -172,7 +172,7 @@ def process_image(
 
     print(f"\nProcessing: {image_path.name}")
 
-    # classification = classify_image(normalized_path)
+    # classification = classify_image(normalized_path) ## Commented out for v3 experiment, uncomment to check for V2 and V1
     classification = "clasificatoin_experiment"
     #
     # print(f"Classification: {classification}")
